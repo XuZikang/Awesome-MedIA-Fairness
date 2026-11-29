@@ -1,9 +1,15 @@
-# 预印本与正式版本追踪 · 2026-11-21
+# 预印本与正式版本追踪 · 2026-11-28
 
 身份关系与出版渠道检查不自动更改README、题名、日期或收录决定。
 仅凭同名或相同作者不会自动合并；有冲突的现存记录保留并送人工核实。
 
-本轮完成 20 次检查；失败 0 次；发现／确认正式身份 17 条；身份冲突 0 条。
+本轮完成 19 次检查；失败 1 次；发现／确认正式身份 9 条；身份冲突 0 条。
+
+## p-004ba623cc2e6001aabe
+
+The Role of Ethics in the Use of Big Data in Healthcare Information Management.
+
+- [正式记录](https://doi.org/10.3390/healthcare14223940)：The Role of Ethics in the Use of Big Data in Healthcare Information Management；Healthcare；own_registered_doi
 
 ## p-007c99a4b780ee55450d
 
@@ -71,6 +77,12 @@ Development and regional validation of a literacy-fair verbal cognitive screen f
 
 - [正式记录](https://doi.org/10.1177/13872877261507060)：Development and regional validation of a literacy-fair verbal cognitive screen for older adults in India；Journal of Alzheimer’s Disease；own_registered_doi
 
+## p-04db38e6535b39a1fdf1
+
+Beyond clinical symptoms: A psychosocial and machine learning approach to understanding suicidal ideation.
+
+- [正式记录](https://doi.org/10.1016/j.jshs.2026.101194)：Beyond clinical symptoms: A psychosocial and machine learning approach to understanding suicidal ideation；Journal of Sport and Health Science；own_registered_doi
+
 ## p-04e0b05b25ec362e22ad
 
 Digital Scribes in Dentistry: Opportunities, Risks and Practical Considerations.
@@ -106,6 +118,48 @@ Population-specific dental maturity scores for forensic age estimation in turkis
 The (un)foreseen consequences of molecular classification in pathology: lessons from central nervous system tumors.
 
 - [正式记录](https://doi.org/10.1093/ajcp/aqag124)：The (un)foreseen consequences of molecular classification in pathology: lessons from central nervous system tumors；American Journal of Clinical Pathology；own_registered_doi
+
+## p-064ee08a8e0905727f10
+
+Transforming one health antimicrobial resistance surveillance in resource-limited countries (RLCs): From point-of-care diagnostics to AI-driven decision support.
+
+- [正式记录](https://doi.org/10.1016/j.mimet.2026.107726)：Transforming one health antimicrobial resistance surveillance in resource-limited countries (RLCs): From point-of-care diagnostics to AI-driven decision support；Journal of Microbiological Methods；own_registered_doi
+
+## p-06f0a609d48d9ef4c627
+
+When does personalization matter? An evidence-to-action beyond smart devices demonstrating the added clinical value of personalization in precision MedTech.
+
+- [正式记录](https://doi.org/10.1080/17410541.2026.2767543)：When does personalization matter? An evidence-to-action beyond smart devices demonstrating the added clinical value of personalization in precision MedTech；Personalized Medicine；own_registered_doi
+
+## p-072376756f04472b70e4
+
+A comparative study of fairness in medical machine learning
+
+- [正式记录](https://doi.org/10.1109/isbi53787.2023.10230368)：A Comparative Study of Fairness in Medical Machine Learning；；own_registered_doi
+
+## p-0742328f5c319c42435e
+
+A Survey on Bias and Fairness in Machine Learning
+
+- [正式记录](https://doi.org/10.1145/3457607)：A Survey on Bias and Fairness in Machine Learning；ACM Computing Surveys；own_registered_doi
+
+## p-07424d6848c11b197f6e
+
+Critical advances and translational bottlenecks of gut microbiota-gut-brain axis targeted therapy for neurodegenerative and neurodevelopmental disorders.
+
+- [正式记录](https://doi.org/10.1016/j.jneuroim.2026.579117)：Critical advances and translational bottlenecks of gut microbiota-gut-brain axis targeted therapy for neurodegenerative and neurodevelopmental disorders；Journal of Neuroimmunology；own_registered_doi
+
+## p-07d6f477b05fbc1d175c
+
+Fourier Transform Infrared Spectroscopy in Cancer Diagnosis and Prognostication: Clinical Translation and Future Perspectives.
+
+- [正式记录](https://doi.org/10.1016/j.pdpdt.2026.105700)：Fourier Transform Infrared Spectroscopy in Cancer Diagnosis and Prognostication: Clinical Translation and Future Perspectives；Photodiagnosis and Photodynamic Therapy；own_registered_doi
+
+## p-08ecb9c18ff5ecca9595
+
+Atopic Dermatitis in the Era of Exposome and Artificial Intelligence.
+
+- [正式记录](https://doi.org/10.3390/ijms27209209)：Atopic Dermatitis in the Era of Exposome and Artificial Intelligence；International Journal of Molecular Sciences；own_registered_doi
 
 ## p-0f04eeaa9bee15404b6b
 

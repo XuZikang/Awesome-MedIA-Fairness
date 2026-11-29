@@ -1,25 +1,26 @@
 {
   "analysis": {
-    "available_reviews": 321,
+    "available_reviews": 339,
     "failures": 0,
     "mode": "model",
-    "pending": 20,
+    "pending": 106,
     "reviewed": 100
   },
-  "candidates": 341,
-  "changed_today": 215,
-  "date": "2026-11-21",
+  "candidates": 445,
+  "changed_today": 190,
+  "date": "2026-11-28",
   "human_review": {
+    "approved_waiting": 2,
     "automatic_inclusion": false,
-    "catalog_total": 139,
-    "pending": 341
+    "catalog_total": 147,
+    "pending": 29
   },
   "publication_tracking": {
-    "checked": 20,
-    "failures": 0,
-    "formal_links": 17,
+    "checked": 19,
+    "failures": 1,
+    "formal_links": 9,
     "identity_conflicts": 0,
-    "pending_checks": 628
+    "pending_checks": 763
   },
   "recall_regression": {
     "cases": 8,
@@ -36,84 +37,84 @@
       "since": "2026-11-14",
       "source": "arxiv",
       "total": 1,
-      "until": "2026-11-21"
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "methodology",
       "query_id": "1d928560eb85",
-      "records": 1,
+      "records": 5,
       "since": "2026-11-14",
       "source": "arxiv",
-      "total": 1,
-      "until": "2026-11-21"
+      "total": 5,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "methodology",
       "query_id": "1bb76ffa3406",
-      "records": 0,
+      "records": 4,
       "since": "2026-11-14",
       "source": "arxiv",
-      "total": 0,
-      "until": "2026-11-21"
+      "total": 4,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "recall",
       "query_id": "ab649b821460",
-      "records": 2,
+      "records": 5,
       "since": "2026-11-14",
       "source": "arxiv",
-      "total": 2,
-      "until": "2026-11-21"
+      "total": 5,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "recall",
       "query_id": "889f8ece294d",
-      "records": 2,
+      "records": 5,
       "since": "2026-11-14",
       "source": "arxiv",
-      "total": 2,
-      "until": "2026-11-21"
+      "total": 5,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "methodology",
       "query_id": "d71eee65c043",
-      "records": 2,
+      "records": 6,
       "since": "2026-11-14",
       "source": "europepmc",
-      "total": 2,
-      "until": "2026-11-21"
+      "total": 6,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "methodology",
       "query_id": "0013545bb3c4",
-      "records": 5,
+      "records": 8,
       "since": "2026-11-14",
       "source": "europepmc",
-      "total": 5,
-      "until": "2026-11-21"
+      "total": 8,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "methodology",
       "query_id": "c227ae0068a5",
-      "records": 1,
+      "records": 4,
       "since": "2026-11-14",
       "source": "europepmc",
-      "total": 1,
-      "until": "2026-11-21"
+      "total": 4,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
@@ -124,62 +125,62 @@
       "since": "2026-11-14",
       "source": "europepmc",
       "total": 0,
-      "until": "2026-11-21"
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "recall",
       "query_id": "f392a780813e",
-      "records": 26,
+      "records": 62,
       "since": "2026-11-14",
       "source": "europepmc",
-      "total": 26,
-      "until": "2026-11-21"
+      "total": 62,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "recall",
       "query_id": "4fbe2719fd72",
-      "records": 12,
+      "records": 30,
       "since": "2026-11-14",
       "source": "europepmc",
-      "total": 12,
-      "until": "2026-11-21"
+      "total": 30,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "methodology",
       "query_id": "6d3220d57721",
-      "records": 1,
+      "records": 3,
       "since": "2026-11-14",
       "source": "pubmed",
-      "total": 1,
-      "until": "2026-11-21"
+      "total": 3,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "methodology",
       "query_id": "a53b390db83d",
-      "records": 3,
+      "records": 5,
       "since": "2026-11-14",
       "source": "pubmed",
-      "total": 3,
-      "until": "2026-11-21"
+      "total": 5,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "methodology",
       "query_id": "76fa0a7789bf",
-      "records": 1,
+      "records": 2,
       "since": "2026-11-14",
       "source": "pubmed",
-      "total": 1,
-      "until": "2026-11-21"
+      "total": 2,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
@@ -190,35 +191,79 @@
       "since": "2026-11-14",
       "source": "pubmed",
       "total": 0,
-      "until": "2026-11-21"
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "recall",
       "query_id": "12b1793035a0",
-      "records": 31,
+      "records": 71,
       "since": "2026-11-14",
       "source": "pubmed",
-      "total": 31,
-      "until": "2026-11-21"
+      "total": 71,
+      "until": "2026-11-28"
     },
     {
       "attempted": true,
       "complete": true,
       "lane": "recall",
       "query_id": "77caa6b8d3e4",
-      "records": 16,
+      "records": 36,
       "since": "2026-11-14",
       "source": "pubmed",
-      "total": 16,
-      "until": "2026-11-21"
+      "total": 36,
+      "until": "2026-11-28"
+    },
+    {
+      "attempted": true,
+      "complete": true,
+      "lane": "medrxiv",
+      "query_id": "027a22a01175",
+      "records": 47,
+      "since": "2026-11-19",
+      "source": "medrxiv",
+      "total": 599,
+      "until": "2026-11-28"
+    },
+    {
+      "attempted": true,
+      "complete": true,
+      "lane": "conference_list",
+      "query_id": "18b18ca38cd4",
+      "records": 20,
+      "since": "2026-10-29",
+      "source": "conference",
+      "total": 1165,
+      "until": "2026-11-28"
+    },
+    {
+      "attempted": true,
+      "complete": true,
+      "lane": "conference_list",
+      "query_id": "a2e11e536501",
+      "records": 5,
+      "since": "2026-10-29",
+      "source": "conference",
+      "total": 2704,
+      "until": "2026-11-28"
+    },
+    {
+      "attempted": true,
+      "complete": true,
+      "lane": "conference_list",
+      "query_id": "693f34183ea2",
+      "records": 4,
+      "since": "2026-10-29",
+      "source": "conference",
+      "total": 9142,
+      "until": "2026-11-28"
     }
   ],
   "venue_policy": {
-    "eligible": 93,
-    "ineligible": 153,
-    "pending": 160,
-    "preprint": 88
+    "eligible": 130,
+    "ineligible": 171,
+    "pending": 179,
+    "preprint": 136
   }
 }

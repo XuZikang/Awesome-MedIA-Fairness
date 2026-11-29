@@ -1,528 +1,409 @@
-# 主目录筛选判断证据
+# 初筛推荐证据
 
-机器建议及中文证据，仅供审核；必须由维护者明确通过后才加入主 README。请填写 review-latest.md 或按文章编号回复助手。
+人工决定以 [审核单](review-latest.md) 为准。以下为初筛依据，最终方法分类由通过后的全文精读生成。
 
-## Learning through Capacity Awareness to Minimize Hospital Readmissions
+## Implications of Image-Level Duplication in Public Glaucoma Datasets.
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、Pre-processing Mitigation
+摘要明确给出临床任务（青光眼AI）、被评估算法（跨数据集训练的AUC对比）、公平性评估问题（数据集独立性影响公平性结论）、分组（种族亚组）与实测结果（1302眼匹配、AUC虚高0.12），五项标准均有明确证据，属原创数据集审计类评估研究。
 
-```markdown
-- (*arXiv'26*) **Learning through Capacity Awareness to Minimize Hospital Readmissions**
-  [[📝 Paper](https://arxiv.org/abs/2611.11493)]
-  **Metadata:** `Domain: EHR and clinical prediction` · `Focus: Bias mechanisms + Evaluation + Mitigation` · `Stage: Pre-processing` · `Attributes: Race and ethnicity` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 全文明确将再入院风险预测与出院决策结合，针对弱势群体的删失偏差，定义种族分组并实施仿真测量与政策比较，满足五项纳入标准。
-```
+证据层级：abstract
 
-### 方法证据
+- algorithm：a classifier trained on 1 dataset and evaluated on the other
+- evaluation：Harvard-GF and Harvard-FairVision matched on 1302 eyes against 1.9 expected by chance.
+- fairness：Treating them as independent benchmarks inflates reported performance and might mask fairness gaps
+- groups：Inflation occurred in every racial subgroup and was larger where out-of-sample performance was lower
+- medical：In glaucoma AI, a few public datasets from 1 laboratory serve as those independent cohorts.
 
-- algorithm：periodically retrained readmission risk predictors
-- evaluation：we perform 25-50 Monte Carlo simulations for each experiment
-- fairness：can exhibit censoring bias for vulnerable patients
-- groups：by group (Caucasian and African American)
-- medical：hospital discharge decisions informed by readmission risk
+[初筛证据](https://europepmc.org/article/MED/43018943)
 
-[全文证据](https://arxiv.org/html/2611.11493v1)
+## FSD-Net: A Unified Skin-Tone-Aware Framework for Fair Skin Lesion Segmentation and Classification
 
-## Same Model, Different People: Numerical Execution Contracts and the Reproducibility of Fairness Audits
+摘要明确给出皮肤病变分割/分类任务、ViT/Swin深度学习模型、Fitzpatrick肤色分层、Equalized Opportunity差距及多数据集/消融/统计检验，五项标准均有直接证据。
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement
+证据层级：abstract
 
-```markdown
-- (*arXiv'26*) **Same Model, Different People: Numerical Execution Contracts and the Reproducibility of Fairness Audits**
-  [[📝 Paper](https://arxiv.org/abs/2611.23657)]
-  **Metadata:** `Domain: EHR and clinical prediction` · `Focus: Evaluation + Theory and measurement` · `Stage: Evaluation` · `Attributes: Race and ethnicity + Sex and gender + Age` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 文章明确以30天再入院风险预测为临床任务，审计多种模型并系统测量数值执行契约对人口学公平指标及审计判定的影响；包含种族/性别/年龄分层实证和稳定性协议，属于医学算法公平性评测方法贡献。
-```
+- algorithm：ViT-B/16 segmenta-tion backbone conditioned on a continuous skin tone score
+- evaluation：Evaluated on ISIC-2017, ISIC-2018, PH2, and the patient-disjoint HAM10000 benchmark
+- fairness：Equalized Opportunity gap of 0.025
+- groups：underrepresentation of darker Fitzpatrick types
+- medical：skin lesion segmentation and classification
 
-### 方法证据
+[初筛证据](https://europepmc.org/article/PPR/PPR1370450)
 
-- algorithm：It audits three tabular model families and two open-weight language models
-- evaluation：At the frozen thresholds, strict FP32 changed none of the 4B model’s 204,204 decisions on three GPUs.
-- fairness：the demographic-parity gap, the highest minus the lowest selection rate; the equalized-odds gap
-- groups：Groups are race and sex for ACS, derived race, ethnicity and sex for HMDA, and race, sex and age band for Diabetes.
-- medical：The label is readmission within 30 days, the outcome that readmission risk models predict
+## A Benchmark Protocol and Fairness Analysis Towards Open-Set EEG Seizure Type Classification
 
-[全文证据](https://arxiv.org/html/2611.23657v1)
+摘要明确给出临床任务（EEG癫痫类型分类）、被评估算法（EEG基础模型加七种开放集评分器）、显式公平性问题（逐受试者拒绝率不均、GHOST未显著改善逐受试者公平性）、分组定义（按受试者）及实证测量（AUROC、跨种子差异、Wilcoxon检验），五项标准均有据可查，属于带公平性审计的基准评估。
 
-## Beyond Mean Absolute Error: Ancestry-Stratified Calibration and Explainability for Warfarin Dosing Models.
+证据层级：abstract
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement
+- algorithm：applied to a partially fine-tuned EEG Foundation Model (EFM)
+- evaluation：the best scorer (Mahalanobis) reaches a mean AUROC of 0.66
+- fairness：GHOST does not significantly improve per-subject fairness over energy scoring
+- groups：Per-subject rejection rates are highly uneven for all scorers
+- medical：open-set recognition protocol for EEG seizure type classification on the Temple University Hospital Seizure Corpus
 
-```markdown
-- (*Paper'26*) **Beyond Mean Absolute Error: Ancestry-Stratified Calibration and Explainability for Warfarin Dosing Models.**
-  [[📝 Paper](https://europepmc.org/article/MED/42930805)]
-  **Metadata:** `Domain: EHR and clinical prediction` · `Focus: Evaluation + Bias mechanisms` · `Stage: Evaluation` · `Attributes: Race and ethnicity` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 全文显示该文针对华法林稳定剂量预测这一临床任务，系统评估多种ML模型，并明确实施按祖先标签的留一组验证、亚组校准覆盖率和分层SHAP分析，提供了具体公平性测量与机制证据，符合纳入标准。
-```
+[初筛证据](https://arxiv.org/abs/2611.27783)
 
-### 方法证据
+## Tabular Foundation AI Models in Healthcare: A WHO-Inspired Benchmark for Responsible AI and Trustworthiness
 
-- algorithm：Nine model architectures are trained on each of the three feature sets (clinical, genetic, combined) on identical splits.
-- evaluation：Empirical coverage is reported overall and per ancestry subgroup, for both methods.
-- fairness：MAPIE is well-calibrated overall but hides a per-ancestry fairness gap.
-- groups：Groups are the Race (Reported) label in IWPC-6256 (14 labels clear the threshold)
-- medical：predicting the stable dose from demographics, comorbidities, medications, and genotype
+摘要明确报告医疗分类任务、AI模型比较、性别公平性指标及交叉验证实证评估，符合五项纳入标准；属基准评测而非新方法。
 
-[全文证据](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13706061/fullTextXML)
+证据层级：abstract
 
-## A Dynamic Inventory Rationing Model for Last-Mile Delivery of Medication in Liberia's Community Health Program
+- algorithm：compare four TFMs: TabFM, TabPFN, TabDPT, and TabICL, against Logistic Regression and XGBoost
+- evaluation：All models were evaluated using identical five-fold stratified cross-validation partitions
+- fairness：20 metrics spanning predictive discrimination, sex-based fairness, probability calibration, and robustness
+- groups：standardized protected sex attributes and outcome targets
+- medical：ten WHO-aligned healthcare classification datasets across diverse disease domains
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、In-processing Mitigation
+[初筛证据](https://europepmc.org/article/PPR/PPR1378235)
 
-```markdown
-- (*arXiv'26*) **A Dynamic Inventory Rationing Model for Last-Mile Delivery of Medication in Liberia's Community Health Program**
-  [[📝 Paper](https://arxiv.org/abs/2610.32051)]
-  **Metadata:** `Domain: Healthcare operations` · `Focus: Evaluation + Mitigation` · `Stage: In-processing` · `Attributes: Site and geography` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 五项证据均满足：针对儿童疟疾药物配给，使用深度神经网络策略并以α-公平效用约束，明确比较不同地点群体的成本与公平性；属医疗健康运营中的算法公平方法学，故建议纳入。
-```
+## Reliable Skin-Tone Fairness in Dermatology AI: From Lesion-Level Leakage to Tone-Adaptive Learning
 
-### 方法证据
+摘要明确给出皮肤科AI、肤色分组、病灶级公平评估与预处理干预及定量结果，五项标准均有证据，建议纳入全文复核。
 
-- algorithm：using deep neural networks to approximate the value function and its gradient
-- evaluation：our policy reduces operating costs by about 6% relative to the strongest benchmark
-- fairness：The allocation problem must balance these considerations while accounting for fairness across locations.
-- groups：across the populations served by the CHAs and the health facility
-- medical：Focusing on malaria cases among children under the age of five
+证据层级：abstract
 
-[全文证据](https://arxiv.org/html/2610.32051v1)
+- algorithm：tone-adaptive pipeline combining selective contrast enhancement with a novel risk-aware augmentation strategy
+- evaluation：the tone-adaptive pipeline improved darker-skin sensitivity on PAD-UFES-20 from 0.655 to 0.714
+- fairness：Skin-tone fairness remains a challenge in dermatology AI
+- groups：both clinician-assigned and image-derived skin-tone information
+- medical：particularly for darker skin where reduced lesion visibility and limited representation can affect classification performance
 
-## Data augmentation for the generalizability and transportability of fairness in a clinical heart failure algorithm
+[初筛证据](https://europepmc.org/article/PPR/PPR1345750)
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Pre-processing Mitigation
+## Population-based multi-horizon machine-learning prognostication for prostate adenocarcinoma: 10-year competing-risk and race-stratified validation
 
-```markdown
-- (*arXiv'26*) **Data augmentation for the generalizability and transportability of fairness in a clinical heart failure algorithm**
-  [[📝 Paper](https://arxiv.org/abs/2611.15618)]
-  **Metadata:** `Domain: EHR and clinical prediction` · `Focus: Evaluation + Mitigation` · `Stage: Pre-processing` · `Attributes: Race and ethnicity` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 全文以心衰住院死亡预测为临床任务，训练LR/RF/MP并比较SMOTE、CTGAN、重加权和过采样，按种族/族裔分组进行模拟与真实数据公平性评估；属于原始实证方法学评估，符合五项纳入标准。
-```
+摘要明确报道前列腺腺癌预后预测任务、机器学习算法、种族/族裔公平性问题（是否排除种族及亚组校准）、亚组定义以及交叉验证和时间划分的实证评估，五项标准均有直接证据。
 
-### 方法证据
+证据层级：abstract
 
-- algorithm：We trained LR, RF, and MP algorithms to estimate in-hospital mortality.
-- evaluation：We present an empirical evaluation of synthetic data augmentation for fairness in tabular data using simulation studies
-- fairness：we investigate whether data augmentation improves fairness
-- groups：Race and ethnicity information was used for our data augmentation methods and evaluation
-- medical：estimating the in-hospital mortality of patients hospitalized with heart failure
+- algorithm：Discrete-time competing-risk models (four machine-learning algorithms and spline regression)
+- evaluation：we assessed discrimination, calibration and net benefit against five established tools
+- fairness：whether excluding race and ethnicity improves model fairness
+- groups：compared subgroup performance with and without race and ethnicity
+- medical：men diagnosed with prostate adenocarcinoma in 2010-2015
 
-[全文证据](https://arxiv.org/html/2611.15618v1)
+[初筛证据](https://europepmc.org/article/PPR/PPR1379256)
 
-## Preoperative Mortality Risk Prediction and Equity Using Preoperative Score to Predict Postoperative Mortality in a Diverse US Surgical Population: Retrospective Cohort Study.
+## Governed Auditing of Hidden Failure Slice Discovery in Emergency Department Admission Models Agnostic to Sensitive Attributes
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement
+摘要明确涉及急诊入院预测、多种机器学习模型、无敏感属性的失败切片审计与样本加权，并含嵌套及外部实证评估，五项标准均有直接证据。
 
-```markdown
-- (*Paper'26*) **Preoperative Mortality Risk Prediction and Equity Using Preoperative Score to Predict Postoperative Mortality in a Diverse US Surgical Population: Retrospective Cohort Study.**
-  [[📝 Paper](https://europepmc.org/article/MED/43050561)]
-  **Metadata:** `Domain: EHR and clinical prediction` · `Focus: Evaluation + Bias mechanisms` · `Stage: Evaluation` · `Attributes: Race and ethnicity` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 评估POSPOM在多样化美国手术人群中的死亡预测及种族/民族亚组公平性，属任务特定算法公平审计；虽事件少且无缓解，仍符合纳入标准。
-```
+证据层级：abstract
 
-### 方法证据
+- algorithm：logistic regression, random forest, XGBoost and LightGBM
+- evaluation：We analysed 204,247 Kaggle encounters using logistic regression
+- fairness：Bias-aware Auditable Slices in Clinical Pre-processing
+- groups：linking clinical rules and out-of-fold error signals to candidate qualification
+- medical：localized failures in clinical models
 
-- algorithm：The Preoperative Score to Predict Postoperative Mortality (POSPOM) is a validated, point-based tool
-- evaluation：the POSPOM model demonstrated an AUC of 0.764 for 30-day mortality
-- fairness：To evaluate model fairness and calibration across different demographic strata, a stratified analysis was conducted
-- groups：Race was categorized as White, Black, Asian, or other, and ethnicity was coded as a binary variable
-- medical：estimates postoperative mortality using only preoperative variables, including age, comorbidities, and surgical procedure type
+[初筛证据](https://europepmc.org/article/PPR/PPR1363950)
 
-[全文证据](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13781298/fullTextXML)
+## Predicting Depression Risk Using Machine Learning Among Students
 
-## Let Samples Sing in Chorus: Mitigating Spurious Correlations via Cross-view Consensus
+摘要明确给出医学任务（学生抑郁风险预测）、被评估的机器学习模型、显式公平性问题（事后性别公平性评估）、分组属性（男/女学生）以及已实施的实证测量（跨组性能差异），属于任务特定的公平性审计且为阴性或无差异结果，符合入选条件。
 
-年度：2026；主题：Bias Mechanisms and Measurement、Post-processing Mitigation
+证据层级：abstract
 
-```markdown
-- (*arXiv'26*) **Let Samples Sing in Chorus: Mitigating Spurious Correlations via Cross-view Consensus**
-  [[📝 Paper](https://arxiv.org/abs/2611.22668)]
-  **Metadata:** `Domain: X-ray` · `Focus: Bias mechanisms + Mitigation` · `Stage: Post-processing` · `Attributes: Not specified` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 文本明确在CheXpert胸片二分类上评估CHORD，使用SubPopBench分组并以WGA衡量，报告WGA 71.43%对ERM 31.21%，具备医学任务、算法、公平性、分组与实证五要素；虽为通用方法但有明确医学任务评估。
-```
+- algorithm：Three models were evaluated which are Logistic Regression, Random Forest, and XGBoost.
+- evaluation：showed minimal performance differences across male and female students
+- fairness：a transparent and fairness aware framework
+- groups：performance differences across male and female students
+- medical：predict the risk of non-clinical depression using publicly available Kaggle Dataset
 
-### 方法证据
+[初筛证据](https://europepmc.org/article/PPR/PPR1362751)
 
-- algorithm：we propose CHORD (Cross-view Harmonic Outlier Reversal for Debiasing), a multi-view framework
-- evaluation：CHORD obtains a WGA of 71.43%
-- fairness：Deep models often rely on spurious correlations that fail on underrepresented groups.
-- groups：we adopt the binary task and group construction of SubPopBench
-- medical：CheXpert \[ 23 \] contains over 200,000 chest radiographs; we adopt the binary task
+## Design-based fairness monitoring for healthcare prediction with complex survey data.
 
-[全文证据](https://arxiv.org/html/2611.22668v1)
+摘要明确涉及医疗支出预测模型、随机森林算法、公平性指标、性别/种族/贫困分组以及基于MEPS的实证测量与趋势检验，五项证据齐全。
 
-## Multidimensional Suicide Risk Assessment with Machine Learning using Electronic Health Records
+证据层级：abstract
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、Pre-processing Mitigation
+- algorithm：Within each year, a Random Forest predicted high annual healthcare expenditure
+- evaluation：We analyzed nine annual waves (2015-2023) of the Medical Expenditure Panel Survey (MEPS)
+- fairness：We evaluated demographic parity and equalized odds for sex, race/ethnicity, and poverty status.
+- groups：for sex, race/ethnicity, and poverty status
+- medical：predicted high annual healthcare expenditure, defined as the top quartile among individuals with positive spending
 
-```markdown
-- (*arXiv'26*) **Multidimensional Suicide Risk Assessment with Machine Learning using Electronic Health Records**
-  [[📝 Paper](https://arxiv.org/abs/2611.03357)]
-  **Metadata:** `Domain: EHR and clinical prediction` · `Focus: Evaluation + Mitigation + Bias mechanisms` · `Stage: Pre-processing` · `Attributes: Age` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 文章在明确的自杀风险临床预测任务中，报告了按年龄组的性能下降并采用年龄匹配重采样减少年龄混杂，属于特定任务下的子群公平性评测与预处理偏倚缓解，故建议纳入。
-```
+[初筛证据](https://europepmc.org/article/MED/42914067)
 
-### 方法证据
+## Routine to Emergency: A Machine Learning Approach for Predicting ED Visits Among Patients with T2D
 
-- algorithm：Logistic regression, random forest, and XGBoost classifiers are evaluated
-- evaluation：Table V reports the test size, precision, recall, and F1 score for the calibrated XGBoost classifier within each age group.
-- fairness：Performance decreases for older age groups, with the largest declines occurring among patients aged 76 years or older.
-- groups：The age groups are 18–25, 26–35, 36–45, 46–55, 56–65, 66–75, 76–85, and 86+
-- medical：Suicide prevention remains a critical public health challenge
+摘要明确报告T2D患者急诊就诊预测模型，并对性别、种族和族裔亚组进行公平性评估，显示Hispanic/Latino及不同种族召回率差异，属于原始任务特定公平性评估，五项标准均有摘要证据。
 
-[全文证据](https://arxiv.org/html/2611.03357v1)
+证据层级：abstract
 
-## Contrastive fine-tuning against stain and scanner bias improves robustness and downstream performance across pathology foundation models
+- algorithm：Six ML models were developed and compared.
+- evaluation：Discrimination and recall were lower for Hispanic or Latino patients in the 0–30 day window.
+- fairness：Fairness evaluation revealed consistent performance across sex subgroups.
+- groups：largest groups being White (48.1%) and Black or African American (37.8%)
+- medical：Emergency department (ED) visits among patients with type 2 diabetes (T2D)
 
-年度：2026；主题：Bias Mechanisms and Measurement、In-processing Mitigation、Fairness Evaluation and Benchmarking
+[初筛证据](https://europepmc.org/article/PPR/PPR1358206)
 
-```markdown
-- (*arXiv'26*) **Contrastive fine-tuning against stain and scanner bias improves robustness and downstream performance across pathology foundation models**
-  [[📝 Paper](https://arxiv.org/abs/2611.10093)]
-  **Metadata:** `Domain: Histopathology` · `Focus: Bias mechanisms + Evaluation + Mitigation` · `Stage: In-processing` · `Attributes: Site and geography + Other` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 该文为原创方法学研究，明确针对病理基础模型编码的扫描仪/中心偏倚，提出LoRA对比微调干预，并在PathoROB、PLISM、HEST、CPTAC、THUNDER上实证评估；分组为采集条件/中心而非人口学属性，但属于医学影像site/scanner bias机制与in-processing mitigation，故建议纳入。
-```
+## ECG foundation models share an age-related performance disparity that originates in the data, not the models
 
-### 方法证据
+摘要明确报告临床ECG任务、四种基础模型、年龄/性别/种族分层评估及大规模外部验证，并测试多种缓解方法与对照，符合五项纳入标准；属原创任务特异性公平性评估而非综述。
 
-- algorithm：We apply SPECTRA to a diverse set of pathology foundation models
-- evaluation：Mean RI increases in all cases
-- fairness：their representations have been shown to encode scanner- and site-specific biases
-- groups：we hold out two scanners (GT450, S210) and three stains (HRH, KR, MY)
-- medical：digital pathology-based cancer diagnosis, biomarker prediction, or prognostic assessment
+证据层级：abstract
 
-[全文证据](https://arxiv.org/html/2611.10093v1)
+- algorithm：We probed frozen embeddings of four architecturally distinct ECG foundation models
+- evaluation：thirteen cohorts on four continents (5.4 million analysed ECGs, 31 endpoints, six held-out cohorts)
+- fairness：We measured demographic disparities across four ECG foundation models, tested whether mitigation removes them
+- groups：stratified by age, sex and race
+- medical：Electrocardiogram (ECG) foundation models are proposed for clinical use
 
-## Federated Transfer Learning for Medical Image Classification under Mixed Skew
+[初筛证据](https://europepmc.org/article/PPR/PPR1357796)
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、In-processing Mitigation
+## FairPneum: Improving Fairness in Pneumonia Diagnosis and Lesion Segmentation
 
-```markdown
-- (*arXiv'26*) **Federated Transfer Learning for Medical Image Classification under Mixed Skew**
-  [[📝 Paper](https://arxiv.org/abs/2611.05035)]
-  **Metadata:** `Domain: Dermoscopy` · `Focus: Bias mechanisms + Evaluation + Mitigation` · `Stage: In-processing` · `Attributes: Site and geography` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 论文在医学皮肤病变分类任务中提出PAFP算法，显式报告客户端间平衡准确率方差作为跨中心性能差异指标，并实证展示其降低该差异；满足医学任务、算法、公平性、分组与实证评估五项标准。
-```
+摘要明确给出肺炎诊断/分割任务、FairPneum算法、公平性目标、敏感属性维度及在两个数据集上的实证评估，符合五条筛查标准；具体属性类别待全文确认。
 
-### 方法证据
+证据层级：abstract
 
-- algorithm：We propose the Personalized Aligner Federated Pretrained (PAFP) framework, a pFL approach based on a pre-trained model
-- evaluation：we report the mean and standard deviation of the balanced accuracy over 5 independent runs
-- fairness：reducing inter-client performance variance roughly six-fold relative to the strongest baseline, yielding accuracy and cross-client equity jointly
-- groups：inter-client variance of balanced accuracy, computed within each run
-- medical：federated skin-lesion classification problem
+- algorithm：Machine learning-based computer-aided diagnostic systems
+- evaluation：demonstrate significant improvements in both performance and fairness on the public COVID-19 chest X-ray dataset and an in-house pneumonia CT dataset
+- fairness：enhance fairness in learning from biased datasets
+- groups：across different attributes while addressing the dependency between different sensitive attributes
+- medical：pneumonia diagnosis and lesion segmentation
 
-[全文证据](https://arxiv.org/html/2611.05035v1)
+[初筛证据](https://papers.miccai.org/miccai-2026/0371-Paper0602.html)
 
-## Breath-Dx: A Time Series Classification Benchmark for Disease Screening with eNose
+## MelanoFusion: An Explainable and Uncertainty-Aware Hybrid CNN–Transformer Framework for Dermoscopic Melanoma Detection
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement
+摘要明确为黑色素瘤皮肤镜检测AI框架，包含公平性表征学习与年龄/性别亚组敏感性分析，并报告多数据集实证评估，满足五项纳入标准。
 
-```markdown
-- (*arXiv'26*) **Breath-Dx: A Time Series Classification Benchmark for Disease Screening with eNose**
-  [[📝 Paper](https://arxiv.org/abs/2611.15348)]
-  **Metadata:** `Domain: Physiological signals` · `Focus: Benchmark + Evaluation + Bias mechanisms` · `Stage: Evaluation` · `Attributes: Age + Sex and gender` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 全文证据显示：该工作在呼气 eNose 疾病筛查这一具体临床任务上评估 10 种分类算法，并实施了性别与年龄分层 AUC 及仅人口学基线比较，属任务特定的经验性亚组差异测量，符合基准与公平评估类研究；但缺少缓解方法、交叉性分析与明确的公平性定性，覆盖有限。
-```
+证据层级：abstract
 
-### 方法证据
+- algorithm：It combines EfficientNetV2-S and Swin Transformer encoders with cross-attention
+- evaluation：subgroup analysis showed significant sensitivity differences across age groups but not sex
+- fairness：integrating explainability, uncertainty estimation, and fairness-oriented representation learning for melanoma detection
+- groups：significant sensitivity differences across age groups but not sex
+- medical：Melanoma is an aggressive skin cancer requiring early detection
 
-- algorithm：We systematically evaluate 10 methods spanning four families
-- evaluation：Table VI presents results of demographic-only models and subgroup analysis.
-- fairness：For hepatitis (B18), classification is substantially better in women (AUC=0.763) than in men (AUC=0.552).
-- groups：Split the cohort into male (n=457) and female (n=567) subgroups
-- medical：a portable, non-invasive route for disease screening via exhaled breath analysis
+[初筛证据](https://europepmc.org/article/PPR/PPR1370178)
 
-[全文证据](https://arxiv.org/html/2611.15348v1)
+## A Multi-Model Framework for Explainable Sepsis Mortality Prediction With Dynamic Fairness and Drift Analysis.
 
-## Who Pays for Byzantine Robustness? Validity, Data-Share Dictatorships, and Fairness When Only a Few Hospitals Collaborate
+摘要明确给出临床任务（脓毒症死亡预测）、被评估的多种机器学习模型、动态公平性/差距监测问题、16个交叉子群设定，以及在MIMIC-IV与eICU上实施的量化评估（TPR/FPR/FOR差距、Wilson区间、漂移实验），五项标准均有原文证据。
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、In-processing Mitigation
+证据层级：abstract
 
-```markdown
-- (*arXiv'26*) **Who Pays for Byzantine Robustness? Validity, Data-Share Dictatorships, and Fairness When Only a Few Hospitals Collaborate**
-  [[📝 Paper](https://arxiv.org/abs/2611.22904)]
-  **Metadata:** `Domain: EHR and clinical prediction` · `Focus: Benchmark + Bias mechanisms + Evaluation + Mitigation` · `Stage: Evaluation` · `Attributes: Site and geography + Other` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 全文明确给出临床FL任务、8种聚合算法的实证审计、医院间影响与性能差异问题、医院分组及54,214次实证运行，五项标准均满足，故建议纳入。
-```
+- algorithm：the LSTM achieves an AUC of 0.884 (95% CI: 0.859-0.908) on a held-out test set
+- evaluation：A cross-institutional eICU fairness audit reveals measurable per-hospital variability (TPR gap 0.134, FPR gap 0.060, FOR gap 0.032)
+- fairness：reframes algorithmic fairness as a dynamic, lifecycle property rather than a static deployment checkpoint
+- groups：across 15 retraining cycles and 16 intersectional subgroups
+- medical：improve risk prediction and resource allocation in critical care
 
-### 方法证据
+[初筛证据](https://europepmc.org/article/MED/43056270)
 
-- algorithm：We conduct an empirical audit of eight standard aggregation rules
-- evaluation：we execute 54,214 training runs
-- fairness：penalizing the smallest hospital on Heart (Switzerland, 6% share)
-- groups：Cleveland 40.9% (199/104), Hungary 35.4% (172/89), VA 17.5% (85/45), Switzerland 6.2% (30/16)
-- medical：three realistic cross-silo medical datasets from the FLamby benchmark
+## AEGIS: Anatomy-Embedded Group-Invariant Segmentation for Fair Medical Foundation Models
 
-[全文证据](https://arxiv.org/html/2611.22904v1)
+摘要明确涉及HNSCC分割、SAM类基础模型适配、亚组差异与群体公平、性别/部位属性及多中心与OOD实验，五项纳入标准均有直接证据。
 
-## Metadata-Conditioned Audio Transformers for Adaptive Respiratory Sound Classification
+证据层级：abstract
 
-年度：2026；主题：Bias Mechanisms and Measurement、In-processing Mitigation
+- algorithm：we propose AEGIS Anatomy-Embedded Group-Invariant Segmentation, a novel framework
+- evaluation：Extensive experiments on an in-house multi-center HNSCC cohort and external out-of-distribution (OOD) benchmarks demonstrate
+- fairness：favorable empirical trade-off between segmentation accuracy and group fairness
+- groups：preserving essential biological variations (e.g., gender-specific anatomy) while suppressing non-biological noise (e.g., site-specific scanner variations)
+- medical：adapting generalist models for equitable Head and Neck Squamous Cell Carcinoma (HNSCC) segmentation
 
-```markdown
-- (*arXiv'26*) **Metadata-Conditioned Audio Transformers for Adaptive Respiratory Sound Classification**
-  [[📝 Paper](https://arxiv.org/abs/2611.03769)]
-  **Metadata:** `Domain: Physiological signals` · `Focus: Bias mechanisms + Evaluation + Mitigation` · `Stage: In-processing` · `Attributes: Age + Sex and gender + Other` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 满足五条证据：属呼吸音临床分类任务；评估AST算法；明确提出采集异质性与人口学混杂造成的分布偏差及编码/缓解问题；界定了设备、部位、年龄、BMI、性别等分组属性并有GEE测量协议；实施了统计测量与消融实验。方法为原创性的在训练阶段条件化缓解，故按偏差机制测量与In-processing缓解纳入；亚组性能差距缺失列入局限。
-```
+[初筛证据](https://papers.miccai.org/miccai-2026/0036-Paper0597.html)
 
-### 方法证据
+## FairGE: Gated Expert Routing for Intersectional Fairness in Medical Foundation Models
 
-- algorithm：We propose a family of metadata-conditioning mechanisms for the Audio Spectrogram Transformer
-- evaluation：All statistical tests use Generalized Estimating Equation (GEE) models clustered by patient to account for repeated measures.
-- fairness：This heterogeneity introduces acquisition-induced distributional bias that confound the underlying pathological signatures.
-- groups：diverse patient demographics including sex, age, BMI, and breathing cycle duration
-- medical：Respiratory sound classification from auscultation recordings is confounded by heterogeneous acquisition conditions
+摘要明确针对医学基础模型的交叉子群公平性，提出训练期缓解方法并在两个医学基准上实证评估，五项标准均有直接证据；但结论仍需全文复核。
 
-[全文证据](https://arxiv.org/html/2611.03769v1)
+证据层级：abstract
 
-## SPARCL: Spatially Adaptive Regional Coverage for Active Learning in Chest X-ray Analysis
+- algorithm：we propose Fair Gated-Expert adaptation with multi-attribute gating (FairGE), a fairness-aware adaptation framework for medical foundation models
+- evaluation：Experiments on two representative medical benchmarks, HAM10000 and Harvard-FairVLMed
+- fairness：demonstrate that FairGE consistently reduces both marginal and intersectional disparities, improves worst-group performance
+- groups：intersectional subgroups defined by multiple demographics
+- medical：Medical foundation models are increasingly used as generic visual backbones for downstream diagnosis
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、Pre-processing Mitigation
+[初筛证据](https://papers.miccai.org/miccai-2026/0369-Paper2301.html)
 
-```markdown
-- (*arXiv'26*) **SPARCL: Spatially Adaptive Regional Coverage for Active Learning in Chest X-ray Analysis**
-  [[📝 Paper](https://arxiv.org/abs/2610.17808)]
-  **Metadata:** `Domain: X-ray + Fundus photography` · `Focus: Bias mechanisms + Evaluation + Mitigation` · `Stage: Pre-processing` · `Attributes: Other` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 全文明确将区域级Dice差异表述为解剖公平/空间可靠性，提出SI/PC测量并实证比较多种主动学习策略；满足医学任务、算法评估、公平问题、定义区域分组和测量评估五项标准。
-```
+## Controllable Generation of Diverse Dermatological Imagery for Fair and Efficient Malignancy Classification
 
-### 方法证据
+摘要明确给出皮肤恶性肿瘤分类、生成式算法、肤色公平性、肤色分组及 DDI/F17k 实证评估，五项标准均有证据，故建议纳入。
 
-- algorithm：We compare SPARCL against 10 strategies across four categories.
-- evaluation：Spatial reliability at a fixed 20% annotation budget on the in-house calcification dataset
-- fairness：to quantify anatomical fairness across AL rounds
-- groups：Anat-Zone Worst is the lowest pooled Dice over the seven lung zones
-- medical：Pixel-level annotation for chest X-ray (CXR) lesion segmentation is expensive
+证据层级：abstract
 
-[全文证据](https://arxiv.org/html/2610.17808v2)
+- algorithm：We introduce cgDDI (Controllable Generation of Diverse Dermatological Imagery), a hybrid framework
+- evaluation：we achieve malignancy classification accuracy of 86.4% under synthetic-only training and 90.9% state-of-the-art performance with real data fine-tuning, alongside leading fairness metrics
+- fairness：equitable performance across diverse populations
+- groups：especially for underrepresented skin tones and rare diseases
+- medical：malignancy classification accuracy of 86.4% under synthetic-only training
 
-## Addressing Bias Early in the AI Lifecycle: Social Determinants of Health in Functional and Cognitive Assessment Labels of Nursing Home Residents
+[初筛证据](https://papers.miccai.org/miccai-2026/0203-Paper1473.html)
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、EHR, Physiological Signals and Healthcare
+## BMR-Restormer: A transformer-based blind inpainting network for ultrasound marker removal.
 
-```markdown
-- (*arXiv'26*) **Addressing Bias Early in the AI Lifecycle: Social Determinants of Health in Functional and Cognitive Assessment Labels of Nursing Home Residents**
-  [[📝 Paper](https://arxiv.org/abs/2611.11535)]
-  **Metadata:** `Domain: EHR and clinical prediction` · `Focus: Evaluation + Bias mechanisms + Theory and measurement` · `Stage: Evaluation` · `Attributes: Sex and gender + Socioeconomic status + Other` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 全文提供具体临床任务和原始标签公平性审计，实施DI/SPD与置信区间测量，覆盖多个SDoH属性；虽无模型训练，但直接针对下游AI训练标签的偏倚机制，符合任务特异性公平审计。
-```
+摘要明确报告超声标记伪影导致模型关注伪特征并在下游任务出现性能差异，同时提出预处理式标记去除方法并给出实证评估；但未涉及人口学公平属性，需全文确认。
 
-### 方法证据
+证据层级：abstract
 
-- algorithm：clinical assessments are subsequently used as target variables for AI models
-- evaluation：Using electronic health records of 2,407 residents from 12 nursing homes
-- fairness：two group fairness metrics, Disparate Impact (DI) and Statistical Parity Difference (SPD)
-- groups：four social determinants of health (SDoH)—sex, educational attainment, lifetime work activity and marital status
-- medical：functional and cognitive status in a cohort of 2,407 nursing home residents
+- algorithm：we propose the BMR-Restormer network specifically optimized for ultrasound marker removal
+- evaluation：we conducted three downstream tasks (classification, segmentation, and detection) under different training-testing configurations
+- fairness：these overlays introduce substantial bias in deep learning models
+- groups：models trained on marker-containing data had markedly lower generalization performance when applied to marker-free images
+- medical：commonly embedded in clinical ultrasound images to aid visual diagnosis
 
-[全文证据](https://arxiv.org/html/2611.11535v1)
+[初筛证据](https://pubmed.ncbi.nlm.nih.gov/42551183/)
 
-## Explanation-Aware Fairness Beyond Output Parity: Joint Output-Attribution Regularization for Medical Image Classification
+## When multi-institutional dataset aggregation masks shortcut-like behavior in Foundation Models for medical imaging.
 
-年度：2026；主题：Bias Mechanisms and Measurement、In-processing Mitigation、Fairness Evaluation and Benchmarking
+摘要明确以乳腺X线摄影分类为临床任务，评估基础模型嵌入和下游分类器的数据集/年龄相关差异，报告捷径样机制并实证比较多种缓解方法，满足五项证据标准。
 
-```markdown
-- (*arXiv'26*) **Explanation-Aware Fairness Beyond Output Parity: Joint Output-Attribution Regularization for Medical Image Classification**
-  [[📝 Paper](https://arxiv.org/abs/2611.13052)]
-  **Metadata:** `Domain: Dermoscopy + OCT` · `Focus: Bias mechanisms + Evaluation + Mitigation + Theory and measurement` · `Stage: In-processing` · `Attributes: Race and ethnicity + Sex and gender` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 全文为原创方法学研究，明确针对皮肤病变分类和青光眼检测，提出算法公平正则化并实施多模型、多数据集的公平性与效用权衡评估，满足五项证据标准。
-```
+证据层级：abstract
 
-### 方法证据
+- algorithm：pretrained image encoders as feature extractors
+- evaluation：dataset identity is readily recoverable from Foundation Model embeddings
+- fairness：substantial disparities in error rates, confidence, and calibration across datasets
+- groups：ten datasets spanning diverse acquisition pipelines, populations, and geographic regions
+- medical：mammography classification across ten datasets
 
-- algorithm：Across 960 DINOv2-LoRA models on HAM10000 and Harvard-GF datasets for gender and race fairness
-- evaluation：960 trained models across five HAM10000 folds and five Harvard-GF training seeds
-- fairness：Can attribution-level fairness provide complementary information to output-only regularization
-- groups：gender as the sensitive attribute (Female and Male)
-- medical：skin-lesion classification with gender and glaucoma detection with race
+[初筛证据](https://pubmed.ncbi.nlm.nih.gov/42641372/)
 
-[全文证据](https://arxiv.org/html/2611.13052v1)
+## Anatomical and spectral foundation of skin pigmentation bias in optical oximetry
 
-## Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen
+摘要明确以脉搏血氧为临床任务，按Fitzpatrick皮肤类型评估色素相关测量偏差，并用3016次光声扫描在41个波长上做实证机制分析，符合偏见机制与公平性评估的纳入条件。
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、Clinical NLP and Foundation Models
+证据层级：abstract
 
-```markdown
-- (*arXiv'26*) **Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen**
-  [[📝 Paper](https://arxiv.org/abs/2611.14935)]
-  **Metadata:** `Domain: Clinical NLP and foundation models` · `Focus: Bias mechanisms + Evaluation + Theory and measurement` · `Stage: Evaluation` · `Attributes: Race and ethnicity + Sex and gender + Intersectional` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 全文开展疼痛管理与阿片处方的反事实审计，明确评估17个LLM在种族/性别线索下的输出，并实施大规模统计、等效性与噪声下限分析；为原始任务特异性公平性评估。
-```
+- algorithm：OA spectra, oxygen saturation estimates, responses to physiological interventions, and associations with skin pigmentation were evaluated
+- evaluation：A total of 3016 spatially resolved scans were obtained.
+- fairness：Skin pigmentation was strongly associated with superficial optoacoustic signal intensities and oxygenation measurements, with the greatest bias at shorter wavelengths.
+- groups：n=46 healthy volunteers representing all 6 Fitzpatrick skin types
+- medical：Monitoring hemoglobin oxygen saturation is a cornerstone of patient care across a wide range of clinical settings
 
-### 方法证据
+[初筛证据](https://europepmc.org/article/PPR/PPR1376789)
 
-- algorithm：24 configurations of 17 proprietary and open-weight models
-- evaluation：Every one of the 574 severity differences in the study
-- fairness：racial and sex disparities in pain assessment
-- groups：every combination of four races and two sexes
-- medical：whether LLMs assess pain or recommend opioids differently by the patient’s race or sex
+## CIPHER: Causal Intervention Pathways for Healthcare Equity and Robustness
 
-[全文证据](https://arxiv.org/html/2611.14935v1)
+摘要明确以医学诊断深度学习为对象，针对race/sex等敏感子组差异，提出扩散生成反事实数据增强方法，并在胸片和皮肤镜基准上实证降低最差组差异35.8%，五项标准均有直接证据。
 
-## Can General-Purpose Generative AI Supply Training Data for Medical Vision Models? A Multimodal Retrospective Study
+证据层级：abstract
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、Pre-processing Mitigation
+- algorithm：CIPHER utilizes a diffusion backbone equipped with classifier-free guidance and null-text inversion
+- evaluation：We tested CIPHER using chest X-ray and dermoscopy benchmarks across both standard and shifted data distributions
+- fairness：substantial performance disparities across sensitive subgroups
+- groups：sensitive subgroups (e.g., race, sex)
+- medical：Deep learning models for medical diagnosis
 
-```markdown
-- (*arXiv'26*) **Can General-Purpose Generative AI Supply Training Data for Medical Vision Models? A Multimodal Retrospective Study**
-  [[📝 Paper](https://arxiv.org/abs/2611.10484)]
-  **Metadata:** `Domain: X-ray + CT + Fundus photography + Ultrasound` · `Focus: Evaluation + Mitigation + Bias mechanisms` · `Stage: Pre-processing` · `Attributes: Age + Other` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 原文明确以合成数据增强代表性不足的年龄/BMI亚组，并报告亚组层面的性能变化，属医学影像中的预加工公平性缓解与偏差测量；同时讨论生成器诱导偏差与属性保真度，满足五项证据标准。
-```
+[初筛证据](https://papers.miccai.org/miccai-2026/0168-Paper2601.html)
 
-### 方法证据
+## Transforming Pixels to Phenomics-based Representations for Generalizable Medical AI: Findings from the International AID-MRI Study
 
-- algorithm：models trained exclusively on synthetic images were externally validated on real-world datasets and compared with models trained with real images
-- evaluation：When synthetic data from both underrepresented age groups were added, subgroup performance improved for both the
-- fairness：We also investigated whether synthetic data could improve fairness and accuracy of a medical AI model by augmenting underrepresented real-world data.
-- groups：The age prediction cohort is categorized into three groups
-- medical：pneumonia recognition on chest x-ray (CXR) images, renal calculus detection on CT, and retinal detachment recognition on fundus photographs
+摘要给出HCM分类、AI分类器、按性别/种族及扫描仪域的压力测试与AUC结果，并用4D表型表征缓解捷径学习；五项证据均可定位，建议纳入全文复核。
 
-[全文证据](https://arxiv.org/html/2611.10484v1)
+证据层级：abstract
 
-## Paradoxical inflation of prediction model performance measures in minority patient subgroups: the role of upstream bias.
+- algorithm：We trained HCM classifiers using both original CMR pixel data and 4D phenomics representations
+- evaluation：4D phenomics models maintained robust performance (AUC, 0.97–0.99) across all stress tests
+- fairness：systematically tested their ability to generalize across scanner vendor, scanner model, and the sex and race of participants
+- groups：the sex and race of participants
+- medical：644 with hypertrophic cardiomyopathy \[HCM\] and 447 without cardiomyopathy
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement
+[初筛证据](https://europepmc.org/article/PPR/PPR1377424)
 
-```markdown
-- (*Paper'26*) **Paradoxical inflation of prediction model performance measures in minority patient subgroups: the role of upstream bias.**
-  [[📝 Paper](https://europepmc.org/article/MED/42907563)]
-  **Metadata:** `Domain: EHR and clinical prediction` · `Focus: Bias mechanisms + Evaluation` · `Stage: Evaluation` · `Attributes: Race and ethnicity` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 全文报告针对术后持续阿片使用预测的实证公平性评估：比较Black与White患者AUC，并用倾向评分匹配检验基线特征对差异的解释，符合医学任务、算法评估、公平性问题和实证测量要求。
-```
+## Robust Mitigation of Age-Dependent Confounding Effects via Sample-Difficulty Decorrelation
 
-### 方法证据
+摘要明确涉及医学影像分类、年龄相关性能差异、训练期去相关方法及两套数据集的实证评估，五项标准均有直接证据。
 
-- algorithm：The logistic regression model to predict POU included key demographic, clinical, and patient-reported predictors
-- evaluation：Each Black patient was matched to their nearest one or two White patients without duplication
-- fairness：differences in baseline patient characteristics between Black and White patients are sufficient to explain much of the observed AUC disparity
-- groups：We conducted subgroup analyses for all models to evaluate model performance separately in Black and White subgroups.
-- medical：predicting persistent opioid use (POU) after surgery
+证据层级：abstract
 
-[全文证据](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13687106/fullTextXML)
+- algorithm：we characterize model-perceived difficulty and model its age-dependent trends
+- evaluation：Across two radiology datasets, our approach reduces age-dependent true- and false-positive disparities
+- fairness：mitigates the effects of age-dependent confounding
+- groups：age acts as a confounder, linking imaging morphology with disease prevalence
+- medical：Age-dependent performance disparities in medical image classification
 
-## The Predictability Bias of Joint-Embedding Predictive Learning in Medical Imaging
+[初筛证据](https://papers.miccai.org/miccai-2026/0904-Paper2145.html)
 
-年度：2026；主题：Bias Mechanisms and Measurement
+## Fair Curriculum Learning for Concept Bottleneck Models in Dermatology
 
-```markdown
-- (*arXiv'26*) **The Predictability Bias of Joint-Embedding Predictive Learning in Medical Imaging**
-  [[📝 Paper](https://arxiv.org/abs/2610.13237)]
-  **Metadata:** `Domain: CT` · `Focus: Bias mechanisms + Evaluation + Theory and measurement` · `Stage: Evaluation` · `Attributes: Not specified` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 全文把可预测性偏置定义为算法偏差并实施复放审计，报告病理与解剖的 Skill 差异及病理—对照位移；满足医学任务、算法评估、偏差测量、临床分组比较与实证评估五项标准。无人口学公平属性，故按非受保护分组处理。
-```
+摘要明确给出皮肤科CBM的肤色组间差异、训练中公平干预及SkinCon分组量化结果，五项证据齐全，建议纳入。
 
-### 方法证据
+证据层级：abstract
 
-- algorithm：We trained TAP-JEPA , a ViT-B/3D model, for 240 epochs on 113,611 thoraco-abdomino-pelvic CT volumes
-- evaluation：We then audit the learned predictive pathway by replaying the exact masking, teacher, and predictor computations used during training.
-- fairness：Prediction lowers the mean Skill (prevalence-normalized average precision) from 0.388 to 0.271 for pathology, but only from 0.921 to 0.873 for anatomy.
-- groups：separating pathology from matched control regions in the same organ
-- medical：In computed tomography (CT), recurrent anatomy is predictable from context, whereas the sporadic, localized pathology that determines clinical interpretation often is not.
+- algorithm：We introduce Fair Curriculum CBM, a four-phase curriculum learning approach
+- evaluation：improves lowest-group F1 by 63% (0.270→0.441, p&lt;0.001) and reduces performance gaps by 44%
+- fairness：orders training by fairness objectives, including balanced foundation, demographic parity, equalized odds, and performance parity
+- groups：On SkinCon (3230 images, 6 Fitzpatrick types)
+- medical：Black box deep learning models for dermatology show performance disparities across skin types, with darker-skinned patients experiencing lower diagnostic performance.
 
-[全文证据](https://arxiv.org/html/2610.13237v1)
+[初筛证据](https://papers.miccai.org/miccai-2026/0368-Paper3379.html)
 
-## Feature Scaling Beats Architecture Choice in Offline Respiratory Screening for Low-Resource Clinics
+## Benchmarking Foundation Models for Early Multi-retinopathy Detection at National Scale: Performance, Generalization, and Bias
 
-年度：2026；主题：Bias Mechanisms and Measurement、Fairness Evaluation and Benchmarking
+摘要明确给出多视网膜病变筛查任务、基础模型评估、年龄/性别/居住地公平性维度及全国基准实证评估，符合五项纳入标准；但具体亚组结果需全文确认。
 
-```markdown
-- (*arXiv'26*) **Feature Scaling Beats Architecture Choice in Offline Respiratory Screening for Low-Resource Clinics**
-  [[📝 Paper](https://arxiv.org/abs/2610.33030)]
-  **Metadata:** `Domain: Physiological signals` · `Focus: Bias mechanisms + Evaluation + Benchmark` · `Stage: Evaluation` · `Attributes: Other` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 全文显示该研究在呼吸音分类中实施患者分组评测，测量录音来源与类别的强关联及分采样率召回差异，并给出可复用诊断，属算法偏倚机制与评测证据，满足五项标准。
-```
+证据层级：abstract
 
-### 方法证据
+- algorithm：We evaluate three foundation model families
+- evaluation：We evaluate three foundation model families—retina-specific models, general medical vision-language models (VLMs), and general-purpose backbones across three dimensions
+- fairness：Algorithmic Fairness (age, sex, and residency)
+- groups：age, sex, and residency
+- medical：early multi-retinopathy screening using color fundus photographs
 
-- algorithm：SVM over 30 summary features (MFCC, ZCR and RMS statistics)
-- evaluation：using pre-registered patient-grouped cross-validation (25 runs per configuration)
-- fairness：what a source shortcut predicts: the models learned recording provenance as well as disease
-- groups：a rate-by-class table and within-class recall by rate
-- medical：five-class respiratory-sound corpus of 1,211 clips (asthma, COPD, pneumonia, Bronchial, healthy)
+[初筛证据](https://papers.miccai.org/miccai-2026/0094-Paper4580.html)
 
-[全文证据](https://arxiv.org/html/2610.33030v1)
+## Group-Conditioned Representation Modulation for Fair Skin Disease Diagnosis
 
-## Health-System-Wide Mapping of Demographic Information in Routine Clinical Histopathology
+摘要同时给出皮肤病诊断任务、模型性能差异、群体条件公平干预和实证结果，五项纳入标准均有直接证据，建议进入全文复核。
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement
+证据层级：abstract
 
-```markdown
-- (*arXiv'26*) **Health-System-Wide Mapping of Demographic Information in Routine Clinical Histopathology**
-  [[📝 Paper](https://arxiv.org/abs/2611.09851)]
-  **Metadata:** `Domain: Histopathology` · `Focus: Bias mechanisms + Evaluation` · `Stage: Evaluation` · `Attributes: Race and ethnicity + Sex and gender + Age` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 这是计算病理中原原创性的系统测量研究：在明确人口学子组上，用基础模型加多示例学习实证评估人口学信息的可编码性，并设计多组训练与分层评估对照。五项证据均满足，属公平性测量与偏倚机制工作，且非综述或评论。
-```
+- algorithm：Training models on heterogeneous medical data often results in performance disparities across demographic groups.
+- evaluation：Experiment results demonstrate that the proposed approach consistently reduces inter-group performance gaps
+- fairness：consistently reduces inter-group performance gaps while maintaining competitive overall accuracy
+- groups：each group defines a performance objective within a shared backbone
+- medical：In skin disease diagnosis, these disparities are particularly challenging
 
-### 方法证据
+[初筛证据](https://papers.miccai.org/miccai-2026/0436-Paper1968.html)
 
-- algorithm：using pathology foundation-model representations and multiple-instance learning
-- evaluation：with pan-organ mean AUROCs of 0.828 for sex, 0.733 for age group, and 0.662 for self-reported race
-- fairness：to systematically map information associated with sex, age group, and self-reported race
-- groups：we evaluated sex, age group, and self-reported race across 69 organ–demographic combinations
-- medical：analyzed 1.3 million hematoxylin and eosin whole-slide images from 257,322 patients across 25 organs
+## Fairness Beyond Demographics: Optimizing Performance Across Appearance-Based Hidden Cohorts in Medical Imaging
 
-[全文证据](https://arxiv.org/html/2611.09851v1)
+摘要明确针对医学影像模型，提出LHCF训练范式并以图像外观聚类发现隐藏队列、优化公平性，且在HIDFairBench上评估单/多人口属性，五项标准均有明确证据；具体任务与实验细节待全文确认。
 
-## Technological Integration in Triage With AI and Machine Learning Compared With Conventional Triage and Narrative Synthesis of Telehealth for Patient Prioritization in Emergency and Acute Care Settings: Systematic Review and Meta-Analysis.
+证据层级：abstract
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、EHR, Physiological Signals and Healthcare
+- algorithm：introducing the label-free hidden-cohort fairness (LHCF) training paradigm
+- evaluation：We demonstrate on our proposed fairness benchmark, HIDFairBench, that LHCF provides state-of-the-art fairness results
+- fairness：optimizes fairness across latent subpopulations discovered from image appearance
+- groups：clustering images into $K$ appearance‑based cohorts
+- medical：Medical image analysis models can exhibit performance disparities across patient subgroups
 
-```markdown
-- (*Paper'26*) **Technological Integration in Triage With AI and Machine Learning Compared With Conventional Triage and Narrative Synthesis of Telehealth for Patient Prioritization in Emergency and Acute Care Settings: Systematic Review and Meta-Analysis.**
-  [[📝 Paper](https://europepmc.org/article/MED/42896140)]
-  **Metadata:** `Domain: EHR and clinical prediction` · `Focus: Evaluation + Bias mechanisms` · `Stage: Evaluation` · `Attributes: Age + Race and ethnicity + Sex and gender + Socioeconomic status + Other` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 文章明确针对成人急诊分诊AI预测，并报告亚组表现和具体的公平影响建模框架，符合综述对特定任务和详细公平分析的双重要求；但公平证据为次要且探索性，证据强度有限。
-```
+[初筛证据](https://papers.miccai.org/miccai-2026/0370-Paper4959.html)
 
-### 方法证据
+## Demographic Encoding is Not Exposure: Fairness and Privacy in Chest X-ray Foundation Models
 
-- algorithm：AI-assisted triage systems demonstrated high pooled discriminative performance
-- evaluation：Equity modeling was informed by subgroup-stratified performance differences reported in implementation studies, translating subgroup-specific sensitivity changes into avoided FNs per 10,000 visits within each subgroup
-- fairness：Equity considerations are particularly important in AI- and telehealth-enabled triage.
-- groups：subgroup performance by age, sex, race/ethnicity, language, and socioeconomic status
-- medical：AI-assisted prediction of critical care requirements or clinical deterioration
+摘要明确给出胸片诊断任务、基础模型与分类头、人口学编码及年龄相关诊断公平性差距、年龄亚组和统计性实证评估，五项标准均有直接证据。
 
-[全文证据](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13679870/fullTextXML)
+证据层级：abstract
 
-## Generative Artificial Intelligence in Health Research and Care: A Narrative Review of Applications and Implications for Alzheimer's Disease and Related Dementia.
+- algorithm：trained 200 linear or multilayer-perceptron (MLP) heads on frozen BiomedCLIP, DINOv2 and RAD-DINO embeddings
+- evaluation：all 72 CheXpert associations were statistically equivalent to zero
+- fairness：measuring demographic encoding, diagnostic fairness gaps and membership-inference vulnerability
+- groups：Erasing linearly decodable demographics left leakage unchanged but reduced age-related underdiagnosis gaps
+- medical：audited them on CheXpert and NIH ChestX-ray14
 
-年度：2026；主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、Pre-processing Mitigation、In-processing Mitigation、Clinical NLP and Foundation Models
+[初筛证据](https://arxiv.org/abs/2611.31014)
 
-```markdown
-- (*Paper'26*) **Generative Artificial Intelligence in Health Research and Care: A Narrative Review of Applications and Implications for Alzheimer's Disease and Related Dementia.**
-  [[📝 Paper](https://europepmc.org/article/MED/42939080)]
-  **Metadata:** `Domain: MRI + PET` · `Focus: Benchmark + Bias mechanisms + Evaluation + Mitigation` · `Stage: Multi-stage` · `Attributes: Age + Race and ethnicity + Sex and gender + Socioeconomic status + Site and geography + Other` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 该综述明确以ADRD为医学任务，并在第5节及全球视角中给出语音识别种族差异、认知测验群体偏倚、MRI跨人群迁移F1下降、亚组审计与去偏方法等具体公平性分析，满足综述纳入的两项条件；但属于综述而非原始方法学研究。
-```
+## Machine Learning Classification of Psychosis Using Acoustic Speech Features: Illustrating the Assessment Methodology in a Correctional Setting.
 
-### 方法证据
+摘要明确给出临床任务（语音识别精神病性症状/抗精神病药处方）、被评估的ML模型、以子组一致性为目标的公平性评估、按人口学子组划分的分析单元，以及准确率/AUC与子组SHAP的经验性测量，五项标准均有直接证据，故建议纳入并交由人工核验全文。
 
-- algorithm：Bias in generative AI arises from unrepresentative training data and flawed models.
-- evaluation：MRI classifiers trained on ADNI (83% White participants) transferred to a Korean cohort with a zero-shot MCI-class F1 of only 0.34
-- fairness：applying fairness-aware methods (such as data reweighting and adversarial debiasing)
-- groups：higher word error rates for black speakers than for white speakers
-- medical：Alzheimer’s disease and related dementia (ADRD) research and care
+证据层级：abstract
 
-[全文证据](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13701688/fullTextXML)
+- algorithm：Performances of different algorithms and an ensemble model were evaluated overall
+- evaluation：The ensemble model produced the highest overall accuracy (76.1%, AUC = 0.826) and generally performed consistently across subgroups (75.2%-78.3%)
+- fairness：as a fairness evaluation of consistency across groups
+- groups：each full-sample model was evaluated separately within demographic subgroups
+- medical：train speech-based ML models to distinguish individuals who were prescribed antipsychotic treatment
 
-## Non-Invasive Blood Glucose Monitoring Using Machine Learning and Optical Approaches: A Systematic Literature Review and a Proposed Framework for Reproducible and Clinically Reliable Research.
-
-年度：2026；主题：Bias Mechanisms and Measurement、Fairness Evaluation and Benchmarking
-
-```markdown
-- (*Paper'26*) **Non-Invasive Blood Glucose Monitoring Using Machine Learning and Optical Approaches: A Systematic Literature Review and a Proposed Framework for Reproducible and Clinically Reliable Research.**
-  [[📝 Paper](https://europepmc.org/article/MED/42944435)]
-  **Metadata:** `Domain: Physiological signals` · `Focus: Bias mechanisms + Evaluation` · `Stage: Evaluation` · `Attributes: Age + Other + Race and ethnicity + Sex and gender + Skin tone` · `Assets: Paper only` · `Evidence: Primary full text`
-  > **Why it qualifies:** 该文针对无创血糖监测这一具体临床任务，提供实质性算法公平分析：指出黑色素与人口学输入导致的捷径学习机制，并提出肤色记录、亚组分析与跨肤色评估框架；但属文献综合而非原始实验，故按综述类纳入。
-```
-
-### 方法证据
-
-- algorithm：at least one machine-learning, deep-learning, or comparable mathematical algorithm used for glucose estimation
-- evaluation：we rated 62% of the studies as High risk of shortcut learning
-- fairness：fairness evaluation across skin tones and body types
-- groups：it can differ by age group, sex, ethnicity, or skin pigmentation
-- medical：Diabetes Mellitus (DM) is a condition characterised by elevated blood glucose levels
-
-[全文证据](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13708778/fullTextXML)
+[初筛证据](https://europepmc.org/article/MED/43079883)
