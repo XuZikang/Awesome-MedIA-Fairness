@@ -1,6 +1,6 @@
 # 文献人工审核单 · 2026-11-28
 
-共 29 篇。
+共 34 篇。
 初筛推荐且渠道符合条件的候选，方法学优先。预印本单独标注。
 可按编号回复通过／排除／暂缓，也可填写审核决定与备注并保留编号、证据版本。通过后进入全文精读。
 [排除抽查](screening-exclusions.md) · [证据、渠道与已通过的待办](screening-pending.md)
@@ -277,6 +277,22 @@ FairPneum 针对肺炎诊断与病灶分割中的数据集偏差，提出分层�
 
 [初筛证据](https://europepmc.org/article/MED/43079883)
 
+## p-199ff41b32e4c0c6796a
+
+文章：[Leakage-Free Is Not Confounder-Free: What a Patient-Level Split Cannot Certify About a Medical Imaging Benchmark](https://arxiv.org/abs/2611.27585)
+
+审核决定：待审核
+审核备注：
+证据版本：2dbd9f11cffc37087e62fb01d922d7709f41ee1ce53e2e9ecf1c04c53fbbd430
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：methodology · 证据：abstract
+
+针对DMR-IR乳腺热成像公开基准提出“五问混杂审计”框架：采集日期单独预测恶性的AUROC达0.980，高于所有影像模型；采集年份可从像素中解码，并进入部分模型的诊断分数；控制该混杂后判别力大幅下降。独立第二队列以年龄为主导通道复现上述结论，说明患者级划分无法保证无混杂，基准残留判别力难以归因于病理。
+
+判断：摘要同时给出乳腺热成像诊断任务、被评估的影像模型、对混杂变量可解码性与诊断分数依赖的偏倚测量问题、按采集日期定义的组别，以及236例患者级实证审计，五项证据均有明确摘录，属原创的基准偏倚审计，阴性结论亦可。
+
+[初筛证据](https://arxiv.org/abs/2611.27585)
+
 ## p-13cc881c6ffbf754dbd7
 
 文章：[Implications of Image-Level Duplication in Public Glaucoma Datasets.](https://europepmc.org/article/MED/43018943)
@@ -468,3 +484,67 @@ FairPneum 针对肺炎诊断与病灶分割中的数据集偏差，提出分层�
 判断：摘要明确给出胸片诊断任务、基础模型与分类头、人口学编码及年龄相关诊断公平性差距、年龄亚组和统计性实证评估，五项标准均有直接证据。
 
 [初筛证据](https://arxiv.org/abs/2611.31014)
+
+## p-c3083ca58bc9a9905bcc
+
+文章：[Evidence of limited biases in probed language-based assessments.](https://europepmc.org/article/MED/43002526)
+
+审核决定：待审核
+审核备注：
+证据版本：5d849557f46038278514a23898e5534e3571de8bb5631feaaa1814e2164e44fc
+
+渠道：CAS 1 区 · 类型：evaluation · 证据：abstract
+
+该研究用大语言模型嵌入和岭回归，对1,260名参与者的开放式心理健康描述进行抑郁/焦虑评估，并检验性别、年龄、教育、就业、收入及语言特征相关偏差；发现总体偏差有限，但症状严重度与更大评估误差相关，降采样训练数据可消除该偏差。
+
+判断：摘要明确包含临床心理病理评估任务、LLM嵌入+岭回归算法、偏差检验问题、既定社会人口学分组及实证误差分析，并报告降采样缓解结果，五项标准均有直接证据。
+
+[初筛证据](https://europepmc.org/article/MED/43002526)
+
+## p-ee8b2a7189a3d8b4887f
+
+文章：[Large Language Models' Simulation of Patient Comprehension of Discharge Summaries: Multimodel Evaluation Study.](https://pubmed.ncbi.nlm.nih.gov/42912964/)
+
+审核决定：待审核
+审核备注：
+证据版本：21d37622152aa9daea0671d3a0debe6dd0fd2587124678fab34cdfe44a6b48e4
+
+渠道：CAS 2 区 · 类型：evaluation · 证据：abstract
+
+该研究用4个大语言模型（GPT-4.1、GPT-5.2、Claude Sonnet 4.5、Opus 4.6）通过人格提示模拟不同教育程度、性别与就医经历患者对出院小结的理解，并与99名真实受试者的回答进行对照；以众数平均绝对误差和期望序数距离衡量模型与人类的一致性，并按亚组比较公平性。结果显示教育是最稳定的分层轴，所有模型对高教育亚组的信息类题目拟合更好；基于感知的题目与不确定性表达拟合较差，模型普遍少选“不知道”。
+
+判断：摘要明确给出临床任务（出院小结患者理解）、被评估算法（4个LLM）、公平性问题（模拟性能是否在人口亚组间公平）、定义的分组属性（教育、性别、就医使用）以及实际实施的量化评估（MAE与序数距离的亚组比较），五项标准均有直接证据，且属原创的亚组公平性评测设计。
+
+[初筛证据](https://pubmed.ncbi.nlm.nih.gov/42912964/)
+
+## p-2da32ad6d26bca4e7b9c
+
+文章：[Are Foundational Models Less Biased Than Specialized Models? An Ultrasound Study](https://papers.miccai.org/miccai-2026/0069-Paper4565.html)
+
+审核决定：待审核
+审核备注：
+证据版本：eaff11eb0474a60d7c12a7e93b699e77e70d3fd78ed43f093cf60993f9fdb10e
+
+渠道：CCF B · 类型：evaluation · 证据：abstract
+
+该研究在两项产前超声任务中受控比较自监督预训练基础模型与经典监督基线，利用覆盖临床与采集亚组的雷达式偏差画像，发现基础模型复现基线偏差；预训练数据与任务对齐比规模更能影响亚组公平性。
+
+判断：摘要明确报告产前超声任务、基础模型与监督模型对比、临床/采集亚组偏差画像及实证评估，符合五项纳入标准；属于原创任务特异性公平性评估。
+
+[初筛证据](https://papers.miccai.org/miccai-2026/0069-Paper4565.html)
+
+## p-3f85173155408b67cbb3
+
+文章：[Leveraging HCUP Data to Predict Preventable Admissions in Patients with Chronic Kidney Diseases](https://www.medrxiv.org/content/10.64898/2026.11.23.26368662v1)
+
+审核决定：待审核
+审核备注：
+证据版本：671d98236488f48b4927f55c573af210704587954464b837081cc01c152e2d88
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：evaluation · 证据：abstract
+
+基于HCUP马里兰州2016-2023年CKD患者数据，构建LR、随机森林、XGBoost与KNN模型预测90天可预防住院，并按黑人与白人亚组比较AuROC、AuPRC与假阴性率。结果显示模型在黑人群体略优，白人患者FNR更高，作者将其与整体利用率较低相联系，属任务特异的种族公平性审计。
+
+判断：摘要明确给出CKD可预防住院预测任务、四种ML模型、种族公平性评估问题、黑人/白人分组及分亚组AuROC与FNR实测结果，五项证据均具备，属原始任务特异公平性审计（含负向/差异发现）。
+
+[初筛证据](https://www.medrxiv.org/content/10.64898/2026.11.23.26368662v1)

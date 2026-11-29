@@ -3,7 +3,7 @@
 身份关系与出版渠道检查不自动更改README、题名、日期或收录决定。
 仅凭同名或相同作者不会自动合并；有冲突的现存记录保留并送人工核实。
 
-本轮完成 19 次检查；失败 1 次；发现／确认正式身份 9 条；身份冲突 0 条。
+本轮完成 19 次检查；失败 1 次；发现／确认正式身份 16 条；身份冲突 0 条。
 
 ## p-004ba623cc2e6001aabe
 
@@ -160,6 +160,102 @@ Fourier Transform Infrared Spectroscopy in Cancer Diagnosis and Prognostication:
 Atopic Dermatitis in the Era of Exposome and Artificial Intelligence.
 
 - [正式记录](https://doi.org/10.3390/ijms27209209)：Atopic Dermatitis in the Era of Exposome and Artificial Intelligence；International Journal of Molecular Sciences；own_registered_doi
+
+## p-09bfed64bef4c8072b37
+
+Bias recognition and mitigation strategies in artificial intelligence healthcare applications
+
+- [正式记录](https://doi.org/10.1038/s41746-025-01503-7)：Bias recognition and mitigation strategies in artificial intelligence healthcare applications；npj Digital Medicine；own_registered_doi
+
+## p-0a390b95349dfe653b38
+
+Reducing Demographic Bias in Medical Imaging Using Siamese Representation Learning.
+
+- [正式记录](https://doi.org/10.1007/s10278-026-02519-5)：Reducing Demographic Bias in Medical Imaging Using Siamese Representation Learning；Journal of Imaging Informatics in Medicine；own_registered_doi
+
+## p-0a43c9ea840cd9f5bb23
+
+Algorithmic individual fairness and healthcare: a scoping review
+
+- [正式记录](https://doi.org/10.1093/jamiaopen/ooae149)：Algorithmic individual fairness and healthcare: a scoping review；JAMIA Open；registered_has_preprint
+
+## p-0a4faf77c877a91865b0
+
+Artificial wombs in perinatal medicine: a transformative frontier in neonatal care and bioethics.
+
+- [正式记录](https://doi.org/10.1515/jpm-2025-0290)：Artificial wombs in perinatal medicine: a transformative frontier in neonatal care and bioethics；Journal of Perinatal Medicine；own_registered_doi
+
+## p-0a7f6a22f3ba48fbc83d
+
+Interpretable Machine Learning for Predicting Early Onset Hypertension in the US.
+
+- [正式记录](https://doi.org/10.5888/pcd23.260109)：Interpretable Machine Learning for Predicting Early Onset Hypertension in the US；Preventing Chronic Disease；own_registered_doi
+
+## p-0aed599c7fa1f8e12a36
+
+Multiview Integration for Robust Echocardiographic Embeddings: Accessible AI for Clinical Practice.
+
+- [正式记录](https://doi.org/10.1016/j.jacadv.2026.103488)：Multiview Integration for Robust Echocardiographic Embeddings；JACC: Advances；own_registered_doi
+
+## p-0c1ca259681286c61509
+
+Ethics of Surveillance in the Public Health Response to the Opioid Crisis.
+
+- [正式记录](https://doi.org/10.2196/116735)：Ethics of Surveillance in the Public Health Response to the Opioid Crisis；Journal of Medical Internet Research；own_registered_doi
+
+## p-0c42e81cdde119dae55a
+
+Hidden Pitfalls of artificial intelligence in pediatric emergency radiology: a pictorial review of failure modes, clinical implications, and mitigation strategies.
+
+- [正式记录](https://doi.org/10.1007/s10140-026-02563-2)：Hidden Pitfalls of artificial intelligence in pediatric emergency radiology: a pictorial review of failure modes, clinical implications, and mitigation strategies；Emergency Radiology；own_registered_doi
+
+## p-0c8552b1982b0a8ff7f6
+
+A Relational Framework for Artificial Intelligence-Assisted Shared Decision Making.
+
+- [正式记录](https://doi.org/10.3390/healthcare14213645)：A Relational Framework for Artificial Intelligence-Assisted Shared Decision Making；Healthcare；own_registered_doi
+
+## p-0cddb9f876c8091ae26a
+
+AI-Enabled Patient Profiling for Personalized Nursing Care and Health Support: Scoping Review.
+
+- [正式记录](https://doi.org/10.2196/103362)：AI-Enabled Patient Profiling for Personalized Nursing Care and Health Support: Scoping Review；Journal of Medical Internet Research；registered_has_preprint
+
+## p-0ce36a3d39b46b16d035
+
+Eosinophilic gastrointestinal diseases 2024 single topic symposium proceedings part 2: State of the field.
+
+- [正式记录](https://doi.org/10.1002/jpn3.70625)：Eosinophilic gastrointestinal diseases 2024 single topic symposium proceedings part 2: State of the field；Journal of Pediatric Gastroenterology and Nutrition；own_registered_doi
+
+## p-0d30e6f380d954725ae5
+
+Intracranial aneurysm risk and cerebrovascular outcomes in thoracic versus abdominal aortic aneurysms: a national analysis of 114,805 hospitalizations.
+
+- [正式记录](https://doi.org/10.1007/s10143-026-04604-3)：Intracranial aneurysm risk and cerebrovascular outcomes in thoracic versus abdominal aortic aneurysms: a national analysis of 114,805 hospitalizations；Neurosurgical Review；own_registered_doi
+
+## p-0dc76e417e5f7acfc0e8
+
+Risk Factors and Predictive Models for Gastrostomy Tube Placement After Stroke: A Systematic Review and Meta-Analysis.
+
+- [正式记录](https://doi.org/10.1016/j.jstrokecerebrovasdis.2026.108792)：Risk Factors and Predictive Models for Gastrostomy Tube Placement After Stroke: A Systematic Review and Meta-Analysis；Journal of Stroke and Cerebrovascular Diseases；own_registered_doi
+
+## p-0e0b644cf1773f4a50f3
+
+Next-Generation Brain Health Monitoring Enabled by Integrated Wearable AI Infrastructure.
+
+- [正式记录](https://doi.org/10.1002/smmd.70053)：Next‐Generation Brain Health Monitoring Enabled by Integrated Wearable AI Infrastructure；Smart Medicine；own_registered_doi
+
+## p-0e20310c94fa66bd35f7
+
+Supporting Ergonomic Risk Assessment: An AI-driven Approach for Action Recognition Using Standard Video Recordings.
+
+- [正式记录](https://doi.org/10.23749/mdl.2026.18921)：Supporting Ergonomic Risk Assessment: An AI-driven Approach for Action Recognition Using Standard Video Recordings；La Medicina del Lavoro；own_registered_doi
+
+## p-0e9097764436d8abc868
+
+The New Gravity: How Generative AI Remapped Innovation and What Academia Must Do Next.
+
+- [正式记录](https://doi.org/10.2196/89741)：The New Gravity: How Generative AI Remapped Innovation and What Academia Must Do Next；JMIR Medical Education；own_registered_doi
 
 ## p-0f04eeaa9bee15404b6b
 

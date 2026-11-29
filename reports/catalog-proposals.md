@@ -407,3 +407,73 @@
 - medical：train speech-based ML models to distinguish individuals who were prescribed antipsychotic treatment
 
 [初筛证据](https://europepmc.org/article/MED/43079883)
+
+## Leakage-Free Is Not Confounder-Free: What a Patient-Level Split Cannot Certify About a Medical Imaging Benchmark
+
+摘要同时给出乳腺热成像诊断任务、被评估的影像模型、对混杂变量可解码性与诊断分数依赖的偏倚测量问题、按采集日期定义的组别，以及236例患者级实证审计，五项证据均有明确摘录，属原创的基准偏倚审计，阴性结论亦可。
+
+证据层级：abstract
+
+- algorithm：above every imaging arm we evaluated (best 0.949)
+- evaluation：On 236 patients under a strict patient-disjoint protocol, the acquisition date alone predicts malignancy at AUROC 0.980
+- fairness：whether it can be decoded from the images, whether diagnostic scores depend on it
+- groups：which limits reliable evaluation within recorded acquisition-date groups
+- medical：the public dataset on which most machine-learning results in breast thermography rest
+
+[初筛证据](https://arxiv.org/abs/2611.27585)
+
+## Are Foundational Models Less Biased Than Specialized Models? An Ultrasound Study
+
+摘要明确报告产前超声任务、基础模型与监督模型对比、临床/采集亚组偏差画像及实证评估，符合五项纳入标准；属于原创任务特异性公平性评估。
+
+证据层级：abstract
+
+- algorithm：SSL-pretrained FMs and a CS baseline fine-tuned on identical data
+- evaluation：Using visual radar-based bias profiles spanning a comprehensive set of clinical and acquisition subgroups
+- fairness：FMs reproduce the bias profile of their CS counterpart
+- groups：a comprehensive set of clinical and acquisition subgroups
+- medical：spontaneous preterm birth (sPTB) prediction and fetal scan weight estimation
+
+[初筛证据](https://papers.miccai.org/miccai-2026/0069-Paper4565.html)
+
+## Evidence of limited biases in probed language-based assessments.
+
+摘要明确包含临床心理病理评估任务、LLM嵌入+岭回归算法、偏差检验问题、既定社会人口学分组及实证误差分析，并报告降采样缓解结果，五项标准均有直接证据。
+
+证据层级：abstract
+
+- algorithm：converted these descriptions to numeric representations using large-language-model-generated embeddings and applied ridge regression to predict symptom severity
+- evaluation：We collected open-ended mental health descriptions from 1,260 participants
+- fairness：exhibit systematic biases that could undermine their clinical utility
+- groups：sociodemographic factors (gender, age, education, employment, and income)
+- medical：validated depression (Patient Health Questionnaire-9) and anxiety (Generalized Anxiety Disorder Scale-7) scores
+
+[初筛证据](https://europepmc.org/article/MED/43002526)
+
+## Large Language Models' Simulation of Patient Comprehension of Discharge Summaries: Multimodel Evaluation Study.
+
+摘要明确给出临床任务（出院小结患者理解）、被评估算法（4个LLM）、公平性问题（模拟性能是否在人口亚组间公平）、定义的分组属性（教育、性别、就医使用）以及实际实施的量化评估（MAE与序数距离的亚组比较），五项标准均有直接证据，且属原创的亚组公平性评测设计。
+
+证据层级：abstract
+
+- algorithm：We evaluated 4 contemporary LLMs, GPT-4.1, GPT-5.2, Claude Sonnet 4.5, and Opus 4.6
+- evaluation：Model-human alignment was measured using modal mean absolute error and expected absolute ordinal distance.
+- fairness：We further examined whether persona-based simulation performance was equitable across subgroups
+- groups：personas defined by education, gender, and health care use
+- medical：Participants answered 10 questions for discharge summaries that varied in length and medical complexity.
+
+[初筛证据](https://pubmed.ncbi.nlm.nih.gov/42912964/)
+
+## Leveraging HCUP Data to Predict Preventable Admissions in Patients with Chronic Kidney Diseases
+
+摘要明确给出CKD可预防住院预测任务、四种ML模型、种族公平性评估问题、黑人/白人分组及分亚组AuROC与FNR实测结果，五项证据均具备，属原始任务特异公平性审计（含负向/差异发现）。
+
+证据层级：abstract
+
+- algorithm：Logistic regression (LR), random forest (RF), XGBoost, and k-nearest neighbors (KNN) models were used
+- evaluation：FNRs are more significant in white patients
+- fairness：while evaluating racial disparities in model performance
+- groups：The false negative rates (FNR) in the white population were higher across different models
+- medical：predict 90-day preventable admissions in CKD patients
+
+[初筛证据](https://www.medrxiv.org/content/10.64898/2026.11.23.26368662v1)

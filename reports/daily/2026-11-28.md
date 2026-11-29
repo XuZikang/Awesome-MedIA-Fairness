@@ -2,30 +2,30 @@
 
 机器整理的候选与收录建议；未代表人工审核或实验复现。
 
-候选库：445 篇；当日发现、更新或完成分析：190 篇。
+候选库：445 篇；当日发现、更新或完成分析：258 篇。
 
-已有有效中文分析：339 篇；待分析或缺少摘要证据：106 篇。
+已有有效中文分析：369 篇；待分析或缺少摘要证据：76 篇。
 
 ## 检索覆盖
 
-- arxiv / 查询 4d95054412d0：1 条；完整
-- arxiv / 查询 1d928560eb85：5 条；完整
-- arxiv / 查询 1bb76ffa3406：4 条；完整
-- arxiv / 查询 ab649b821460：5 条；完整
-- arxiv / 查询 889f8ece294d：5 条；完整
-- europepmc / 查询 d71eee65c043：6 条；完整
-- europepmc / 查询 0013545bb3c4：8 条；完整
-- europepmc / 查询 c227ae0068a5：4 条；完整
+- arxiv / 查询 4d95054412d0：0 条；完整
+- arxiv / 查询 1d928560eb85：2 条；完整
+- arxiv / 查询 1bb76ffa3406：2 条；完整
+- arxiv / 查询 ab649b821460：2 条；完整
+- arxiv / 查询 889f8ece294d：1 条；完整
+- europepmc / 查询 d71eee65c043：4 条；完整
+- europepmc / 查询 0013545bb3c4：3 条；完整
+- europepmc / 查询 c227ae0068a5：3 条；完整
 - europepmc / 查询 98f731ea147a：0 条；完整
-- europepmc / 查询 f392a780813e：62 条；完整
-- europepmc / 查询 4fbe2719fd72：30 条；完整
-- pubmed / 查询 6d3220d57721：3 条；完整
-- pubmed / 查询 a53b390db83d：5 条；完整
-- pubmed / 查询 76fa0a7789bf：2 条；完整
+- europepmc / 查询 f392a780813e：27 条；完整
+- europepmc / 查询 4fbe2719fd72：13 条；完整
+- pubmed / 查询 6d3220d57721：2 条；完整
+- pubmed / 查询 a53b390db83d：2 条；完整
+- pubmed / 查询 76fa0a7789bf：1 条；完整
 - pubmed / 查询 4e705cd230bc：0 条；完整
-- pubmed / 查询 12b1793035a0：71 条；完整
-- pubmed / 查询 77caa6b8d3e4：36 条；完整
-- medrxiv / 查询 027a22a01175：47 条；完整
+- pubmed / 查询 12b1793035a0：29 条；完整
+- pubmed / 查询 77caa6b8d3e4：12 条；完整
+- medrxiv / 查询 027a22a01175：35 条；完整
 - conference / 查询 18b18ca38cd4：20 条；完整
 - conference / 查询 a2e11e536501：5 条；完整
 - conference / 查询 693f34183ea2：4 条；完整
@@ -1435,92 +1435,492 @@ ARBITER是一项基于检索增强生成的风险偏倚评估工具，用于HIV�
 ### [Knowledge of antimicrobial Resistance in Bangladeshi Caregivers of School-going Children: A Cross-sectional study.](https://www.medrxiv.org/content/10.64898/2026.11.21.26368630v1)
 
 - 标识：`p-0069413d6ec96b5c470d`；发表：2026-11-23；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该横断面调查研究评估孟加拉国225名学龄儿童照护者对 antimicrobial resistance 的认知与抗生素使用行为，发现认知不足、自行用药及社会经济群体间的知识差异，并提出教育干预建议。
+
+限制：摘要未涉及任何AI/ML算法、算法公平性评估、偏倚机制或缓解方法；仅为知识调查，无法支持医学算法公平性纳入。
+
+判断：研究为AMR认知横断面调查，无算法被评估，也无算法公平性/偏倚测量问题，属于明显off-topic。
+
+证据层级：abstract；[来源](https://www.medrxiv.org/content/10.64898/2026.11.21.26368630v1)；模型：qoder-cn/dfmodel。
+
+### [Development and regional validation of a literacy-fair verbal cognitive screen for older adults in India.](https://europepmc.org/article/MED/43042671)
+
+- 标识：`p-04210e1f154be8b67c44`；发表：2026-11-17；发现：2026-11-21
+- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、Pre-processing Mitigation
+- 状态：建议纳入，待审核
+
+研究在印度LASI-DAD队列中开发并验证完全口语化、无文字依赖的认知筛查模型Verbal-4，比较其与HMSE、Mini-Cog等工具的判别力，并按识字水平及地区验证，报告识字组间AUC相近及对临床CDR标准的验证结果。
+
+限制：仅基于摘要；样本为观察性队列，筛查模型尚需前瞻性校准；识字公平性主要依据AUC比较，未提供完整亚组误差、阈值公平性或外部验证细节。
+
+判断：摘要明确报告了痴呆筛查算法、识字公平设计、识字亚组比较和实证AUC验证，符合五项纳入标准；原文为原创方法学/验证研究。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43042671)；模型：qoder-cn/dfmodel。
 
 ### [Beyond clinical symptoms: A psychosocial and machine learning approach to understanding suicidal ideation.](https://europepmc.org/article/MED/43072525)
 
 - 标识：`p-04db38e6535b39a1fdf1`；发表：2026-11-23；发现：2026-11-28
-- 主题：Bias Mechanisms and Measurement（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究用心理社会量表和五种机器学习模型预测自杀意念，在人口学匹配样本及外部样本中验证，并用SHAP解释预测因子。
+
+限制：仅摘要；未报告任何亚组公平性指标、差异评估或公平性缓解效果；人口学匹配不等同于算法公平性分析。
+
+判断：摘要仅用人口学匹配减少混杂并提到收入残余不平衡，未提出算法公平性问题，也未报告亚组性能差异或公平性评估；属于临床预测模型研究，而非医学算法公平性研究。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43072525)；模型：qoder-cn/dfmodel。
+
+### [A Relational Framework for Artificial Intelligence-Assisted Shared Decision Making.](https://europepmc.org/article/MED/43028666)
+
+- 标识：`p-0c8552b1982b0a8ff7f6`；发表：2026-10-28；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+本文通过定性框架综合（21 项临床、实证、概念与治理来源），提出 AI 辅助共享决策的可观察关系性框架，包含五个领域（角色与影响披露、独立核验与可质疑性、直接偏好引出、可操作的 uncertainty 与可修订性、分布式问责与连续性），并配套区分技术性能、决策过程、关系质量、公平性、安全与治理结果的测量框架。作者指出该框架尚需利益相关者与前瞻性临床验证，不确立临床有效性。
+
+限制：摘要仅为定性框架综合，未针对具体疾病或临床任务，也未定义受保护群体或开展任何亚组/差异实证测量；公平性仅在测量框架中被列举为结果域之一，属于附带提及，无具体机制、指标或缓解方法证据，全文细节亦未报告。
+
+判断：该文为共享决策的通用关系性/治理框架，未命名具体疾病或临床任务，也未提出算法公平性问题（仅将 equity 列为测量结果域之一），缺少定义群体、亚组发现协议或反事实公平定义，且无针对公平性的实证评估，属于附带提及公平性的综述类工作，故排除。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43028666)；模型：qoder-cn/dfmodel。
 
 ### [Automated CTA-Based Assessment of Aortic Remodeling Through Volumetric Biomarkers in Type B Aortic Dissection](https://www.medrxiv.org/content/10.64898/2026.11.23.26368738v1)
 
 - 标识：`p-0d2b68cecb11bc3a6cff`；发表：2026-11-24；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+提出AORTA-SCAN分层多阶段框架，用于CTA上B型主动脉夹层（TBAD）的主动脉、真腔与假腔自动分割，通过金属伪影感知三输入策略扩展至支架术后解剖，并结合迁移学习与部分标签学习做域适配，输出直径与灌注夹层指数（PDI）等体积生物标志物；与原方法nnU-Net比较FL分割Dice提升。
+
+限制：仅有摘要；全文方法与外部验证情况未知。摘要未涉及任何公平性、人群亚组、差异测量或偏倚缓解内容。
+
+判断：该文为TBAD的CTA自动分割与体积生物标志物方法学研究，未提出算法公平性、差异或偏倚问题，也无亚组或公平性测量证据，按标准排除。
+
+证据层级：abstract；[来源](https://www.medrxiv.org/content/10.64898/2026.11.23.26368738v1)；模型：qoder-cn/dfmodel。
 
 ### [Leakage-Free Is Not Confounder-Free: What a Patient-Level Split Cannot Certify About a Medical Imaging Benchmark](https://arxiv.org/abs/2611.27585)
 
 - 标识：`p-199ff41b32e4c0c6796a`；发表：2026-11-20；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：Bias Mechanisms and Measurement、Fairness Evaluation and Benchmarking
+- 状态：建议纳入，待审核
+
+针对DMR-IR乳腺热成像公开基准提出“五问混杂审计”框架：采集日期单独预测恶性的AUROC达0.980，高于所有影像模型；采集年份可从像素中解码，并进入部分模型的诊断分数；控制该混杂后判别力大幅下降。独立第二队列以年龄为主导通道复现上述结论，说明患者级划分无法保证无混杂，基准残留判别力难以归因于病理。
+
+限制：仅有摘要：未见代码、具体缓解实现或临床验证。基准内跨标签同日期配对仅8对（10例），组内评价受限；所审计的是采集年份与年龄等采集或临床变量，而非人口学敏感属性；缓解仅在文中作为可能性提及，未实施。
+
+判断：摘要同时给出乳腺热成像诊断任务、被评估的影像模型、对混杂变量可解码性与诊断分数依赖的偏倚测量问题、按采集日期定义的组别，以及236例患者级实证审计，五项证据均有明确摘录，属原创的基准偏倚审计，阴性结论亦可。
+
+证据层级：abstract；[来源](https://arxiv.org/abs/2611.27585)；模型：qoder-cn/dfmodel。
 
 ### [Effect of a feedback loop on clinical prediction model performance](https://europepmc.org/article/PPR/PPR1378248)
 
 - 标识：`p-1e1d6fa198f950b9d649`；发表：2026-11-24；发现：2026-11-28
-- 主题：Bias Mechanisms and Measurement、Post-processing Mitigation、EHR, Physiological Signals and Healthcare（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该模拟研究量化了临床预测模型在指导治疗后、用受其影响患者数据更新时产生的反馈回路问题，评估治疗变量纳入与未测混杂对校准度（校准截距、校准斜率）、c统计量及风险阈值分配正确性的影响，并讨论因果推断与实施后监测的潜在价值。
+
+限制：摘要仅报告模拟研究设计与结果，未涉及任何受保护人群分组、差异指标或公平性定义；反馈回路属于性能退化机制，而非算法公平性问题。未提供代码或数据链接。
+
+判断：研究关注预测模型因治疗反馈回路导致的校准与判别性能退化，属于临床预测模型稳健性问题；摘要中未出现人群分组、公平性/差异/偏倚编码或缓解措施等公平性问题的任何证据，按规则不属于医学算法公平性范畴，故排除。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1378248)；模型：qoder-cn/dfmodel。
 
 ### [Are Foundational Models Less Biased Than Specialized Models? An Ultrasound Study](https://papers.miccai.org/miccai-2026/0069-Paper4565.html)
 
 - 标识：`p-2da32ad6d26bca4e7b9c`；发表：2026；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、In-processing Mitigation（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement
+- 状态：建议纳入，待审核
+
+该研究在两项产前超声任务中受控比较自监督预训练基础模型与经典监督基线，利用覆盖临床与采集亚组的雷达式偏差画像，发现基础模型复现基线偏差；预训练数据与任务对齐比规模更能影响亚组公平性。
+
+限制：仅基于摘要；亚组具体属性、样本量、偏差指标及统计不确定性未报告，预训练数据策略的公平性改善仍需全文确认。
+
+判断：摘要明确报告产前超声任务、基础模型与监督模型对比、临床/采集亚组偏差画像及实证评估，符合五项纳入标准；属于原创任务特异性公平性评估。
+
+证据层级：abstract；[来源](https://papers.miccai.org/miccai-2026/0069-Paper4565.html)；模型：qoder-cn/dfmodel。
+
+### [Improving the impact of medical student research through structured mentorship: a clinical research enterprise model.](https://europepmc.org/article/MED/42209435)
+
+- 标识：`p-2ffcd2507b0c8b7fa267`；发表：2026-11-01；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+本文描述一个于2019年在城市学术医学中心启动的医学生结构化临床研究培养项目：通过四年纵向导师制、标准化入组流程、多学科项目与集中式数字基础设施，培养医学生科研能力。报告2019—2025年共发表28篇同行评审论文，篇均引用5.0次，并与既往文献计量基准比较。
+
+限制：摘要仅提供摘要级信息，未涉及任何医学影像或临床预测算法，也无亚组公平性指标、偏倚机制或缓解方法；文中“equity”仅指研究培训机会公平，与算法公平无关。
+
+判断：该文属于医学教育项目描述与文献计量结果报告，不含被评估的AI/ML算法，也未开展算法公平性、差异或编码测量。其“公平”表述指学生科研培训可及性，不构成算法公平研究，明显超出本综述范围。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42209435)；模型：qoder-cn/dfmodel。
+
+### [Application of Explainable Machine Learning for Individualized Risk Stratification and Surgical Optimization in Geriatric Intertrochanteric Fractures.](https://pubmed.ncbi.nlm.nih.gov/42980212/)
+
+- 标识：`p-4403cfa217b51b32b9c0`；发表：2026-11-03；发现：2026-11-09
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究基于628例股骨粗隆间骨折髓内钉固定患者，构建随机森林模型预测内固定失效，并用SHAP分析内侧化进钉点与尖顶距（TAD）的非线性交互，发现内侧化进钉点在TAD超过25 mm时具有风险“缓冲”效应，测试集AUC为0.877。
+
+限制：仅见摘要；未涉及算法公平性、人群差异或亚组指标；无受保护属性分组比较；代码与数据可用性未报告。
+
+判断：研究属可解释机器学习临床预测建模，评估手术进钉策略与内固定失效风险，摘要中无公平性/偏倚/差异测量问题，也无受保护属性分组或亚组比较，不符合医学算法公平性入选条件，故排除。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42980212/)；模型：qoder-cn/dfmodel。
+
+### [Context is all you need: A causal framework for governing bias in clinical AI.](https://pubmed.ncbi.nlm.nih.gov/42993732/)
+
+- 标识：`p-4d615fab90a24703edd1`；发表：2026-11-06；发现：2026-11-09
+- 主题：Bias Mechanisms and Measurement、Fairness Evaluation and Benchmarking、Mitigation with Unverified Stage
+- 状态：相关，待核实是否纳入
+
+文章主张用因果与规范监督区分临床AI中“临床合理”与“不公正”的群体差异：若特征经由临床合理通路起作用，差异可接受；若只是标记某群体被对待的方式，则不公。作者提出六条准则的评判框架、四种实现途径，以及同时报告临床敏感度保持与偏差下降的双侧评估方案。
+
+限制：仅基于摘要；未指明具体疾病或临床任务，未定义具体亚组或亚组发现方案，也未报告任何实证测量结果；六准则框架、实现路径与评估方案均为提议，干预阶段无法确认。
+
+判断：该文为立场型框架论述，聚焦临床AI偏差的因果判定与治理，但未锚定具体临床任务，缺乏实证测量评估，未满足五项证据标准，故不纳入而列为相关。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42993732/)；模型：qoder-cn/dfmodel。
 
 ### [Simple, general strategies for correcting the upward bias of calibration summaries of prediction models](https://arxiv.org/abs/2611.33846)
 
 - 标识：`p-5a27be15b2a5218c23bc`；发表：2026-11-25；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、EHR, Physiological Signals and Healthcare（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+针对临床预测模型校准度量（如ICI）存在有限样本上偏的问题，揭示该偏倚的机理并将其量化为真实校准误差与方差的函数，提出可局部或全局应用的插件法与反演法进行偏倚校正，适用于连续、二分类、生存及反事实结局，并通过数值与案例研究验证效果。
+
+限制：摘要未涉及任何组间公平性、子群差异或敏感属性分析；校准度量的统计偏倚属测量学问题，与算法公平性无直接关联，且全文方法与结果未在摘要中完整呈现。
+
+判断：该文虽属临床预测模型的方法学研究并含实证数值评估，但核心是校准指标（ICI、E50、E90）的有限样本上偏校正，未提出算法公平性问题、未定义受保护群体或子群发现协议，也不涉及差异或缓解公平性措施，属统计测量学而非算法公平性研究，故排除。
+
+证据层级：abstract；[来源](https://arxiv.org/abs/2611.33846)；模型：qoder-cn/dfmodel。
 
 ### [Preconception diabetes and hypertension and severe maternal-neonatal morbidity among non-Hispanic Black women in the United States: a national retrospective cohort study of risk pathways](https://europepmc.org/article/PPR/PPR1378815)
 
 - 标识：`p-62d32b6c83db50c5cfae`；发表：2026-11-26；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+基于2022–2023年美国国家卫生统计中心关联出生/婴儿死亡文件的国家回顾性队列研究，聚焦非西班牙裔黑人女性（n=491,753），以白人女性为参照，评估孕前糖尿病、孕前高血压、妊娠期高血压/糖尿病及辅助生殖技术对新生儿危重疾病、严重孕产妇发病率代理指标及母婴复合结局的风险差异，并用DAG、g计算、E值、干预性中介分析和双重稳健机器学习分解通路，估计可避免病例。
+
+限制：摘要仅涉及流行病学风险通路与健康差异分析，未涉及任何AI/ML算法或算法公平性评估；无亚组算法性能、编码偏差、公平性度量或缓解方法证据；中介与可避免病例估计为探索性且作者自述对假设敏感。
+
+判断：该文是观察性流行病学队列研究，考察孕前代谢病与母婴不良结局的因果通路及种族健康差异，虽有机器学习估计量（双重稳健ML）用于因果推断，但并非对某个医疗AI/ML算法进行公平性评估、偏差测量或缓解；属于无算法公平性问题的医疗不平等研究，按规则不纳入。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1378815)；模型：qoder-cn/dfmodel。
 
 ### [Med3D-R1: Mitigating Narrative Bias and Enhancing Reasoning Consistency in 3D Medical Vision-Language Models](https://papers.miccai.org/miccai-2026/0627-Paper0550.html)
 
 - 标识：`p-66b4e409684208eb53a6`；发表：2026；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Clinical NLP and Foundation Models（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：Bias Mechanisms and Measurement、Clinical NLP and Foundation Models
+- 状态：机器建议排除，待抽查
+
+提出 Med3D-R1 框架，用于 3D CT 视觉语言模型的异常诊断。通过异常重加权（ARW）缓解标准放射报告中的位置性叙述偏差，用残差对齐机制（RAM）稳定体素特征与文本嵌入的跨模态映射，并加入带一致性奖励的推理感知强化学习。在 CT-RATE 与 RAD-ChestCT 选择题 VQA 上报告了最优性能与推理一致性提升。
+
+限制：仅依据摘要：文中的“narrative bias”指报告结构中的位置先验/叙述偏差，不是按人口学群体定义的算法公平性问题；未见任何受保护属性分组、亚组指标或公平性度量。无法确认是否存在下游群体差异评估。
+
+判断：该工作针对报告叙述中的位置先验偏差改进 3D 医学 VLM 的推理一致性，属于语言/数据伪影纠偏，未定义受保护群体，也未设计或测量任何公平性指标；既无分组比较，也无子群发现或反事实公平定义，故不满足群体公平性判定所需的群体与评估两项证据条件。
+
+证据层级：abstract；[来源](https://papers.miccai.org/miccai-2026/0627-Paper0550.html)；模型：qoder-cn/dfmodel。
 
 ### [Observed, Curated, Reused: Observation Bias in Clinical AI Evaluation](https://arxiv.org/abs/2611.27301)
 
 - 标识：`p-6882234e6bd55e521b8e`；发表：2026-11-20；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究追踪6,503例临床病例在六个HPO版本中的来源文献收录时点，量化临床AI评测中的观察偏倚与知识库自我引用泄漏；Resnik、IC-cosine和LIRICAL诊断排序器在来源文献被HPO收录后排名显著提升，反事实移除来源断言后骤降。
+
+限制：仅摘要可得；未报告受保护群体、组间差异或公平性指标，无法支持医学算法公平性判断；代码与数据可用性未核实。
+
+判断：论文评估HPO知识库来源文献造成的评测泄漏与观察偏倚，虽涉及诊断排序算法，但无算法公平性、受保护群体或差异测量问题，按纳入标准应排除。
+
+证据层级：abstract；[来源](https://arxiv.org/abs/2611.27301)；模型：qoder-cn/dfmodel。
 
 ### [Prior-Anchored Debiasing for Long-Tailed Multi-Organ Pathology Report Generation](https://papers.miccai.org/miccai-2026/0809-Paper2990.html)
 
 - 标识：`p-8a011ff9e5a9c0f95dd2`；发表：2026；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：Bias Mechanisms and Measurement、In-processing Mitigation
+- 状态：机器建议排除，待抽查
+
+针对多器官病理报告生成的长尾分布问题，提出PriOrGen框架：视觉原型锚定瓶颈模块抑制编码器对头类器官模式的偏好，器官特异性元报告锚定库检索文本先验以引导解码器，并在多器官病理数据集上头/尾类别报告生成均优于现有方法。
+
+限制：仅摘要可用。文中“偏差”指器官类别长尾不平衡导致头类/尾类的表示与解码偏置，未涉及种族、性别等受保护属性，也未给出公平性亚组定义或指标，无代码/数据来源信息。
+
+判断：该文处理病理报告生成的类别长尾问题，把头类/尾类器官的表示与解码不平衡称为偏差并加以缓解，但未定义受保护属性或公平性亚组评估；按规则，类别不平衡与鲁棒性范畴不足以构成医学算法公平性问题，故排除而非列为相关。
+
+证据层级：abstract；[来源](https://papers.miccai.org/miccai-2026/0809-Paper2990.html)；模型：qoder-cn/dfmodel。
 
 ### [Width Confounding in Label-Free Cross-Architecture Model Selection: Diagnosis and Subspace Correction](https://neurips.cc/virtual/2026/poster/151354)
 
 - 标识：`p-96a4ab447d6680a981c8`；发表：2026；发现：2026-11-28
-- 主题：Bias Mechanisms and Measurement、Pre-processing Mitigation（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+提出子空间校正排序（SCR/SSR‡），用于缓解跨架构、无标签预训练编码器选择中由特征宽度导致的排序混淆，在22个池–任务单元上降低选择遗憾，并分析分数与宽度的相关性。
+
+限制：仅有摘要，无法核验实验细节；文中混淆指统计意义上的特征宽度偏差，与人群公平性无关。
+
+判断：该工作属通用迁移学习模型选择方法，混淆指特征宽度造成的排序统计偏差，未涉及任何医学/临床任务、患者亚组或算法公平性评估，故超出综述范围。
+
+证据层级：abstract；[来源](https://neurips.cc/virtual/2026/poster/151354)；模型：qoder-cn/dfmodel。
+
+### [Rethinking University Mental Health for the AI Era: From Crisis Response to Core Mission.](https://europepmc.org/article/MED/43013291)
+
+- 标识：`p-99104d3f909768840511`；发表：2026-11-11；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该文为评述性综述，主张把大学生心理健康视为大学核心使命，提出由普及预防、数字导航员、低强度数字干预、精准治疗算法与明确AI治理组成的两步式分层照护体系，强调可扩展、安全与公平，但未针对具体算法开展公平性评估。
+
+限制：摘要仅泛泛提及“equity/equitably”与AI治理护栏，未给出任何亚组指标、偏倚机制、编码证据或缓解方法的实证分析，也未针对特定疾病或临床任务评估算法公平性。
+
+判断：属体系设计与治理类综述，公平仅作为笼统目标被提及，既无特定任务下的算法公平性测量，也无偏倚机制或缓解方案的具体分析，不满足五项纳入证据要求。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43013291)；模型：qoder-cn/dfmodel。
 
 ### [Development and external validation of SHARP-WA: A later-life dementia risk prediction model for community-dwelling older women.](https://pubmed.ncbi.nlm.nih.gov/43101943/)
 
 - 标识：`p-99bcfb0852760853fc08`；发表：2026-11-27；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、Post-processing Mitigation（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究开发并外部验证了针对社区老年女性的SHARP-WA痴呆风险预测模型，使用LASSO-Cox筛选人口学、生活方式和临床预测因子，并在ELSA队列中评估判别与校准。
+
+限制：摘要仅报告模型开发与验证，未涉及算法公平性、亚组差异、偏倚机制或缓解评估；无法据此判断模型在不同人群中的公平性。
+
+判断：虽为女性特异性痴呆风险预测模型，但摘要未提出算法公平性问题，也未报告组间差异、公平性指标或缓解措施，属于临床预测模型验证而非医学算法公平性研究。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/43101943/)；模型：qoder-cn/dfmodel。
+
+### [Building and Validating a Data-Governance Workflow for Artificial Intelligence-Based Tuberculosis Detection from Chest Radiographs, and Quantifying the Impact of Data Leakage.](https://europepmc.org/article/MED/42888308)
+
+- 标识：`p-a036330c773f5ab14093`；发表：2026-10-16；发现：2026-11-14
+- 主题：Fairness Evaluation and Benchmarking
+- 状态：机器建议排除，待抽查
+
+提出七步数据治理流程（多源标准化、溯源管理、三种哈希去重、患者级划分、不变性核查、肺部分割、指纹版本冻结），在46,410张胸部X线片上构建多源结核数据集，并用配对重复实验量化重复影像与非患者级划分导致的数据泄漏对AUC的影响。
+
+限制：仅摘要；未涉及任何敏感属性分组或算法公平性/差异度量，泄漏效应属方法学效度问题而非公平性问题；无亚组指标、也无可解释的公平性干预。
+
+判断：摘要聚焦数据治理与数据泄漏对结核胸片AI性能指标的虚高影响，未定义受保护人群、未做亚组公平性测量或缓解，也没有个体相似性/反事实公平定义，故不满足算法公平性判据。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42888308)；模型：qoder-cn/dfmodel。
+
+### [Theoretical analysis of transfer learning for temporally dependent observations.](https://pubmed.ncbi.nlm.nih.gov/43023018/)
+
+- 标识：`p-a3955dfee5639efddf72`；发表：2026-07-30；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该文研究高维向量自回归模型下的迁移学习理论，提出利用辅助数据集的两步流程、信息辅助集选择方法，以及两种去偏（统计去偏）推断技术，并在模拟数据与EEG数据上验证。全文关注统计推断与收敛速率，不涉及算法公平性。
+
+限制：仅有摘要：未见任何公平性定义、受保护群体、亚组指标或缓解方法；“debiasing”指参数统计去偏，与公平性无关。EEG仅作为经验示例，未描述具体临床任务或患者群体。
+
+判断：摘要显示为迁移学习与时间序列推断的理论工作，EEG仅为示例数据，未提出任何算法公平性/差异/编码/缓解问题，也无受保护属性或亚组评价，属于脱离公平性议题的方法学研究，故排除。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/43023018/)；模型：qoder-cn/dfmodel。
+
+### [AI-Assisted Voice Analysis for Laryngeal Cancer: Primary Care Perspectives on Clinical Implementation](https://europepmc.org/article/PPR/PPR1371788)
+
+- 标识：`p-a837a6597aee491abb27`；发表：2026-11-19；发现：2026-11-21
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该混合方法研究通过15次访谈和16份问卷，考察基层医生对语音AI用于喉癌风险分层的接受度、实施障碍与临床整合条件；结果显示接受度取决于准确性、工作流影响、临床监督、转诊路径及公平可及性等因素。
+
+限制：仅基于摘要；未提供算法性能、亚组公平性指标或受保护属性分析，公平性仅作为实施考量被泛泛提及。
+
+判断：摘要仅将公平性作为实施条件泛泛提及，未定义受保护群体，也未报告算法公平性指标、偏差机制或缓解评估，不满足五项纳入标准。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1371788)；模型：qoder-cn/dfmodel。
+
+### [Ethical guidelines for deploying artificial intelligence applications in the pathology field: Lessons learned from a prospective framework in a large tertiary care academic medical center.](https://pubmed.ncbi.nlm.nih.gov/42761742/)
+
+- 标识：`p-a9324f28d8acd70d333c`；发表：2026-08-11；发现：2026-11-14
+- 主题：Bias Mechanisms and Measurement、Mitigation with Unverified Stage
+- 状态：待核验
+
+文章指出病理AI算法存在年龄、性别、种族和民族偏见并造成不同人群性能差异，提出涵盖治理领导、预处理、处理、部署和持续监测的伦理框架，以促进病理AI公平使用。
+
+限制：摘要仅概述病理学AI伦理框架，未明确具体疾病或任务，未报告亚组指标或实证评估；全文是否包含具体任务与详细公平性分析需人工核验。
+
+判断：该文聚焦病理AI偏见与公平使用，符合医学、算法、公平性和群体属性；但摘要为伦理框架/评论，未命名具体疾病或任务，也未提供实证或详细亚组评估，故暂缓并需全文核验。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42761742/)；模型：qoder-cn/dfmodel。
+
+### [Background Bias Assessment and Mitigation in Plant Disease Detection Using EfficientNet-B0 with Image Processing](https://arxiv.org/abs/2611.00049)
+
+- 标识：`p-af26ec6de648c002a857`；发表：2026-10-10；发现：2026-11-09
+- 主题：Bias Mechanisms and Measurement
+- 状态：机器建议排除，待抽查
+
+该文研究植物病害检测中的背景偏倚（shortcut bias），基于 EfficientNet-B0 提出三条件评估协议（原图、仅叶片、仅背景）量化背景依赖，并在 PlantVillage 上给出背景偏倚系数。研究对象为农业图像，非医学临床任务。
+
+限制：仅见摘要，无法核实代码与完整实验细节；且主题为植物病理图像，缺乏医学临床任务与人群/属性分组公平性证据，不满足医学算法公平性入选标准。
+
+判断：摘要显示研究为植物病害检测中的背景捷径偏倚评估，属农业AI，非生物医学/临床任务；亦无患者群体、敏感属性或亚组公平性分析，故按范围规则排除。
+
+证据层级：abstract；[来源](https://arxiv.org/abs/2611.00049)；模型：qoder-cn/dfmodel。
 
 ### [Distinguishing evidence of absence from absence of evidence in claims of safety: A methodological study with application to diagnostic hysteroscopy in endometrial cancer](https://www.medrxiv.org/content/10.64898/2026.11.20.26368573v1)
 
 - 标识：`p-af57cd3d7740e887be3f`；发表：2026-11-23；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、Pre-processing Mitigation（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+提出八步框架，用于审计“安全”声明，区分无证据与证据缺失，并在子宫内膜癌诊断性宫腔镜场景中通过模拟及18项研究进行应用评估。
+
+限制：仅基于摘要；该研究不是AI/ML算法公平性研究，未涉及受保护群体或公平性指标；框架在应用病例上开发，仅作单例回顾性检验。
+
+判断：文章讨论统计安全证据方法与混杂偏倚，未提出算法公平性、差异或缓解问题，也未定义受保护群体或公平性评估，故不属于医学算法公平性范围。
+
+证据层级：abstract；[来源](https://www.medrxiv.org/content/10.64898/2026.11.20.26368573v1)；模型：qoder-cn/dfmodel。
+
+### [Causal gradient intervention for debiased and evidence-grounded medical visual question answering.](https://pubmed.ncbi.nlm.nih.gov/42526079/)
+
+- 标识：`p-b0b37535e71cc95770d9`；发表：2026-07-25；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+提出 DE-CaGI 因果梯度干预框架，在优化层面构建辅助分支估计语言与视觉先验驱动的捷径梯度，并在更新主干时抑制之；同时引入多任务证据监督的视觉证据梯度与证据一致性约束。在 VQA-RAD 与 SLAKE 上提升开放式与封闭式问题表现，并改善证据对齐。
+
+限制：仅有摘要可获取；文中“偏置”指数据分布不平衡引发的语言与视觉先验捷径，未报告任何人群属性分组、亚组指标或公平性度量，也未说明具体图像模态与数据来源构成。
+
+判断：该文属医学视觉问答的捷径去偏与鲁棒性方法，偏置定义为语言与视觉先验捷径信号，未涉及敏感属性分组、群体间差异或公平性测量，缺少算法公平性问题与分组证据，按规则排除。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42526079/)；模型：qoder-cn/dfmodel。
+
+### [Equipping the next generation: addressing the unmet need for artificial intelligence education at research performing organizations.](https://europepmc.org/article/MED/42888462)
+
+- 标识：`p-bd98d28296dc8ae83062`；发表：2026-10-16；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该文讨论科研机构中生成式人工智能教育的缺失，基于国际调查强调将AI素养纳入医学与生命科学教育，并关注学术诚信、公平获取与机构政策。
+
+限制：摘要未涉及具体医学疾病或临床任务，也未提供算法公平性评估、分组指标、偏倚机制或缓解方法。
+
+判断：文章属于AI教育与科研政策评论，而非医学算法公平性研究；未满足具体临床任务、算法评估、公平性问题和分组实证评价等标准。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42888462)；模型：qoder-cn/dfmodel。
+
+### [Is postoperative adjuvant therapy necessary for esophageal cancer patients with pathological complete response after neoadjuvant treatment?](https://pubmed.ncbi.nlm.nih.gov/42731259/)
+
+- 标识：`p-c2d58d64ab882a71dc49`；发表：2026-09-10；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+回顾性比较食管癌新辅助治疗后pCR患者接受辅助治疗与观察的生存差异，并基于cT4a、cN+等风险因素提出风险分层辅助治疗决策算法。
+
+限制：摘要未涉及AI/ML模型或算法公平性；分组为临床风险亚组而非敏感属性，也未报告公平性指标、偏倚机制或缓解评估。
+
+判断：研究为临床预后与治疗决策分析，未提出或评估医学算法公平性问题；风险亚组不等同于敏感属性分组，故不符合纳入标准。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42731259/)；模型：qoder-cn/dfmodel。
+
+### [Evidence of limited biases in probed language-based assessments.](https://europepmc.org/article/MED/43002526)
+
+- 标识：`p-c3083ca58bc9a9905bcc`；发表：2026-11-09；发现：2026-11-14
+- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、Pre-processing Mitigation、Clinical NLP and Foundation Models
+- 状态：建议纳入，待审核
+
+该研究用大语言模型嵌入和岭回归，对1,260名参与者的开放式心理健康描述进行抑郁/焦虑评估，并检验性别、年龄、教育、就业、收入及语言特征相关偏差；发现总体偏差有限，但症状严重度与更大评估误差相关，降采样训练数据可消除该偏差。
+
+限制：仅基于摘要，无法核验具体公平性指标、各子组样本量、降采样实施细节及外部验证；抑郁/焦虑标签来自自评量表。
+
+判断：摘要明确包含临床心理病理评估任务、LLM嵌入+岭回归算法、偏差检验问题、既定社会人口学分组及实证误差分析，并报告降采样缓解结果，五项标准均有直接证据。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43002526)；模型：qoder-cn/dfmodel。
+
+### [C3E-RRG:Confounder-Aware Causal Evidence Coupling and Evolution for Chest X-Ray Report Generation.](https://europepmc.org/article/MED/42970651)
+
+- 标识：`p-d62b2748ad6ed04dbe11`；发表：2026-11-02；发现：2026-11-09
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+提出C3E-RRG因果去偏框架用于胸片报告生成：以点互信息语言先验与疾病共现统计构建混杂变量并做混杂调整，设计跨模态证据一致性耦合模块，并用动态双向因果演化机制迭代校正语义漂移，在IU-XRay和MIMIC-CXR上验证各组件有效性。
+
+限制：摘要仅报告整体性能与组件有效性，未定义任何受保护人群或亚组，未提供亚组公平性指标或差异分析；所述“数据偏差”指报告模板与疾病共现带来的虚假关联，属模型可靠性问题而非人群公平性问题。
+
+判断：任务为胸片报告生成，方法为因果去偏以抑制模板与共现导致的虚假关联，但全文未涉及敏感属性、亚组划分或公平性度量，缺乏算法公平性问题与分组评估证据，按规则排除。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42970651)；模型：qoder-cn/dfmodel。
+
+### [Clinical AI in Canadian Community Hospitals: A Framework for Implementation Readiness.](https://europepmc.org/article/MED/42880210)
+
+- 标识：`p-e91c09dd8b3e74599212`；发表：2026-10-15；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+文章提出加拿大社区医院临床AI实施准备框架，围绕情境有效性、社会技术工作流整合、人机依赖校准及安全公平治理四个维度，并以CHARTwatch早期预警系统为例说明。属实施治理视角，未提供算法公平性测量或亚组分析。
+
+限制：仅摘要级证据；公平仅作为治理维度笼统提及，缺乏具体临床任务公平分析、群体定义、亚组指标或实证评估。
+
+判断：摘要提出社区医院AI实施准备框架，仅笼统提及公平与治理，未定义受保护群体、亚组指标或算法公平性评估，不满足公平性核心标准。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42880210)；模型：qoder-cn/dfmodel。
 
 ### [Left ventricular systolic dysfunction in long-term aficamten therapy for obstructive HCM is rare, transient, and well-tolerated](https://www.medrxiv.org/content/10.64898/2026.11.23.26360829v1)
 
 - 标识：`p-e966a1624fa08c876785`；发表：2026-11-24；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该摘要报告FOREST-HCM研究中aficamten治疗梗阻性肥厚型心肌病期间左室收缩功能障碍（LVEF&lt;50%）的发生率、可逆性及临床相关性，属药物安全性监测分析，未涉及任何AI/ML算法或算法公平性问题。
+
+限制：仅有摘要，无全文；内容为药物安全性结局与超声心动图监测，缺少算法建模、群体公平性定义或亚组公平性度量。
+
+判断：研究为心肌抑制剂临床试验的安全性/剂量监测分析，既无AI/ML算法被评估，也无算法公平性、偏倚机制或公平性度量问题；虽有性别比例和LVEF亚组描述，但不构成算法公平性分析。
+
+证据层级：abstract；[来源](https://www.medrxiv.org/content/10.64898/2026.11.23.26360829v1)；模型：qoder-cn/dfmodel。
+
+### [Is it possible to vaccinate AI against bias? An exploratory study in epilepsy.](https://europepmc.org/article/MED/43014131)
+
+- 标识：`p-ec7c0f5cb541d6dacee9`；发表：2026-11-10；发现：2026-11-14
+- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、Pre-processing Mitigation、Clinical NLP and Foundation Models
+- 状态：建议纳入，待审核
+
+癫痫临床情景（诊断与治疗）中的探索性概念验证：对6个大型语言模型施加“重新考虑无关信息”的提示指令，比较富有与弱势复合人设下的应答准确率与组间差距，并用二值评分规则重新计算汇总结果，显示准确率提升与差距缩小，但个体模型结果不一致。
+
+限制：仅见摘要，无法核验模型版本与全部运行记录；作者自述未能隔离社会经济偏倚，也未确立临床有效的去偏干预；两种人设同时改变性别与社会描述，存在混杂；干预阶段与属性标签需全文确认。
+
+判断：摘要明确给出癫痫诊断/治疗情景的医学任务、LLM模型被评估、组间准确率差距这一显式公平性度量、富有与弱势复合人群定义，以及480次应答的实测比较，五项证据齐备；虽为探索性研究且作者承认未隔离偏倚，仍属任务特异性的公平性评估，故建议纳入。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43014131)；模型：qoder-cn/dfmodel。
+
+### [Large Language Models' Simulation of Patient Comprehension of Discharge Summaries: Multimodel Evaluation Study.](https://pubmed.ncbi.nlm.nih.gov/42912964/)
+
+- 标识：`p-ee8b2a7189a3d8b4887f`；发表：2026-10-22；发现：2026-11-14
+- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、Clinical NLP and Foundation Models
+- 状态：建议纳入，待审核
+
+该研究用4个大语言模型（GPT-4.1、GPT-5.2、Claude Sonnet 4.5、Opus 4.6）通过人格提示模拟不同教育程度、性别与就医经历患者对出院小结的理解，并与99名真实受试者的回答进行对照；以众数平均绝对误差和期望序数距离衡量模型与人类的一致性，并按亚组比较公平性。结果显示教育是最稳定的分层轴，所有模型对高教育亚组的信息类题目拟合更好；基于感知的题目与不确定性表达拟合较差，模型普遍少选“不知道”。
+
+限制：仅见摘要：样本为Prolific普通人群99人，非真实患者；以与人类回答的一致性作为替代指标，未涉及临床结局；教育被当作社会经济地位代理，性别差异不显著；未提出或验证任何缓解方法。
+
+判断：摘要明确给出临床任务（出院小结患者理解）、被评估算法（4个LLM）、公平性问题（模拟性能是否在人口亚组间公平）、定义的分组属性（教育、性别、就医使用）以及实际实施的量化评估（MAE与序数距离的亚组比较），五项标准均有直接证据，且属原创的亚组公平性评测设计。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42912964/)；模型：qoder-cn/dfmodel。
+
+### [Progressing From Association to Causation: Examining Prior Antibiotic Exposure and Antimicrobial Resistance Across Three US Health Systems Using Causal Machine Learning.](https://europepmc.org/article/MED/42878671)
+
+- 标识：`p-ef01908a70510b22bc66`；发表：2026-10-15；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究使用双机器学习因果推断框架，在三个美国医疗系统的116万余次培养发作中估计既往90天抗生素暴露对同类药物不耐药的因果效应，并比较经验性治疗无效的比例。
+
+限制：摘要未涉及任何算法公平性、群体差异或偏见测量问题；仅以医疗系统作为站点分层，未定义公平性敏感属性或亚组比较方案。
+
+判断：研究主题为抗生素暴露与耐药性的因果关系及经验性用药有效性，使用因果机器学习仅为控制混杂，完全不涉及算法公平性、亚组差异或缓解措施，属于明确离题。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42878671)；模型：qoder-cn/dfmodel。
 
 ### [Crossing the Divide: From AI Awareness to AI Assurance in Nursing Administration.](https://europepmc.org/article/MED/43036953)
 
@@ -1528,43 +1928,251 @@ ARBITER是一项基于检索增强生成的风险偏倚评估工具，用于HIV�
 - 主题：待分类
 - 状态：机器建议排除，待抽查
 
-该文为护理管理视角的评论文章，主张把AI保障（治理、风险管理、持续监测）纳入护理领导职责，提出治理与问责、公平与偏倚缓解、临床性能与安全监测、透明与伦理、员工能力准备五个领导域，属政策与治理框架综述，未针对具体疾病或临床任务开展算法公平性分析或实证测量。
+该文为护理管理领域的评论/框架文章，主张从“AI意识”转向“AI保证”，整合国际政策、监管与技术标准，提出护理管理监督框架的五个领导力域，其中包括公平与偏见缓解，但未针对任何具体疾病、临床任务或算法开展公平性分析。
 
-限制：仅有摘要：无具体疾病或临床任务、无亚组指标或偏倚机制分析、无数据集或实证测量；公平仅作为治理框架中的一项被列举，属泛化倡议，无法据此评估任何算法的公平性表现。
+限制：摘要层面证据显示：无具体医学任务、无被评估的AI/ML算法、无分组定义或公平性度量，公平与偏见仅作为治理条目被列举一次，未提供子组指标、机制或缓解方法比较。
 
-判断：文章为护理管理AI保障的评论/框架性论述，公平与偏倚缓解仅在领导域列表中被泛泛提及，未命名具体医学任务，也未提供亚组指标、偏倚机制、评估框架或缓解方法比较；无实证或详细的任务特异性综合，属偶发提及的治理类文献，且仅有摘要证据。
+判断：属护理管理治理类评论，虽提及公平与偏见缓解，但缺具体疾病/任务与实质性算法公平分析，且无算法评估与实证测量，符合“偶然提及即排除”的规则。
 
 证据层级：abstract；[来源](https://europepmc.org/article/MED/43036953)；模型：qoder-cn/dfmodel。
 
 ### [Child Opportunity Index 3.0 and Health Care Use in Children With Complex Chronic Disease.](https://pubmed.ncbi.nlm.nih.gov/43068709/)
 
 - 标识：`p-006bcddc9bc229bffcd6`；发表：2026-11-23；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+单中心回顾性队列（3535例复杂慢性病患儿）发现，低社区机会指数与更长住院时间和更多门诊就诊相关，提示社区社会经济因素影响医疗服务利用。
+
+限制：仅摘要；单中心回顾性队列，未提供算法公平性指标、亚组模型性能或干预评估，不能支持医学算法公平性结论。
+
+判断：摘要评估社区机会指数与复杂慢性病患儿医疗服务利用的关联，属于健康服务与健康公平研究；未评估任何AI/ML算法，也无算法公平性、偏差机制或缓解措施的测量，因此不符合本综述范围。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/43068709/)；模型：qoder-cn/dfmodel。
+
+### [Deep Learning-based Semantic Segmentation of Dental Radiographs: Comparative Evaluation of PSPNet, DeepLabv3, UNet, and UNet++](https://arxiv.org/abs/2610.15061)
+
+- 标识：`p-0a7ab584ceef7f910746`；发表：2026-10-10；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究在1269张牙科X线影像上对比PSPNet、DeepLabV3、UNet与UNet++四种分割模型，在统一预处理、不同图像尺寸与批大小下进行受控实验，以DICE、IoU、准确率等指标评估，UNet++取得最佳结果。
+
+限制：摘要中的“fair”指受控对比实验条件，未涉及任何敏感属性、亚组分析、偏倚机制或公平性指标；仅有总体分割性能结果。
+
+判断：摘要仅报告牙科影像分割模型的受控性能比较，所谓“公平”为实验条件一致性，不含算法公平性/差异性问题、受保护群体或公平性测量，属离题。
+
+证据层级：abstract；[来源](https://arxiv.org/abs/2610.15061)；模型：qoder-cn/dfmodel。
 
 ### [One algorithm, tenfold range: measurement non-equivalence makes cross-national dementia prevalence unidentifiable](https://www.medrxiv.org/content/10.64898/2026.11.20.26368574v1)
 
 - 标识：`p-0af170f3b5304019a19b`；发表：2026-11-23；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：Bias Mechanisms and Measurement
+- 状态：相关，待核实是否纳入
+
+在美国、英国、欧洲19国和中国共66,890名≥65岁人群中，用同一Langa-Weir 27分简版认知算法估计痴呆患病率；通过1,152种设定、测量不变性与等值模型、潜类别分析及美国金标准偏倚校正，发现跨国患病率差异可达10倍，标量不变性被拒绝，绝对患病率不可识别，并提出七项最低报告标准。
+
+限制：仅为摘要，未见模型实现、代码或数据链接；分组为国家/队列而非受保护人群属性，未以算法公平性框架设定问题或比较缓解方法；偏倚校正仅以美国金标准为参照，缺乏公平性指标。
+
+判断：该研究揭示痴呆简版筛查算法在不同国家的测量非等价（含条目功能差异与标量不变性拒绝），属群体层面测量偏倚，与公平性基准相关；但全文未明确以算法公平性/差异问题立论，无受保护属性或缓解评估，不满足纳入的全部标准，建议列为相关。
+
+证据层级：abstract；[来源](https://www.medrxiv.org/content/10.64898/2026.11.20.26368574v1)；模型：qoder-cn/dfmodel。
 
 ### [An LLM-assisted Pipeline for Identifying ClinicalTrials.gov Registry Changes and Their Association with Primary Endpoint Positivity](https://www.medrxiv.org/content/10.64898/2026.11.17.26368319v1)
 
 - 标识：`p-0afc869e196236a91fb6`；发表：2026-11-19；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Clinical NLP and Foundation Models（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该文构建了一条自动化流水线，利用确定性文本分析和大语言模型辅助分类，从ClinicalTrials.gov提取随机对照试验记录并检测相邻版本间的变更，进而分析登记变更与主要终点阳性结果之间的关联（主要终点变更OR 1.91，臂与干预变更OR 2.10），用于支持研究诚信与元研究。
+
+限制：仅基于摘要。研究关注试验登记记录变更与报告偏倚，未涉及任何医学算法、受保护群体、亚组公平性指标或偏倚缓解措施，也无公平性定义或分组比较；因此不满足算法公平性主题的核心条件。
+
+判断：任务为临床试验登记版本变更检测与主要终点阳性关联分析，属元研究与报告偏倚范畴；摘要未提出算法公平性/差异问题，未定义群体属性或亚组发现方案，也无公平性度量或缓解评估，故判为离题。
+
+证据层级：abstract；[来源](https://www.medrxiv.org/content/10.64898/2026.11.17.26368319v1)；模型：qoder-cn/dfmodel。
+
+### [Catalysing system reforms in Pakistan’s Healthcare and Health Professions Education: National Stakeholder priorities for strengthening policy and system Governance](https://europepmc.org/article/PPR/PPR1368269)
+
+- 标识：`p-116d132a6a15a073e809`；发表：2026-11-16；发现：2026-11-21
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该文为巴基斯坦医学与口腔教育治理的定性描述研究，通过2026年全国健康与教育峰会的焦点小组访谈14名利益相关者，用框架分析法归纳出教育质量与胜任力、治理与认证、 workforce与公平三大领域九个主题，并提出以结果为导向的认证与跨机构治理平台等改革建议。
+
+限制：摘要未涉及任何AI/ML医疗算法、亚组公平性指标或偏倚测量；全文方法细节、样本与结论强度均未在摘要中呈现，无法据此评估算法公平性证据。
+
+判断：文章主题为卫生人力教育与监管治理，仅在AI整合处一带而过，没有评估任何医疗算法，也无群体公平性、偏倚机制或缓解措施的实证分析，不符合算法公平性研究的五项准入标准。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1368269)；模型：qoder-cn/dfmodel。
+
+### [Direct Effects Multiplicative Inference (DEMI): causal prediction from pairwise clinical relationships, applied to antidepressant response.](https://europepmc.org/article/MED/42892463)
+
+- 标识：`p-1423f020303a662753a5`；发表：2026-10-17；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+提出DEMI因果算法，利用All of Us中成对医学概念关系预测15种抗抑郁药反应，并与逻辑回归比较AUC，表现相当。
+
+限制：仅摘要；未报告种族、性别、年龄等群体公平性指标、偏倚机制或缓解措施。
+
+判断：摘要仅报告DEMI在抗抑郁药反应预测上的AUC及其与逻辑回归的对比，未涉及算法公平性、敏感群体、差异或偏倚评估，故排除。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42892463)；模型：qoder-cn/dfmodel。
+
+### [Connecting risk prediction to intervention: evidence from a randomized trial testing patient navigation and education to improve postpartum outcomes.](https://pubmed.ncbi.nlm.nih.gov/42705386/)
+
+- 标识：`p-18c55d52c86dda3044c3`；发表：2026-09-07；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该文报告一项试点随机对照试验：使用已验证的产品后住院使用（PHU）风险计算器，在费城一家学术医疗中心招募自述为黑人且预测风险≥5.5%的产妇，随机分组接受产后教育与患者导航干预或标准护理，评估干预可行性、参与度及30天内PHU初步效果。结果显示干预组与对照组PHU发生率无显著差异（20.0% vs 16.4%），并记录了风险计算器实时应用的困难。
+
+限制：摘要未报告任何按种族、社会经济地位等亚组的模型性能或公平性指标，也未分析风险计算器是否存在编码偏差、校准差异或下游不平等；公平性仅作为干预资源配置的动机性表述出现。
+
+判断：该研究是风险分层招募的干预可行性RCT，评估对象是患者导航干预而非算法公平性；摘要缺乏亚组公平性度量、偏倚机制或缓解方法证据，'equity'一词仅为背景性表述，不满足公平性研究问题与公平性评估两项标准。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42705386/)；模型：qoder-cn/dfmodel。
+
+### [Anatomic Classifications and Functional Outcomes in Preaxial Polydactyly of the Hand.](https://pubmed.ncbi.nlm.nih.gov/42598942/)
+
+- 标识：`p-1cf7f8e7a97808d0cb3c`；发表：2026-08-17；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+回顾58例（59拇指）术前轴多指畸形的手术重建，比较Wassel-Flatt与JK分型及JSSH/Rotterdam评分与术后结局的关系。未涉及AI/ML算法或算法公平性。
+
+限制：仅有摘要；摘要已显示这是临床分型与手术结局研究，不含算法、子群公平性测量或缓解方法。
+
+判断：研究对象为先天性拇指多指的手术分型与功能结局，没有AI/ML模型、算法公平性/偏倚分析或受保护群体比较，不符合纳入标准。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42598942/)；模型：qoder-cn/dfmodel。
+
+### [Five-year risk of cardiovascular events in women with history of pregnancy complicated by fetal growth restriction.](https://europepmc.org/article/MED/43050674)
+
+- 标识：`p-1de4b4c47fd32c7cf15f`；发表：2026-11-18；发现：2026-11-21
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究利用TriNetX联邦健康网络回顾性队列，纳入2006—2020年单胎初产、无既往心血管疾病的孕妇，按有无胎儿生长受限（ICD-10-CM O36.5）分组，经两套倾向评分匹配后各约8.4万例，用Cox回归评估产后5年母亲复合心血管结局（心衰、急性心梗、脑梗死/缺血性卒中）风险。结果显示FGR与复合结局及各项组分风险升高相关（HR约1.3），提示FGR可能是早期心血管易感性的标志。
+
+限制：摘要未涉及任何AI/机器学习模型或算法，也未设及算法公平性、亚组差异或偏倚测量；仅为传统流行病学关联分析，且作者自述存在残余混杂（如未测量的子痫前期时机/严重度）与基于编码的表型误分类限制。
+
+判断：该文是FGR与产后5年母亲心血管结局的流行病学关联研究，使用倾向评分匹配与Cox回归，不涉及AI/ML算法，也无算法公平性、亚组差异或缓解措施的实证评估，五项准入标准均不满足，属明显离题。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43050674)；模型：qoder-cn/dfmodel。
+
+### [Age, tumor size, and therapy timing are associated with survival in primary spinal Ewing sarcoma: a nationwide analysis.](https://europepmc.org/article/MED/42928284)
+
+- 标识：`p-1f518fcb9c579e3639fe`；发表：2026-10-26；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+利用美国国家癌症数据库（2004–2017）413例原发性脊柱尤文肉瘤患者，训练五种机器学习生存模型，以Extra Survival Trees表现最佳（C-index 0.80），并用SHAP分析年龄、肿瘤大小、转移与化疗启动时机对总生存的预后意义，给出儿童与成人不同的肿瘤大小阈值。
+
+限制：摘要未涉及任何算法公平性、亚组差异或偏倚评估问题；年龄仅作为预后因子与分层变量使用，未作为公平性属性考察；也未报告人群编码、阈值公平性或缓解方法。仅有摘要，无法判断全文是否含公平性分析。
+
+判断：该文为脊柱尤文肉瘤的预后建模与生存分析，属临床预测研究；全文未提出算法公平性、差异或编码/缓解问题，亦无公平性测量设计。年龄分层属预后亚组比较而非公平性分析，故不符合纳入标准。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42928284)；模型：qoder-cn/dfmodel。
+
+### [Leveraging AI-ECG Technology for Early Notification and Tracking of AF Development (LATENT): A Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/42998297/)
+
+- 标识：`p-263284ee8b9a724f7139`；发表：2026-11-07；发现：2026-11-09
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+LATENT 是一项单中心开放标签随机对照试验，评估 AI-ECG 风险分层引导的动态心电图监测能否更早发现房颤、房扑或房前状态。14 665 名无房颤史的成人随机分为干预组与常规护理组，主要复合终点在 90 天内检测率略有升高（0.74% vs 0.48%），但结果不够稳健；研究按年龄和性别配对是为了控制监测偏倚，而非公平性分析。
+
+限制：摘要仅报告临床试验设计与疗效结果，未涉及任何算法公平性、亚组差异、敏感属性编码或缓解措施的测量；年龄和性别配对属于试验设计中的匹配控制，不足以构成公平性证据。
+
+判断：该文为 AI-ECG 筛查的随机对照试验，仅报告检测率终点，未提出算法公平性/偏倚问题，也没有按敏感属性分组的公平性评估或缓解方法；年龄性别配对属试验匹配设计，非公平性分析，故排除。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42998297/)；模型：qoder-cn/dfmodel。
+
+### [Digital twin control framework uncovers individualized cross-scale links between functional connectivity deviations, communication impairment, and molecular mechanisms in autism.](https://pubmed.ncbi.nlm.nih.gov/42918437/)
+
+- 标识：`p-28fd16540d52d28aa2c6`；发表：2026-10-23；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+提出基于深度对比学习的数字孪生对照分析框架，量化自闭症个体的功能连接偏差，并将其与ADOS沟通评分、转录组、神经递质及线粒体等跨尺度机制相关联。
+
+限制：摘要未涉及算法公平性、敏感属性、亚组差异、公平性度量或缓解措施；研究重点是自闭症个体化神经机制，而非医疗算法公平性。
+
+判断：该研究评估自闭症功能连接偏差与临床及分子机制的关联，没有提出或检验算法公平性问题，也缺乏受保护群体、亚组比较或公平性评价。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42918437/)；模型：qoder-cn/dfmodel。
+
+### [Confronting the Twin Divides: Data Bias and Infrastructure Gaps in AI-Driven Nutrition for the Global South.](https://pubmed.ncbi.nlm.nih.gov/42988168/)
+
+- 标识：`p-2e0706f35cfba2dd0a08`；发表：2026-11-05；发现：2026-11-09
+- 主题：Bias Mechanisms and Measurement
+- 状态：机器建议排除，待抽查
+
+该评论讨论全球南方AI营养应用中的数据偏差与基础设施差距，涉及非多样数据集、文化不匹配的食物识别及部署不公平，并呼吁本地数据主权与治理。
+
+限制：仅见摘要；评论未提供具体营养任务的分组指标、偏差机制分析或可操作评估框架，主要是政策呼吁，难以确认详细公平性证据。
+
+判断：主题相关，但作为评论仅泛化列举数据偏差与基础设施问题，缺乏具体任务的分组指标或实证/框架性公平分析，不满足纳入标准。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42988168/)；模型：qoder-cn/dfmodel。
+
+### [Prediction of Systemic Lupus Erythematosus from Genotype and Gene-Expression Data: Batch Correction and Leakage-Free Evaluation](https://europepmc.org/article/PPR/PPR1349594)
+
+- 标识：`p-3d223ee6ca3da41000e6`；发表：2026-10-23；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究用南印度30个候选SNP（n=425）与六个GEO系列的表达数据（n=642）预测系统性红斑狼疮，采用均值ComBat批次校正、训练折内重估预处理与同个体不跨折的无泄漏交叉验证，并以SHAP与标签置换检验流程；发现仅用研究标签即可达AUC 0.857，提示批次与标签强混杂。
+
+限制：仅为摘要，未见任何按人群属性分组的公平性指标、差异分析或缓解方法；年龄与性别仅作为协变量进入模型，非公平性分组分析。
+
+判断：摘要讨论的是批次效应校正、批次-标签混杂与数据泄漏，属于泛化性与稳健性问题，未提出算法公平性/差异/编码/缓解或公平性度量问题，也无受保护群体定义，故不符合纳入标准。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1349594)；模型：qoder-cn/dfmodel。
 
 ### [Leveraging HCUP Data to Predict Preventable Admissions in Patients with Chronic Kidney Diseases](https://www.medrxiv.org/content/10.64898/2026.11.23.26368662v1)
 
 - 标识：`p-3f85173155408b67cbb3`；发表：2026-11-24；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement
+- 状态：建议纳入，待审核
+
+基于HCUP马里兰州2016-2023年CKD患者数据，构建LR、随机森林、XGBoost与KNN模型预测90天可预防住院，并按黑人与白人亚组比较AuROC、AuPRC与假阴性率。结果显示模型在黑人群体略优，白人患者FNR更高，作者将其与整体利用率较低相联系，属任务特异的种族公平性审计。
+
+限制：仅见摘要：未报告置信区间、校准或阈值选择细节；仅比较黑人与白人二元分组，无年龄、性别、交叉性分析；无任何缓解干预；数据限于马里兰州HCUP，外推性未知。摘要未提及代码或数据链接。
+
+判断：摘要明确给出CKD可预防住院预测任务、四种ML模型、种族公平性评估问题、黑人/白人分组及分亚组AuROC与FNR实测结果，五项证据均具备，属原始任务特异公平性审计（含负向/差异发现）。
+
+证据层级：abstract；[来源](https://www.medrxiv.org/content/10.64898/2026.11.23.26368662v1)；模型：qoder-cn/dfmodel。
+
+### [It’s about time: Specifying time zero for target trial emulation in psychological research](https://europepmc.org/article/PPR/PPR1363496)
+
+- 标识：`p-408fcf2c00db10ff8789`；发表：2026-11-10；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该文是面向心理学研究者的教程，介绍目标试验模拟（TTE）及其核心概念“时间零点”，通过心理学实例列举时间零点各要素错配所导致的偏倚（选择偏倚、治疗后混杂、永生时间偏倚等），并给出决策框架与实践建议，示例为工作场所AI使用与员工倦怠。
+
+限制：仅提供摘要，未见针对任何医学影像、临床预测或医疗AI算法的公平性评估内容；讨论的是因果推断设计与偏倚，而非算法公平性指标、亚组差异或缓解方法。
+
+判断：摘要通篇为心理学观察性研究的因果推断方法学教程（TTE与时间零点），未涉及医学临床任务中的AI/ML算法、特定敏感属性分组公平性度量或偏倚缓解，也非医学任务综述，故不属于医疗算法公平性范畴。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1363496)；模型：qoder-cn/dfmodel。
 
 ### [Social work informatics: an equity framework for health informatics.](https://europepmc.org/article/MED/43081832)
 
 - 标识：`p-478232dde0b8a8318993`；发表：2026-11-25；发现：2026-11-28
-- 主题：Pre-processing Mitigation（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+文章提出社会工作信息学（SWI）公平框架，涵盖反身性系统共同设计、健康社会决定因素数据整合、训练数据质量与代表性、AI输出语境解释、社区领导及公平问责六个领域，主张社会工作者参与健康信息学全生命周期治理。
+
+限制：摘要仅为概念框架与文献综合，未针对具体疾病或临床算法，未报告亚组指标、偏倚机制或实证评估，无法确认具体算法公平贡献。
+
+判断：属泛化健康信息学公平与治理建议，未命名具体疾病或任务，也未提供具体算法公平分析或测量，未满足五项纳入标准。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43081832)；模型：qoder-cn/dfmodel。
 
 ### [Can LLMs Follow Medical Expert Logic? A Benchmark for Hierarchical Logical Consistency in Risk-of-Bias Assessment](https://aclanthology.org/2026.emnlp-main.1866/)
 
@@ -1572,23 +2180,159 @@ ARBITER是一项基于检索增强生成的风险偏倚评估工具，用于HIV�
 - 主题：Fairness Evaluation and Benchmarking（规则建议）
 - 状态：待模型分析／人工核验
 
+### [Adoption and perception of artificial intelligence by corresponding authors in orthopaedic research: A global cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/41825826/)
+
+- 标识：`p-4aa4395b22cef533ddeb`；发表：2026-03-11；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究为一项国际横断面问卷调查，面向2024年1月至2025年6月发表骨科研究论文的通讯作者，评估其对生成式人工智能（AI）在科研写作中的使用情况、认知、培训需求与披露实践，并用logistic回归分析职业阶段与性别等因素与积极认知的关联。
+
+限制：仅有摘要，信息限于问卷结果；研究对象为骨科科研作者的AI使用态度，未评估任何医疗AI算法的性能或公平性，性别差异结论指向作者群体而非患者群体。
+
+判断：本文是对骨科科研人员生成式AI使用与披露态度的调查研究，不涉及具体临床任务中的AI/ML算法评估，也没有针对明确群体的算法公平性、偏倚机制或缓解方法的实证测量；文中"AI相关偏倚担忧"与性别差异仅属态度调查，不构成算法公平性研究。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/41825826/)；模型：qoder-cn/dfmodel。
+
+### [Association between Alzheimer's disease and related dementias and postoperative outcomes after geriatric hip fracture surgery.](https://europepmc.org/article/MED/43013143)
+
+- 标识：`p-4af28d0a37e706d529ca`；发表：2026-11-11；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+回顾性队列研究纳入3312例老年髋部骨折手术患者，按ADRD状态分组，发现ADRD与并发症、ICU入住、再入院及死亡率升高独立相关。该研究属于临床预后分析，未涉及AI/ML算法或算法公平性。
+
+限制：仅基于摘要；未评估任何算法、公平性亚组指标或缓解措施，无法支持医学算法公平性筛选。
+
+判断：研究比较ADRD与非ADRD患者的术后结局，属于临床流行病学分析；没有AI/ML模型、算法公平性/偏倚测量或缓解评估，因此排除。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43013143)；模型：qoder-cn/dfmodel。
+
+### [International Consensus on Artificial Intelligence in Undergraduate Dental Student Assessment: A Two-Round Modified Delphi and Live Consensus Study](https://europepmc.org/article/PPR/PPR1359981)
+
+- 标识：`p-4f82f9f44262ebd27f40`；发表：2026-11-04；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究采用两轮改良德尔菲法与现场共识投票，就本科牙科学生评估中使用生成式AI的原则与评估形式许可形成国际共识；结果显示治理原则共识度高，但复杂评估形式的统一许可标签难以达成一致。
+
+限制：仅有摘要，未提供任何算法公平性指标、亚组比较或偏差测量数据；公平性仅在自由文本评论中被顺带提及，缺乏具体分组定义与实证评估。
+
+判断：主题为牙科教育中生成式AI使用的治理与评估形式共识，非医学算法公平性研究；无明确受保护属性分组、无公平性度量或偏差机制的实证评估，仅在评论中泛泛提及公平性，属偶然提及，故排除。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1359981)；模型：qoder-cn/dfmodel。
+
+### [It’s about time: Specifying time zero for target trial emulation in psychological research](https://europepmc.org/article/PPR/PPR1363497)
+
+- 标识：`p-58c16252ff091a586ebd`；发表：2026-11-10；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+文章介绍目标试验模拟（TTE）及其“时间零点”概念，讨论观察性心理研究中时间零点错配导致的偏倚，并提出决策框架和实用建议；未涉及医学算法公平性评估或缓解。
+
+限制：仅提供摘要；内容为心理研究因果推断方法教程，未报告算法公平性实验、亚组指标或医学任务评估。
+
+判断：摘要聚焦观察性研究的TTE与时间零点偏倚，未评估医学AI/ML算法，也无公平性、差异、缓解或亚组测量，故不纳入。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1363497)；模型：qoder-cn/dfmodel。
+
 ### [On Length Bias in EEG-to-Text Decoding](https://neurips.cc/virtual/2026/poster/149964)
 
 - 标识：`p-5fb04d6da8a828c6fd2c`；发表：2026；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、EHR, Physiological Signals and Healthcare（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该文提出EEG到文本解码中的“长度偏置”：变长神经信号被填充到固定窗口，使片段时长与句子身份相关。作者用长度匹配高斯噪声基线、三个英语聆听EEG数据集和受试者留出协议，评估十个句子分类器与三个生成模型，发现解码分数被长度线索显著抬高，并考察了架构依赖与缓解方向。
+
+限制：仅摘要级筛选。文中“偏置”是时长混淆导致的捷径学习与评测虚高，未涉及受保护属性、子群差异或公平性指标，也无任何群体比较或个体反事实公平定义，故无法按本审查标准判定为算法公平性工作。
+
+判断：摘要确为生物医学信号（EEG）AI模型并含经验性偏置评测，但未提出任何算法公平/差异/编码层面的问题，也未定义受保护群体或属性，公平性与分组两项准入标准均缺失，属评测混杂而非公平性研究，故排除。
+
+证据层级：abstract；[来源](https://neurips.cc/virtual/2026/poster/149964)；模型：qoder-cn/dfmodel。
+
+### [Longitudinal AI-based home-cage monitoring of locomotor aging in C57BL/6J mice: An exploratory pilot study.](https://pubmed.ncbi.nlm.nih.gov/43052603/)
+
+- 标识：`p-61addd093647a7caaf49`；发表：2026-11-18；发现：2026-11-21
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该探索性试点研究利用DOME笼内AI监测系统，对两批部分重叠的C57BL/6J小鼠进行各9个月的连续行为记录，筛选出四项跨队列一致性最高的运动学参数，并做性别特异性归一化，构建候选运动行为衰弱指数（bFI），并在27月龄亚组中与临床衰弱指数（CFI）做关联分析。
+
+限制：仅有摘要且为动物临床前行为表型研究，仅四笼、四个独立实验单元，样本量小。文中“队列特异性偏倚”与“性别归一化”属于可重复性与性二态校正，并非算法公平性评估或缓解方法比较。
+
+判断：研究聚焦小鼠运动行为老化轨迹与候选数字衰弱指标，属动物行为表型方法学；未提出算法公平性/差异/编码问题，未定义公平性指标或亚组公平性评估，也未比较缓解方法。跨队列一致性与性别归一化分别对应批次可重复性和性二态，不构成医学算法公平性研究。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/43052603/)；模型：qoder-cn/dfmodel。
+
+### [Medical leadership between motivation and organisational support: findings from a contemporary survey.](https://pubmed.ncbi.nlm.nih.gov/42814092/)
+
+- 标识：`p-6e502862f36dba96cf40`；发表：2026-10-28；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该文基于国际横断面调查，分析临床与非临床医疗领导者的领导动机、组织支持缺口、感知影响及压力/倦怠之间的关系，并提出共享治理对齐指数。
+
+限制：摘要仅报告自报调查结果；未涉及任何AI/ML算法、算法公平性定义、群体比较或公平性评估，无法支持医学算法公平性筛选。
+
+判断：研究主题为医疗领导力与组织支持，非医学算法公平性；摘要未评估AI/ML算法，也无算法公平性、差异、缓解或公平性测量证据。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42814092/)；模型：qoder-cn/dfmodel。
 
 ### [Multicentre electrophysiology reveals the limits of auditory prediction responses as biomarkers of chronic tinnitus](https://europepmc.org/article/PPR/PPR1380365)
 
 - 标识：`p-7083d5a0c90cb677f55d`；发表：2026-11-26；发现：2026-11-28
-- 主题：Bias Mechanisms and Measurement、EHR, Physiological Signals and Healthcare（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+多中心脑电研究评估慢性耳鸣的听觉预测反应生物标志物：纳入440名成人（226例耳鸣、214例对照），比较组间电生理差异；校正人口学与听力因素后多数差异明显减弱，仅两个时间簇在未校正多重比较前显著，探索性分类交叉验证AUC为0.624（加入人口学与听力预测因子后升至0.689），但在留出验证中未复现。
+
+限制：仅有摘要。研究围绕疾病组间差异与混杂校正展开，未涉及敏感属性（如种族、性别、社会经济地位）亚组的公平性评估、偏倚机制或缓解方法；疾病组比较与人口学混杂调整不等同于算法公平性分析。
+
+判断：该文是耳鸣脑电生物标志物的多中心测量与验证研究，属于临床预测效能评估；全文未提出算法公平性或差异性影响问题，未定义受保护群体，也未报告任何公平性指标或缓解措施，故不属于医学算法公平性范畴。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1380365)；模型：qoder-cn/dfmodel。
+
+### [Formation of calcium oxalate kidney stones is related to consumption of some ultra-processed foods: a case-control study.](https://pubmed.ncbi.nlm.nih.gov/42470774/)
+
+- 标识：`p-71348eabce0902da8421`；发表：2026-06-23；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究为病例对照研究，分析超加工食品摄入与草酸钙肾结石的关系，未涉及人工智能、算法评估或算法公平性。
+
+限制：仅有摘要，且研究主题为营养流行病学，未提供任何算法、分组公平性指标或缓解方法证据。
+
+判断：研究关注饮食与肾结石的关联，不属于医学算法公平性研究；缺乏AI/ML算法、公平性问题和实证公平性评估。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42470774/)；模型：qoder-cn/dfmodel。
+
+### [SGLT2 Inhibitors and Risk of Postmenopausal Bleeding in Women: An Active-Comparator, New-User Cohort Study.](https://europepmc.org/article/MED/42957436)
+
+- 标识：`p-743354216635218b0792`；发表：2026-10-29；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究利用All of Us数据开展活性对照、新用药者队列研究，比较55–90岁女性启动SGLT2抑制剂与DPP-4抑制剂后绝经后出血风险，采用倾向评分匹配及Cox/泊松回归，未发现风险显著升高（HR 1.14，95%CI 0.70–1.84）。
+
+限制：仅见摘要，属药物警戒性流行病学研究；全文方法细节、亚组与敏感性分析内容未提供，且事件数少、置信区间宽。
+
+判断：研究对象为降糖药物与绝经后出血的药物安全性关联，未涉及任何AI/机器学习算法，也无算法公平性、亚组差异、偏倚机制或缓解措施的分析。虽以女性人群为对象，但性别为纳入条件而非公平性属性，不满足算法公平性筛选标准。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42957436)；模型：qoder-cn/dfmodel。
 
 ### [Breaking Teacher’s Mean Regression Bias: Boundary-Aware Contrastive Distillation for Endoscopic Super-Resolution](https://papers.miccai.org/miccai-2026/0128-Paper6393.html)
 
 - 标识：`p-75cc99cb6ada1e0686a3`；发表：2026；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、In-processing Mitigation（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+针对内窥镜图像超分辨率中L1/L2优化导致的均值回归（纹理过度平滑）问题，提出边界感知对比蒸馏框架。以极端退化样本作为下界排斥模糊伪影，以基于梯度的教师优化输入作为安全上界提取高频先验，重塑优化空间，使轻量学生网络在知识蒸馏压缩下恢复高保真临床细节。
+
+限制：仅有摘要，无实验数据、数据集与代码信息。全文未涉及人群分组、敏感属性或算法公平性评估；所述“bias”为超分辨率优化的均值回归统计偏差，而非群体间差异或不公平。
+
+判断：该文虽属医学影像（内窥镜）算法方法学研究，但核心问题是超分辨率均值回归造成的纹理平滑及知识蒸馏放大该问题，属图像质量/优化偏差，未定义受保护群体、未做亚组公平性度量或差异比较，不符合算法公平性纳入标准。
+
+证据层级：abstract；[来源](https://papers.miccai.org/miccai-2026/0128-Paper6393.html)；模型：qoder-cn/dfmodel。
 
 ### [Auditing Intersectional Bias in Clinical LLMs: Sparse Autoencoders Reveal Race-HIV Stigma Circuits](https://aclanthology.org/2026.emnlp-main.2687/)
 
@@ -1596,41 +2340,271 @@ ARBITER是一项基于检索增强生成的风险偏倚评估工具，用于HIV�
 - 主题：Fairness Evaluation and Benchmarking（规则建议）
 - 状态：待模型分析／人工核验
 
+### [Toward equitable fidelity measurement of evidence-based psychosocial interventions.](https://europepmc.org/article/MED/42956225)
+
+- 标识：`p-90e758f61454cf309cc5`；发表：2026-11-01；发现：2026-11-09
+- 主题：Bias Mechanisms and Measurement
+- 状态：机器建议排除，待抽查
+
+该文为心理健康心理社会循证干预中临床医生保真度测量的视角文章，讨论观察性保真度编码成本高、编码方案源于以白人及中产样本为主的临床试验所带来的公平性问题，并介绍与社区合作开发标准化病人、片段编码、人工智能自动生成保真度评分等ongoing策略。
+
+限制：仅摘要；未报告任何按人群分层的保真度指标、算法公平性量化评估或已实施的实证结果，AI自动评分仅为提及的ongoing工作，无群体定义、无语料或代码信息，无法判断全文是否包含具体公平性分析。
+
+判断：摘要聚焦保真度测量方法与实施公平性考量，属观点/评论性文字；虽提及AI自动生成保真度评分，但未对算法进行公平性评估，缺乏明确定义群体、分层指标与已实施的实证测量，属泛化的公平测量建议，不满足五项证据标准。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42956225)；模型：qoder-cn/dfmodel。
+
 ### [Circulating miRNA profiling identifies hsa-miR-23a-3p and a three-miRNA signature associated with serous ovarian cancer](https://europepmc.org/article/PPR/PPR1373555)
 
 - 标识：`p-9248ffc4421b28b6931d`；发表：2026-11-20；发现：2026-11-21
-- 主题：Bias Mechanisms and Measurement、Post-processing Mitigation（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究在卵巢癌患者与无癌对照的血浆中检测8种候选miRNA，发现hsa-miR-23a-3p差异表达并具中等判别性能，并探索三miRNA逻辑回归模型；同时讨论样本来源、技术变异与过拟合对标志物验证的影响。
+
+限制：摘要仅报告miRNA表达与诊断性能，未定义任何公平性相关群体或敏感属性，也未开展亚组公平性比较、偏差机制分析或缓解措施评估；生物库样本失衡仅被表述为分析前混杂因素。
+
+判断：该文为卵巢癌循环miRNA生物标志物研究，虽涉及逻辑回归与ROC评估，但通篇未提出或检验算法公平性问题，缺乏受保护群体、亚组公平性指标及偏差或缓解分析，属于公平性主题之外的研究。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1373555)；模型：qoder-cn/dfmodel。
+
+### [Treatment intensity and survival benefit among older adults with glioblastoma: A population-based analysis.](https://pubmed.ncbi.nlm.nih.gov/42710195/)
+
+- 标识：`p-a11377379ca4050b6b0d`；发表：2026-09-07；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+基于SEER数据库回顾性分析≥65岁胶质母细胞瘤患者的治疗强度与生存，发现高龄与较低治疗强度相关，但未涉及AI/ML算法或算法公平性评估。
+
+限制：仅摘要；未评估任何AI/ML模型、算法偏倚或公平性指标；年龄相关治疗差异属临床流行病学不平等，非算法公平性研究。
+
+判断：该文为胶质母细胞瘤治疗强度与生存的临床流行病学分析，虽按年龄分层并显示治疗差异，但未评估AI/ML算法、算法编码偏倚或公平性测量，不符合医学算法公平性研究纳入标准。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42710195/)；模型：qoder-cn/dfmodel。
+
+### [Systemic ethics framework for artificial intelligence in nursing and healthcare.](https://pubmed.ncbi.nlm.nih.gov/42989488/)
+
+- 标识：`p-a13199f8b00c3ef3f702`；发表：2026-11-05；发现：2026-11-09
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该文通过整合性综述构建护理与医疗AI的系统伦理框架，提出微观、中观、宏观三层模型，强调问责、人类监督、数据正义与生命周期治理，但未针对具体疾病或算法开展公平性测量。
+
+限制：摘要仅提供综述主题与概念框架，未给出具体疾病或任务、算法、受保护群体、亚组指标或公平性实证评估；无法确认全文是否包含算法公平性细节。
+
+判断：属护理与医疗AI伦理治理综述，聚焦原则、问责与监督；未命名具体疾病或任务，也未提供实质性的算法公平性分析、群体指标或缓解评估，按规则应排除。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42989488/)；模型：qoder-cn/dfmodel。
 
 ### [Plausibly Causal Plasma Proteins in Psychiatric Disorders: A Proteogenomic Appraisal](https://www.medrxiv.org/content/10.64898/2026.07.10.26357744v2)
 
 - 标识：`p-a69100e96ac4063ef781`；发表：2026-11-26；发现：2026-11-28
-- 主题：Bias Mechanisms and Measurement（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究结合孟德尔随机化、共定位分析及eQTL/罕见变异验证，评估2,923种血浆蛋白与抑郁、焦虑、双相障碍和精神病性障碍的因果关系，最终仅7种蛋白（以CD40为首）获得可信因果证据。
+
+限制：摘要未涉及任何AI/ML模型、算法公平性、亚组差异或偏倚缓解；研究对象为遗传因果推断，无算法层面的组间公平性测量。
+
+判断：该文为精神疾病血浆蛋白的蛋白质基因组学因果推断研究，不含AI/ML算法评估，也不涉及算法公平性、偏倚机制或缓解措施，与医学算法公平性主题无关。
+
+证据层级：abstract；[来源](https://www.medrxiv.org/content/10.64898/2026.07.10.26357744v2)；模型：qoder-cn/dfmodel。
+
+### [Evaluation of chromosome-level structural variation for acute myocardial infarction risk prediction](https://europepmc.org/article/PPR/PPR1362124)
+
+- 标识：`p-aa065ed711d05a970047`；发表：2026-11-09；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究在All of Us研究计划数据（N=3,290）中，按出生性别、自报种族和年龄进行1:1匹配病例与对照，以全基因组微阵列Log R Ratio分布的统计矩构建染色体级结构变异（CLSV）特征，并用随机森林在10次分层交叉验证中预测急性心肌梗死。CLSV模型平均AUC为0.529，与置换标签对照0.491及随机水平相当，作者认为宏观结构变异不能解释AMI缺失遗传度。
+
+限制：摘要仅报告预测性能与匹配去混杂设计，未按性别、种族、年龄等亚组报告任何公平性指标、差异或缓解措施；出生性别的近完美预测仅作为技术有效性阳性对照，不构成编码或下游差异分析。证据仅为摘要，未见代码或数据链接。
+
+判断：该工作是染色体级结构变异对AMI风险预测的性能评估，虽在匹配中使用出生性别、自报种族和年龄，但目的是消除人口学混杂，未提出算法公平性、差异、编码或缓解问题，也未开展亚组公平性测量。仅以人群匹配或预测性别作为技术对照不足以构成算法公平性研究，故排除。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1362124)；模型：qoder-cn/dfmodel。
 
 ### [Baseline Prognosis and Treatment Benefit From First-Line Immunotherapy Strategies: Target Trial Emulations Across Advanced Solid Tumors](https://www.medrxiv.org/content/10.64898/2026.11.20.26368610v1)
 
 - 标识：`p-aa1497b8fb9028ca713e`；发表：2026-11-23；发现：2026-11-28
-- 主题：Bias Mechanisms and Measurement、EHR, Physiological Signals and Healthcare（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+利用Flatiron EHR对8,688例晚期实体瘤患者进行目标试验模拟，以机器学习预测6个月生存并按预后分层，评估一线免疫治疗策略的2年RMST差异。发现头颈癌和尿路上皮癌中预后较差者从含化疗方案获益更多，而dMMR/MSI-H结直肠癌和BRAF突变黑色素瘤中ICI获益不随预后明显变化。
+
+限制：仅基于摘要；为观察性EHR目标试验模拟，预测预后分层不等同于公平性分析，未报告受保护人群或偏倚评估。
+
+判断：研究按机器学习预测的基线预后分层比较一线免疫治疗获益，未涉及受保护属性、算法公平性/偏倚测量或缓解，故不属于医学算法公平性研究。
+
+证据层级：abstract；[来源](https://www.medrxiv.org/content/10.64898/2026.11.20.26368610v1)；模型：qoder-cn/dfmodel。
+
+### [Efficacy and Safety of Stent-Assisted Coiling Versus Coiling Alone for Ruptured Multilobed Aneurysms: A Multicenter Study.](https://pubmed.ncbi.nlm.nih.gov/42974369/)
+
+- 标识：`p-b1770139d184f1002ae3`；发表：2026-09-03；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究基于中国多中心前瞻性SANE注册队列（627例破裂多叶颅内动脉瘤），比较支架辅助栓塞与单纯栓塞的围手术期安全性、功能预后及血管造影闭塞分级，采用重叠权重与双稳健logistic回归控制混杂。
+
+限制：摘要未涉及任何AI/ML算法、亚组公平性、偏倚机制或缓解方法；仅为临床疗效与安全性比较，无算法层面的组间性能差异测量。仅摘要层面证据，方法学细节需全文核实。
+
+判断：全文为破裂多叶动脉瘤的介入治疗方式比较研究，结局指标为闭塞分级、mRS与安全性事件。未评估任何AI/ML算法，也未提出算法公平性、差异或缓解问题，属明显离题。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42974369/)；模型：qoder-cn/dfmodel。
+
+### [Analisi dell’appropriatezza prescrittiva ed evoluzione digitale: integrazione tra ricetta dematerializzata, intelligenza artificiale e manuale Rao.](https://europepmc.org/article/MED/42979883)
+
+- 标识：`p-b1f1c2e8dcbc74c8d6c7`；发表：2026-11-01；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+研究使用 NotebookLM 分析意大利 Marche 地区 36,465 份去材料化处方，对照 RAO 优先级标准评估眼科、乳腺诊断和肌电图检查的处方适当性，发现 30% 不一致且异常集中于少数开方者，并推动区域平台建设。
+
+限制：仅有摘要；未涉及算法公平性、受保护属性、亚组差异或偏倚机制；“healthcare equity”为泛泛表述，无公平性指标或实验证据。
+
+判断：摘要聚焦处方适当性审计和数字工具应用，仅泛泛提及医疗公平，未定义受保护群体，也未提出或评估算法公平性问题，不符合纳入标准。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42979883)；模型：qoder-cn/dfmodel。
 
 ### [Reproductive genetic literacy and health equity: barriers to access and informed decision-making across the reproductive care trajectory.](https://pubmed.ncbi.nlm.nih.gov/43085370/)
 
 - 标识：`p-b75db80905b1e3a2dbce`；发表：2026-11-25；发现：2026-11-28
-- 主题：待分类（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+系统综述生殖遗传检测中认知、情感与系统障碍，提出健康素养框架，强调文化响应咨询与公平决策支持；未涉及AI/ML算法或算法公平性评估。
+
+限制：摘要仅为综述，无原始算法评估或子组性能指标；其公平讨论限于医疗服务可及性与健康素养，不能证明算法偏倚。
+
+判断：该文为生殖遗传检测健康素养与公平获取的系统综述，关注认知、情感和系统障碍及咨询，不涉及AI/ML算法或算法公平性评估；属医疗不平等而非算法公平研究，故排除。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/43085370/)；模型：qoder-cn/dfmodel。
 
 ### [Brain Cell-Type-Specific X-Chromosome Gene Regulation Reveals Sex-Biased Candidate Genes in Neurodegeneration](https://www.medrxiv.org/content/10.64898/2026.11.18.26368437v1)
 
 - 标识：`p-b9928ec714c8efb1b9d2`；发表：2026-11-20；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究在423名老年人的七种脑细胞类型中定位X染色体cis-eQTL，发现细胞类型特异的遗传调控、性别异质调控及女性上调基因，并整合TWAS、孟德尔随机化和共定位分析，为阿尔茨海默病、帕金森病和多系统萎缩提名候选因果基因。
+
+限制：仅有摘要；未涉及AI/ML模型、算法评估、公平性指标、亚组性能比较或缓解方法，无法支持算法公平性审查。
+
+判断：摘要为X染色体基因调控与神经退行性疾病性别差异的遗传学研究，虽涉及生物医学任务和性别差异，但未评估任何AI/ML算法，也未提出算法公平性、差异、编码、缓解或公平性测量问题，属于范围外。
+
+证据层级：abstract；[来源](https://www.medrxiv.org/content/10.64898/2026.11.18.26368437v1)；模型：qoder-cn/dfmodel。
+
+### [Oxidation over omega-3: Reinterpreting the paradoxical link between fish oil supplements and accelerated cognitive decline.](https://pubmed.ncbi.nlm.nih.gov/42612547/)
+
+- 标识：`p-be1ec4309a4ce2fb4aa3`；发表：2026-08-18；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该致编辑信重新解释鱼油补充与认知下降的关联，指出暴露错分、残余混杂、FDG-PET机制过度推断和情境依赖，并建议生物标志物建模与敏感性分析；不涉及医疗算法公平性。
+
+限制：仅有摘要/信件文本，未见算法或公平性实验；其方法学批评属于流行病学偏倚，不是算法公平性证据。
+
+判断：文章为致编辑信，批评omega-3与认知下降观察性研究的方法学局限；未评估任何AI/ML算法，也未涉及算法公平性、群体差异或公平性测量，故排除。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42612547/)；模型：qoder-cn/dfmodel。
+
+### [MRCP-derived radiomics features associated with biliary dilation: a multi-step feature reduction, multivariable regression, and diagnostic classification study.](https://pubmed.ncbi.nlm.nih.gov/42138743/)
+
+- 标识：`p-c481c3634d23e0326c99`；发表：2026-05-15；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究基于MRCP影像提取三维CBD radiomics特征，经ICC可重复性、低方差、相关性、FDR与Cliff's delta多步降维，并用多变量线性回归校正年龄、性别和胆囊切除状态，再用随机森林等三种分类器做胆管扩张诊断分类，并在6-10 mm临界病例中做探索性分析。
+
+限制：仅有摘要，未见全文；年龄、性别仅作为回归混杂因素校正，未按亚组报告差异指标、公平性度量或缓解方法，也未提供代码或数据链接。
+
+判断：研究属于影像组学诊断分类方法学工作，任务与算法评估明确，但公平性维度仅体现为对人口学混杂因素的回归校正，属于统计混杂控制而非算法公平性/差异/编码/缓解或公平性度量问题，也未设定受保护亚组或报告亚组性能差异，故不满足公平性、群体与公平性评估三项证据。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42138743/)；模型：qoder-cn/dfmodel。
+
+### [Comparing Lightweight Models for Physician-Consensus Pharyngitis Classification from Primary-Care Smartphone Images.](https://europepmc.org/article/MED/43028421)
+
+- 标识：`p-c52d73c3e19f9160643a`；发表：2026-10-28；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+研究比较五种轻量模型在智能手机咽部图像上预测医生共识细菌性咽炎标签的性能与效率；PR-AUC 0.317–0.372、AUROC 0.663–0.708，并报告采集设备间标签患病率差异及设备混杂，PPV较低。
+
+限制：仅见摘要；无敏感属性定义、公平性指标、亚组公平比较或缓解方法；设备相关标签差异仅作为混杂警示，未证明下游不公平。
+
+判断：摘要仅比较轻量模型性能并提示采集设备与标签相关、存在混杂；未提出公平性/差异问题，未按敏感群体做公平指标或缓解评估，设备/站点偏移本身不足以构成算法公平研究。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43028421)；模型：qoder-cn/dfmodel。
+
+### [Cross-cohort analyses of OLFML2B cellular distribution and stromal associations in gastric adenocarcinoma.](https://pubmed.ncbi.nlm.nih.gov/43040151/)
+
+- 标识：`p-c7d769f27ffccb863361`；发表：2026-11-17；发现：2026-11-21
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该摘要报告胃癌中OLFML2B的跨队列表达与细胞分布分析，整合TCGA、单细胞、空间转录组与蛋白组数据，评估其与成纤维细胞、细胞外基质及TGF-β程序的相关性，并考察复发与总生存关联。全文属肿瘤分子标志物研究，未涉及算法公平性评估。
+
+限制：摘要仅涉及生物标志物的表达、细胞定位与预后关联分析，未报告任何人工智能或机器学习模型、敏感属性分组、亚组性能比较或公平性度量，因此无法支持公平性相关判断。
+
+判断：研究为胃癌分子标志物的跨队列生物信息学分析，虽属生物医学任务，但未评估任何人工智能或机器学习算法，也未涉及算法公平性、差异、编码或缓解问题，缺乏定义分组与公平性实证测量，属明显离题。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/43040151/)；模型：qoder-cn/dfmodel。
 
 ### [Four Imperatives for US Health Systems Governing Racial Bias in Health Care AI.](https://europepmc.org/article/MED/43097714)
 
 - 标识：`p-c8b60eb84fdc677d2ec4`；发表：2026-11-26；发现：2026-11-28
-- 主题：Fairness Evaluation and Benchmarking（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+这是一篇面向美国卫生系统领导者的观点文章，提出治理医疗AI种族偏见的四项要务：部署前治理、要求供应商透明、将公平嵌入临床流程、使差异可见。文章自述是对CHAI蓝图、NIST风险管理框架与Rajkomar公平框架的领导层操作化，附带采购前公平审计清单、合同条款示例与是否保留种族/祖源变量的标准等工具。
+
+限制：仅为观点/评论，摘要未指明具体疾病或临床任务，未给出任何子群指标、偏倚机制测量或实证评估；所提工具与“四级要务”属通用治理建议，且证据集中于反黑人偏倚，其他群体存在证据缺口。
+
+判断：该文属观点评论，未命名具体医学疾病或临床任务，也未提供针对某一场景的实质性算法公平分析（如子群指标、机制测量或缓解方法比较），仅为通用公平治理与伦理建议；不满足“具体任务+详尽公平分析”两项评论入选条件，故排除。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43097714)；模型：qoder-cn/dfmodel。
+
+### [Association of objectively measured physical activity with incident spinal stenosis in a Fitbit-linked cohort from the All of Us Research Program.](https://europepmc.org/article/MED/43050913)
+
+- 标识：`p-d577bfdc715f5d3350d6`；发表：2026-11-18；发现：2026-11-21
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究利用All of Us项目中Fitbit可穿戴设备数据与电子健康记录，回顾性分析客观测量的体力活动（日均步数、中高强度活动分钟数）与新发椎管狭窄（颈椎、腰椎）风险的关联，采用时变Cox模型调整多项混杂因素。
+
+限制：摘要未涉及任何AI/ML算法或其公平性评估；未比较不同人群亚组间的模型表现差异或偏倚机制。种族、性别等仅作为混杂因素调整，不构成算法公平性分析。
+
+判断：该文为观察性流行病学研究，评估体力活动与椎管狭窄的关联，既未评估AI/ML算法，也未提出算法公平性、偏倚机制或缓解措施问题；种族、性别仅作为混杂变量调整，不构成算法公平性研究。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43050913)；模型：qoder-cn/dfmodel。
+
+### [EXPRESS: Brain Age Gap from Non-Contrast CT Is Independently Associated with Functional Outcome after Acute Ischemic Stroke.](https://europepmc.org/article/MED/43015642)
+
+- 标识：`p-d5df31f2d791fe9c70ba`；发表：2026-11-11；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究利用非对比CT训练深度学习模型估计脑龄，并在1173例急性缺血性卒中患者中评估脑龄差与90天功能结局的关联，发现脑龄差较高与较差结局独立相关，但仅带来有限的增量预后价值。
+
+限制：摘要未涉及算法公平性、亚组差异或偏倚测量；年龄和性别仅作为回归协变量，未定义受保护群体或开展公平性评估。仅有摘要，无法确认全文是否包含公平性分析。
+
+判断：摘要聚焦脑龄差对卒中功能结局的预后关联，未提出算法公平性、差异或偏倚问题，也未定义公平性相关群体或进行公平性测量；不符合五项公平性准入标准。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43015642)；模型：qoder-cn/dfmodel。
+
+### [Association of Cumulative Pharmacist Interventions and Interprofessional Adherence With Survival Among Patients Requiring Pharmacotherapeutic Optimization in a Pediatric Intensive Care Unit: A Retrospective Time-Dependent Cohort Study.](https://europepmc.org/article/MED/43000161)
+
+- 标识：`p-e6d3c6428f1e2c8de26d`；发表：2026-11-01；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+回顾性时间依赖队列研究，纳入565例儿科重症监护病房患者，评估累计药师干预数及团队对建议的依从性与ICU生存的关联，使用扩展Cox模型并校正PIM-2疾病严重度。结果提示累计干预与依从性同较低死亡风险相关。该研究属临床药学与预后流行病学，不涉及AI/ML算法或算法公平性。
+
+限制：仅有摘要，无全文方法细节；研究为观察性设计，无算法模型、无亚组公平性指标、无偏倚机制或缓解方法。摘要未报告代码或数据。
+
+判断：研究主题为药师干预与儿科ICU生存的临床流行病学关联，摘要中未出现任何AI/ML算法、算法公平性/差异/编码/缓解或公平性测量问题，也无基于群体的公平性评估，完全不满足医学算法公平性研究的五项证据标准，属明显离题。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43000161)；模型：qoder-cn/dfmodel。
 
 ### [Tenecteplase vs Alteplase in Basilar Artery Occlusion Treated with Endovascular Thrombectomy: A Propensity Score-Matched Analysis of 90- and 180-Day Outcomes.](https://europepmc.org/article/MED/42217837)
 
@@ -1638,25 +2612,229 @@ ARBITER是一项基于检索增强生成的风险偏倚评估工具，用于HIV�
 - 主题：待分类
 - 状态：机器建议排除，待抽查
 
-该研究利用TriNetX回顾性队列（553例基底动脉闭塞行血管内取栓患者），通过倾向性评分匹配比较替奈普酶与阿替普酶桥接溶栓在90天和180天的出血、死亡、功能依赖及康复利用等结局，未发现显著差异，仅康复利用信号在多重检验校正后消失。
+基于TriNetX多机构回顾性队列，采用倾向评分匹配比较替奈普酶与阿替普酶作为基底动脉闭塞血管内取栓桥接溶栓的90天与180天安全性及功能结局，未发现显著差异，仅康复利用信号未通过多重检验校正。
 
-限制：仅有摘要，无全文方法、代码或补充材料；研究为药物比较有效性分析，未涉及任何AI/ML模型、算法公平性指标、亚组公平性评测或偏差机制；倾向性评分匹配属于混杂控制而非算法公平性干预。
+限制：仅有摘要，无全文方法细节；研究为药物疗效比较，未评估任何AI/ML算法，也无亚组公平性指标、编码偏倚或缓解方法分析。
 
-判断：该文是两种溶栓药物的临床比较有效性研究，无AI/机器学习或算法被评估，也无算法公平性/偏倚/编码差异或公平性度量问题；人群分层仅为混杂调整，不构成敏感属性的公平性评估，故不满足算法公平性纳入标准。
+判断：该文是替奈普酶与阿替普酶的临床疗效比较研究，虽含倾向评分匹配与NIHSS亚组分析，但不涉及AI/ML算法评估或算法公平性/偏倚/缓解问题，五项准入标准均無证据支持，属明显离题。
 
 证据层级：abstract；[来源](https://europepmc.org/article/MED/42217837)；模型：qoder-cn/dfmodel。
+
+### [Artificial intelligence, health literacy, and sex and gender specific medicine: navigating the new paradigm in the physician-patient relationship.](https://europepmc.org/article/MED/42979871)
+
+- 标识：`p-ea3b2e02ee0a3aa3db56`；发表：2026-11-01；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+评论性文章讨论生成式AI、健康素养与性别特异医学对医患关系的影响，泛泛提及训练数据偏倚可能影响女性及少数群体的诊断适当性，未针对具体疾病或任务开展公平性分析或评估。
+
+限制：仅摘要，且为观点/评论；无具体医学任务、无算法评估、无亚组指标或缓解方法，未提供实证公平性证据。
+
+判断：文章属评论/观点，仅泛泛提及AI训练数据偏倚，未命名具体疾病或任务，也未提供实质性算法公平性分析，不符合纳入标准。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42979871)；模型：qoder-cn/dfmodel。
 
 ### [Robust Forest-based Estimation of Heterogeneous Treatment Effect Under High-dimensional Confounding](https://arxiv.org/abs/2611.28662)
 
 - 标识：`p-f03ffe5b230b026c1b6f`；发表：2026-11-21；发现：2026-11-28
-- 主题：Bias Mechanisms and Measurement（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+提出正交Huber随机森林（OHRF），用于在高维混杂和重尾结局下估计异质性治疗效应，并在ADNI中分析多奈哌齐剂量与12个月认知表现的关联；方法具备理论保证与模拟评估。
+
+限制：仅有摘要；未报告算法公平性、亚组公平性指标或缓解措施；诊断阶段和海马体积仅作为治疗效应异质性分组。
+
+判断：研究关注阿尔茨海默病治疗效应异质性与稳健估计，未提出或评估算法公平性问题；临床亚组分析不等同于公平性测量，故排除。
+
+证据层级：abstract；[来源](https://arxiv.org/abs/2611.28662)；模型：qoder-cn/dfmodel。
+
+### [Morphology-based selvester QRS score for phenotyping acute heart failure in patients with native left bundle branch block.](https://pubmed.ncbi.nlm.nih.gov/42721639/)
+
+- 标识：`p-f2b6a21e012418a77837`；发表：2026-09-10；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该回顾性单中心研究纳入318例伴原生左束支传导阻滞的急性心衰患者，评估基于形态学的Selvester QRS评分（SQS）在区分HFrEF、HFmrEF、HFpEF与右心衰表型中的诊断价值，并与常规QRS指标比较；结果显示SQS对HFrEF的判别能力中等（AUC=0.768），对右心衰为0.710。
+
+限制：摘要未涉及任何算法公平性、亚组差异、偏见机制或缓解措施；未报告性别、年龄、种族等亚组的诊断性能比较，也未提供代码或数据。仅凭摘要无法获知全文是否含公平性分析。
+
+判断：本文为心电图衍生评分用于心衰表型鉴别的临床诊断研究，属传统规则型评分而非AI/ML公平性研究；摘要中无算法公平性、差异或缓解相关的内容，也未定义受保护群体或进行亚组公平性评估，故不符合纳入标准。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42721639/)；模型：qoder-cn/dfmodel。
+
+### [Association of C-reactive protein to albumin ratio with progression of CKD and all-cause mortality in diabetic CKD.](https://pubmed.ncbi.nlm.nih.gov/42412363/)
+
+- 标识：`p-f497b8eb950e521f7701`；发表：2026-07-07；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究在231例糖尿病合并慢性肾脏病（CKD）患者中回顾性评估C反应蛋白与白蛋白比值（CAR）与CKD进展及全因死亡的关联，采用Kaplan-Meier、多因素Cox回归、限制性立方样条及SHAP机器学习分析，并按年龄、性别、BMI做亚组稳健性检验，发现CAR为独立预测因子并可提升C统计量、IDI与NRI。
+
+限制：摘要未见任何算法公平性提问、受保护属性定义或亚组性能差异度量；年龄、性别、BMI亚组仅用于验证关联稳健性与交互作用，属统计稳健性分析，不能构成公平性评估证据。仅基于摘要，未核查全文。
+
+判断：属于生物标志物预后关联与预测建模研究，虽使用SHAP机器学习，但完全缺少算法公平性/偏倚/缓解或公平性度量的研究问题，亚组分析为稳健性检验而非差异评估，故不符合纳入标准。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42412363/)；模型：qoder-cn/dfmodel。
+
+### [Clinical and sociodemographic predictors of AI use for mental health among college students.](https://pubmed.ncbi.nlm.nih.gov/42217639/)
+
+- 标识：`p-faa1ff8cf33578158f1a`；发表：2026-05-29；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究基于2024-2025年Healthy Minds Study两个美国高校的675名大学生样本，用分层与多项逻辑回归分析大学生将生成式AI用于心理健康支持的社会人口学与临床预测因素，发现重度抑郁、重度焦虑、自杀倾向、亚裔身份及既往治疗经历与更高的AI使用几率相关。
+
+限制：仅有摘要；样本仅两所高校、横断面设计无法推断因果，且未评估任何医疗AI模型的公平性指标；所述差异是AI使用行为的群体差异，而非算法本身的偏倚或缓解措施。
+
+判断：研究考察的是谁在使用生成式AI寻求心理健康支持（使用者特征预测），并非对某个医学AI/ML算法进行公平性评估、偏倚测量或缓解干预；缺少算法层面的公平性指标与评估设计，属于使用行为差异描述，不满足算法公平性纳入标准。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42217639/)；模型：qoder-cn/dfmodel。
+
+### [Association Between MIA3 and Coronary Collateral Circulation Formation in Patients with Chronic Total Occlusion](https://europepmc.org/article/PPR/PPR1354723)
+
+- 标识：`p-ff7c424314366178daee`；发表：2026-11-01；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究在489例冠状动脉慢性完全闭塞（CTO）患者中检测血浆MIA3与VEGFA水平，按Rentrop分级分为侧支循环良好组与不良组，用多因素logistic回归、ROC曲线、NRI/IDI评估MIA3对良好侧支形成的预测价值，并做临床亚组与交互分析。结果显示高MIA3是良好侧支形成的独立相关因素。
+
+限制：仅有摘要，无代码、数据或外部验证信息；亚组分析基于血脂异常等临床变量，未涉及种族、性别、年龄等敏感属性或算法公平性指标。
+
+判断：属临床生物标志物相关性研究，未评估任何AI/ML算法的公平性、偏倚机制或缓解方法；亚组分析为临床变量交互，不构成算法公平性评价，故排除。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1354723)；模型：qoder-cn/dfmodel。
+
+### [Critical Validation of Deep Learning-Based Cervical Vertebral Fracture Detection on Computed Tomography Localizer Radiographs.](https://europepmc.org/article/MED/42970201)
+
+- 标识：`p-1346d065a32670a53db3`；发表：2026-11-02；发现：2026-11-09
+- 主题：Bias Mechanisms and Measurement
+- 状态：相关，待核实是否纳入
+
+该研究在346例创伤患者的CT定位片上比较整图二分类与先定位颈椎再分类的两阶段深度学习骨折检测流程，并通过置换检验、遮挡测试、Grad-CAM、混杂因素分析及按骨折解剖部位的分组分析验证模型行为，发现整图模型PR-AUC更高（0.477 vs 0.349），但并不主要依赖骨折区域，属捷径学习案例。
+
+限制：仅摘要层面；分组分析维度为骨折解剖位置，未涉及种族、性别、年龄等受保护属性的公平性度量；无偏见缓解方法；样本量较小（346例）。
+
+判断：摘要显示该文为医学影像深度学习有效性验证与捷径学习案例，虽有明确亚组分析，但亚组为解剖部位而非敏感属性，缺乏明确的算法公平/差异或缓解问题；作为偏见机制相关研究列为相关。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42970201)；模型：qoder-cn/dfmodel。
 
 ### [Substance Use, Mental Health, and Health care Disparities in Transgender Adolescents.](https://europepmc.org/article/MED/43102452)
 
 - 标识：`p-280b09970b4acd990ff4`；发表：2026-11-27；发现：2026-11-28
 - 主题：Fairness Evaluation and Benchmarking、Bias Mechanisms and Measurement、EHR, Physiological Signals and Healthcare（规则建议）
 - 状态：待模型分析／人工核验
+
+### [Ethical Decision-Making in Nursing Management: Comparing Nurse Managers and Generative Artificial Intelligence](https://europepmc.org/article/PPR/PPR1359832)
+
+- 标识：`p-2a813b12a1e170b90af2`；发表：2026-11-05；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究在模拟护理管理情境中比较护士管理者的伦理决策与三个生成式AI模型的回答一致性及重复稳定性，分析人类回答分布、管理层级差异、模型一致性与模型内稳定性，并指出总体一致性掩盖了情境特异的分歧模式。
+
+限制：仅摘要层面可见；研究关注伦理决策一致性与输出稳定性，未涉及算法公平性、亚组差异、敏感属性或偏倚测量，也未开展公平性指标评估，无法支持医学算法公平性贡献判断。
+
+判断：本文是护理管理伦理决策与生成式AI回答一致性的探索性研究，摘要中“fairness-related actions”指伦理意义上的公正行动，而非算法公平性；缺乏明确弱势群体/敏感属性、亚组分析或公平性度量，也未评估下游性能差异，属于与医学算法公平性无关的通用一致性与稳定性研究，故排除。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1359832)；模型：qoder-cn/dfmodel。
+
+### [Concurrent cognitive, behavioral and systemic physiological features mark preclinical Alzheimer’s disease](https://europepmc.org/article/PPR/PPR1354470)
+
+- 标识：`p-2d4258f545c1b26784f5`；发表：2026-10-30；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究在644名自报认知正常、无系统或神经系统疾病的老年人中，以血浆p-tau217界定临床前阿尔茨海默病亚组，比较其认知、行为与生理指标差异，并构建整合常规多域临床数据的AI分类器以提升高风险个体识别。
+
+限制：摘要未涉及算法公平性或偏倚问题：无按性别、种族、年龄、社会经济地位等属性分层的性能比较，也未报告亚组编码证据或任何缓解方法，无法评估下游差异。
+
+判断：主题为临床前阿尔茨海默病的多域表型与生物标志物筛查，AI仅作为提升识别效果的分类工具；摘要中不存在算法公平性、差异测量或缓解问题，也未定义受保护群体或公平性评价设计，故不属于医学算法公平性研究。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1354470)；模型：qoder-cn/dfmodel。
+
+### [Early Catheter Ablation for Patients With Atrial Fibrillation and a Stroke History: A Target Trial Emulation Analysis.](https://pubmed.ncbi.nlm.nih.gov/42821842/)
+
+- 标识：`p-481a4db85e5cf700e6a2`；发表：2026-10-01；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该文为回顾性目标试验模拟研究，纳入6家中国中心431例房颤合并缺血性卒中患者，比较早期导管消融与药物治疗对MACE、再住院、死亡及mRS/AD8功能认知结局的影响，采用克隆-删失-加权与倾向评分匹配。
+
+限制：摘要未涉及任何AI/ML模型或算法公平性分析；仅以女性比例描述人群构成，未报告亚组公平性指标、偏倚机制或缓解方法。
+
+判断：属临床治疗比较研究（目标试验模拟），评估导管消融疗效，不含被评估的AI/ML算法，也无公平性/差异/编码/缓解或公平性测量问题，故不属医学算法公平性范畴。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42821842/)；模型：qoder-cn/dfmodel。
+
+### [Value-Based Care in Neurosurgery: Results from Maryland’s Global Budget Revenue Program](https://europepmc.org/article/PPR/PPR1344342)
+
+- 标识：`p-596a0bc151428ccc8ae7`；发表：2026-10-18；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该回顾性研究利用马里兰州行政数据库，比较2014年全球预算收入（GBR）实施前后垂体手术的住院费用、住院时长、再入院及不同年龄和保险人群比例，发现费用下降且低社会经济地位患者可及性提高，临床结局未见恶化。
+
+限制：仅提供摘要，缺少算法公平性指标、模型或算法干预细节；研究关注支付政策与医疗可及性，不是AI/ML公平性研究。
+
+判断：研究评估马里兰GBR支付政策对垂体手术费用与可及性的影响，属于卫生政策/健康公平评估；未评估AI/ML算法，也未开展算法公平性测量。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1344342)；模型：qoder-cn/dfmodel。
+
+### [How to tackle inequities in bereavement support for ethnically diverse communities: a national qualitative study using experience-based co-design.](https://pubmed.ncbi.nlm.nih.gov/42902353/)
+
+- 标识：`p-7d86f34b5b0505602795`；发表：2026-10-21；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究为多阶段全国定性研究，采用经验型共同设计方法，访谈和焦点小组覆盖13个族裔背景的121名丧亲者及12家服务机构，考察少数族裔群体获得丧亲支持服务时的障碍与促进因素，识别种族主义与交叉性主题，并产出逻辑模型和系统性改进建议。
+
+限制：摘要显示全文为卫生服务定性研究，未涉及任何AI/ML模型、算法编码、亚组算法性能度量或去偏干预，也无算法层面的经验评估；其“公平”指服务可及性公平，而非算法公平。
+
+判断：研究主题是丧亲支持服务对少数族裔的可及性不公平，属于卫生服务公平与定性共同设计，不含被评估的算法或AI系统，也无算法公平性度量、偏倚机制或缓解方法，均为算法公平性筛查的硬性缺失。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42902353/)；模型：qoder-cn/dfmodel。
+
+### [Clinical equipoise as inclusion criterion to control for confounding in observational studies.](https://pubmed.ncbi.nlm.nih.gov/42854534/)
+
+- 标识：`p-875da7d10afd9f30ec2b`；发表：2026-10-01；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究利用LADON肱骨近端骨折前瞻性队列，检验以专家小组意见分歧程度（作为临床均势的代理指标）设定的纳入标准能否改善手术与非手术治疗组的基线可比性，并考察逐步收紧纳入标准对标准化差异（年龄、性别、ASA评分、AO分型）及样本量的影响。
+
+限制：仅有摘要；研究对象为观察性研究的混杂控制方法，未涉及任何AI/机器学习模型、算法输出、亚组公平性指标或缓解方法，无法支撑算法公平性证据。
+
+判断：本文属流行病学方法学研究，讨论用专家意见分歧设定纳入标准以减少观察性研究混杂，全文无AI/算法被评估，也无算法公平性、偏倚测量或缓解问题，与医学算法公平性综述范围无关。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42854534/)；模型：qoder-cn/dfmodel。
+
+### [Propensity Score Matching Unmasks Core Predictors of Psychosis Conversion in Clinical High-Risk Individuals.](https://pubmed.ncbi.nlm.nih.gov/42960986/)
+
+- 标识：`p-9a0944cda37da259a878`；发表：2026-10-27；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+研究随访920例临床高危精神病个体3年，用倾向评分匹配平衡人口学与认知变量，比较转化者与非转化者，并以逻辑回归和ROC评估预测因子，报告匹配后临床与功能指标的预测力提高。
+
+限制：摘要仅描述倾向评分匹配控制混杂及预测性能，未提出算法公平性问题，也未按受保护群体报告模型差异或公平性指标；PSM属统计去混杂而非公平性干预。
+
+判断：该研究是精神病转化预测的预后建模，PSM用于控制人口学与认知混杂以提升预测准确度，未将算法公平性、群体性能差异或缓解措施作为研究问题，故不满足公平性证据要求。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42960986/)；模型：qoder-cn/dfmodel。
+
+### [Extracapsular and joint-dominant hand and wrist MRI patterns in psoriatic and rheumatoid arthritis: an exploratory case-control study.](https://pubmed.ncbi.nlm.nih.gov/42978735/)
+
+- 标识：`p-9ea0a6100ead36f59229`；发表：2026-10-20；发现：2026-11-14
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究回顾性比较银屑病关节炎与类风湿关节炎患者手/腕MRI特征，包括关节外炎症、附着点相关表现、关节积液及腕部滑膜炎/骨侵蚀，并报告读者间与读者内信度；属于临床影像学判别研究。
+
+限制：仅有摘要；未涉及AI/ML算法公平性、亚组差异、偏见机制或缓解措施。年龄和性别仅作为调整协变量，未构成公平性分析。
+
+判断：研究虽为医学影像任务并进行了组间比较，但核心是PsA与RA的MRI表型鉴别，不是算法公平性评估；缺少明确的公平性/差异问题、受保护群体定义及公平性测量，故不属于本综述范围。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42978735/)；模型：qoder-cn/dfmodel。
 
 ### [Early Postoperative NLR Change and Breast Cancer Recurrence: A Retrospective Day-30 Landmark Cohort Study.](https://europepmc.org/article/MED/43068077)
 
@@ -1669,6 +2847,20 @@ ARBITER是一项基于检索增强生成的风险偏倚评估工具，用于HIV�
 - 标识：`p-b1fb4470bfdcf4342ee3`；发表：2026-11-26；发现：2026-11-28
 - 主题：EHR, Physiological Signals and Healthcare（规则建议）
 - 状态：待模型分析／人工核验
+
+### [Same day discharge following bimaxillary osteotomy surgery a single center retrospective study.](https://pubmed.ncbi.nlm.nih.gov/42993311/)
+
+- 标识：`p-d6abeded64d1a68e9115`；发表：2026-11-06；发现：2026-11-09
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究为单中心回顾性队列，比较80例双颌骨截骨术后患者当日出院与留院过夜的记录并发症比例，仅描述可行性，明确不确立比较安全性。
+
+限制：摘要未涉及任何人工智能或算法，也未涉及公平性/偏倚问题；仅提供未校正的并发症比例差异，样本量小且分组非随机，作者自述缺乏标准化结局窗口。
+
+判断：主题为颌面外科当日出院可行性的临床回顾性研究，无AI/ML算法被评估，无公平性、差异或亚组测量问题，五项入选标准均未满足，属于明显离题。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42993311/)；模型：qoder-cn/dfmodel。
 
 ### [Mortality and In-Hospital Costs After Surgical Treatment of Periprosthetic Femoral Fractures Following Hip Arthroplasty: A Retrospective Single-Centre Cohort Study.](https://europepmc.org/article/MED/43091652)
 
