@@ -4,7 +4,7 @@ A collection of research on **medical algorithm fairness**, covering medical ima
 
 [![Catalog validation](https://github.com/XuZikang/Awesome-MedIA-Fairness/actions/workflows/validate-catalog.yml/badge.svg)](https://github.com/XuZikang/Awesome-MedIA-Fairness/actions/workflows/validate-catalog.yml) [![Link health](https://github.com/XuZikang/Awesome-MedIA-Fairness/actions/workflows/check-links.yml/badge.svg)](https://github.com/XuZikang/Awesome-MedIA-Fairness/actions/workflows/check-links.yml)
 
-**147 papers** · Evaluation & mitigation · Human-reviewed additions
+**165 papers** · Evaluation & mitigation · Human-reviewed additions
 
 **Browse:** [Papers](#-papers) · [Taxonomy](#-taxonomy) · [Resources](#-datasets-benchmarks-and-toolkits) · [Weekly review](reports/review-latest.md) · [Contributing](#-contributing)
 
@@ -50,9 +50,9 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
 | Methodology | Papers | Latest records |
 |---|---:|---|
-| [Fairness Evaluation](#fairness-evaluation) | 98 | 2026-11-18 |
-| [Pre-processing](#unfairness-mitigation-pre-processing) | 17 | 2026-11-11 |
-| [In-processing](#unfairness-mitigation-in-processing) | 25 | 2026-11-09 |
+| [Fairness Evaluation](#fairness-evaluation) | 105 | 2026-11-23 |
+| [Pre-processing](#unfairness-mitigation-pre-processing) | 20 | 2026-11-11 |
+| [In-processing](#unfairness-mitigation-in-processing) | 33 | 2026-11-18 |
 | [Post-processing](#unfairness-mitigation-post-processing) | 7 | 2026-11-17 |
 
 ### Fairness Evaluation
@@ -60,6 +60,36 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 #### 2026
 
 ##### 2026-11
+
+- (*arXiv'26*) **Demographic Encoding is Not Exposure: Fairness and Privacy in Chest X-ray Foundation Models**
+
+  ![X-ray](assets/badges/domain-x-ray.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) ![Theory and measurement](assets/badges/focus-theory-and-measurement.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Age](assets/badges/attributes-age.svg) ![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://arxiv.org/abs/2611.31014) [Code](https://github.com/SAMZ2610/privacy_bias_fairness)
+
+  **TLDR:** This study examines whether demographic encoding, diagnostic fairness gaps, and membership-inference vulnerability are aligned in chest X-ray foundation models. The authors trained 200 linear or multilayer-perceptron heads on frozen BiomedCLIP, DINOv2, and RAD-DINO embeddings and audited them on CheXpert and NIH ChestX-ray14, using equivalence tests and a LEACE erasure intervention. In this audit, demographic encoding was statistically unrelated to patient membership vulnerability, and erasing linearly decodable demographics left leakage unchanged while reducing age-related underdiagnosis gaps.
+
+  **Date:** 2026-11-23
+
+- (*arXiv'26*) **A Benchmark Protocol and Fairness Analysis Towards Open-Set EEG Seizure Type Classification**
+
+  ![Physiological signals](assets/badges/domain-physiological-signals.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Other](assets/badges/attributes-other.svg)
+
+  [Paper](https://arxiv.org/abs/2611.27783) [Code](https://github.com/Targolb/openset-seizure-tusz)
+
+  **TLDR:** Closed-set EEG seizure type classifiers can force a wrong label when deployment includes rare or atypical seizure types outside the training label space, where abstaining would be safer. The study introduces an open-set recognition benchmark protocol on the Temple University Hospital Seizure Corpus, defines known and unknown classes from the clinical taxonomy and subject counts, and tests seven post-hoc scorers on a partially fine-tuned EEG foundation model under subject-disjoint leave-one-class-out evaluation over three seeds. The best true-unknown mean AUROC was 0.66 with Mahalanobis, held-out known types from unseen subjects were detected only slightly above chance at 0.54 to 0.58, and per-subject rejection rates were highly uneven, so the record does not establish a reliable scorer ranking or a fairness improvement.
+
+  **Date:** 2026-11-20
+
+- (*Research Square preprint'26*) **MelanoFusion: An Explainable and Uncertainty-Aware Hybrid CNN–Transformer Framework for Dermoscopic Melanoma Detection**
+
+  ![Dermoscopy](assets/badges/domain-dermoscopy.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.21203/rs.3.rs-11208377/v1)
+
+  **TLDR:** The study addresses dermoscopic melanoma detection under lesion variation, calibration error, uncertainty, and subgroup disparities. It presents MelanoFusion, a hybrid EfficientNetV2-S and Swin Transformer framework with cross-attention, lesion attention, feature-pyramid processing, a multi-scale transformer, an uncertainty head, and a fairness-oriented projection, and compares it with five reference models on HAM10000, ISIC 2018, and PH² within a multi-dimensional evaluation of discrimination, calibration, uncertainty, explainability, and subgroup behavior. MelanoFusion showed favorable HAM10000 accuracy, specificity, and calibration but did not achieve the highest mean ROC-AUC, every tested component-removal condition improved validation AUC, and subgroup analysis found significant age-group sensitivity differences but no significant sex difference, while skin-tone fairness could not be established.
+
+  **Date:** 2026-11-19
 
 - (*arXiv'26*) **Same Model, Different People: Numerical Execution Contracts and the Reproducibility of Fairness Audits**
 
@@ -80,6 +110,16 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
   **TLDR:** This study audits racial and sex differences in language model responses to acute pain cases. It compares matched cases using explicit demographic labels or name cues across multiple models and deployment configurations. The main comparisons found no differences after multiplicity correction, while uncertainty around opioid prescribing differences remained wider than for pain severity.
 
   **Date:** 2026-11-11
+
+- (*Preprints.org preprint'26*) **Predicting Depression Risk Using Machine Learning Among Students**
+
+  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.20944/preprints202611.0844.v1)
+
+  **TLDR:** The task is to predict non-clinical depression risk among students using routinely available demographic, academic, lifestyle, and psychosocial variables. The study compares logistic regression, random forest, and XGBoost on a public Kaggle student dataset with an 80/20 stratified split, evaluates the best model for gender-subgroup fairness, tests an exploratory gender-reweighting variant, and applies SHAP and LIME for interpretability. Reported results show XGBoost had accuracy 0.848 and ROC-AUC 0.923, male and female recall was nearly equal at 0.885 and 0.881, and reweighting left performance essentially unchanged, indicating minimal measured gender disparity in this dataset.
+
+  **Date:** 2026-11-09
 
 - (*arXiv'26*) **Health-System-Wide Mapping of Demographic Information in Routine Clinical Histopathology**
 
@@ -120,6 +160,16 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
   **TLDR:** This study examines how AUC-based fairness metrics should be interpreted in clinical prediction. It characterizes eight metrics through within-group and cross-group AUC decomposition and illustrates their behavior using EuroSCORE II-based simulations. The analysis highlights that subgroup and overall AUC are not directly comparable in the way some fairness interpretations assume.
 
   **Date:** 2026-11-03
+
+- (*medRxiv preprint'26*) **ECG foundation models share an age-related performance disparity that originates in the data, not the models**
+
+  ![Physiological signals](assets/badges/domain-physiological-signals.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg)
+
+  [Paper](https://doi.org/10.64898/2026.10.30.26366943)
+
+  **TLDR:** ECG foundation models are proposed for clinical use and promoted as fair, but subgroup-stratified fairness is rarely measured across age, sex, and race. The study probed frozen embeddings from four architecturally distinct ECG foundation models across thirteen cohorts and thirty-one endpoints, stratified by age, sex, and race, and tested post-hoc correction, larger labelled training sets, comorbidity exclusion, low-rank fine-tuning, untrained copies, and classical ECG baselines. In the preprint, disparities concentrated on age rather than sex or race and survived mitigation, while untrained networks and a classical model reproduced the endpoint-specific age gaps, supporting age-stratified reporting and age-specific thresholds rather than model switching.
+
+  **Date:** 2026-11-02
 
 - (*medRxiv'26*) **Algorithmic design choices as determinants of health equity: a causal simulation study of healthcare resource allocation**
 
@@ -369,6 +419,28 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
   **Date:** 2026-07-07
 
+##### Month unverified
+
+- (*MICCAI'26*) **Benchmarking Foundation Models for Early Multi-retinopathy Detection at National Scale: Performance, Generalization, and Bias**
+
+  ![Fundus photography](assets/badges/domain-fundus-photography.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Site and geography](assets/badges/attributes-site-and-geography.svg)
+
+  [Paper](https://papers.miccai.org/miccai-2026/0094-Paper4580.html)
+
+  **TLDR:** Early multi-retinopathy screening at national scale needs evidence on whether foundation models remain efficient, generalizable, and fair across heterogeneous populations and devices. The study built OphFM-bench from 503,689 adults and 605,224 color fundus images across 1,010 hospitals in 27 Chinese provinces and compared retina-specific, medical vision-language, and general-purpose foundation models under linear probing and fine-tuning across screening efficiency, spatial generalization, and fairness by age, sex, and urban-rural residency. The benchmark found that high AUC could mask false-positive burdens in low-prevalence settings, geographic shift degraded screening-tail metrics more than AUC, and fairness conclusions depended on the decision rule, with age the primary bias axis and fine-tuning sometimes worsening equal-opportunity gaps at a fixed threshold.
+
+  **Date:** 2026
+
+- (*MICCAI'26*) **Are Foundational Models Less Biased Than Specialized Models? An Ultrasound Study**
+
+  ![Ultrasound](assets/badges/domain-ultrasound.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Mitigation](assets/badges/focus-mitigation.svg) ![Theory and measurement](assets/badges/focus-theory-and-measurement.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Site and geography](assets/badges/attributes-site-and-geography.svg) ![Other](assets/badges/attributes-other.svg)
+
+  [Paper](https://papers.miccai.org/miccai-2026/0069-Paper4565.html)
+
+  **TLDR:** The study asks whether self-supervised foundation models are less biased than classically supervised models on prenatal ultrasound tasks. It compares a DINOv2-pretrained ViT-B foundation model with task-specific supervised baselines on spontaneous preterm birth prediction and fetal scan weight estimation, using radar-based bias profiles across clinical and acquisition subgroups. The foundation model largely reproduced the supervised baseline's bias profile, and task-aligned pretraining data outperformed scaling to 13 million images for preterm birth prediction while naive rare-device oversampling degraded performance.
+
+  **Date:** 2026
+
 <details>
 <summary>2025 · 5 papers</summary>
 
@@ -461,16 +533,6 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
   **Date:** 2024-10-13
 
-- (*MIDL'24*) **Evaluating the fairness of deep learning uncertainty estimates in medical image analysis**
-
-  ![Dermoscopy](assets/badges/domain-dermoscopy.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Age](assets/badges/attributes-age.svg)
-
-  [Paper](https://proceedings.mlr.press/v227/mehta24a.html)
-
-  **TLDR:** This study evaluates whether fairer medical imaging predictions also have reliable uncertainty estimates. It compares fairness interventions on skin lesion classification, brain tumor segmentation and Alzheimer disease score regression. The abstract reports that improvements in subgroup prediction performance can come at the cost of poorer uncertainty estimates.
-
-  **Date:** 2024-07
-
 - (*Scientific Reports'24*) **Fair AI-powered orthopedic image segmentation: addressing bias and promoting equitable healthcare**
 
   ![X-ray](assets/badges/domain-x-ray.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg)
@@ -490,6 +552,16 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
   **TLDR:** FairMedFM benchmarks fairness in medical imaging foundation models. It provides a standardized evaluation pipeline across multiple imaging datasets, model families and adaptation strategies. The benchmark makes subgroup fairness comparisons more systematic without implying that one foundation model is universally fair across tasks and populations.
 
   **Date:** 2024-07-01
+
+- (*MIDL'24*) **Evaluating the fairness of deep learning uncertainty estimates in medical image analysis**
+
+  ![Dermoscopy](assets/badges/domain-dermoscopy.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Age](assets/badges/attributes-age.svg)
+
+  [Paper](https://proceedings.mlr.press/v227/mehta24a.html)
+
+  **TLDR:** This study evaluates whether fairer medical imaging predictions also have reliable uncertainty estimates. It compares fairness interventions on skin lesion classification, brain tumor segmentation and Alzheimer disease score regression. The abstract reports that improvements in subgroup prediction performance can come at the cost of poorer uncertainty estimates.
+
+  **Date:** 2024-07
 
 - (*Nature Medicine'24*) **Demographic bias in misdiagnosis by computational pathology models**
 
@@ -517,6 +589,136 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 <summary>2023 · 25 papers</summary>
 
 #### 2023
+
+- (*JAMA Network Open'23*) **Algorithmic Fairness of Machine Learning Models for Alzheimer Disease Progression**
+
+  ![MRI](assets/badges/domain-mri.svg) ![PET](assets/badges/domain-pet.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg)
+
+  [Paper](https://doi.org/10.1001/jamanetworkopen.2023.42203)
+
+  **TLDR:** The study examines whether machine learning models for predicting progression to mild cognitive impairment and Alzheimer disease perform fairly across sex, ethnicity, and race groups using neuropsychological, MRI, PET, and cerebrospinal fluid predictors. It is a prognostic study evaluating logistic regression, support vector machine, and recurrent neural network models in Alzheimer Disease Neuroimaging Initiative participants with equal opportunity, equalized odds, and demographic parity metrics. The models were accurate in aggregate but failed to satisfy fairness metrics, with lower sensitivity for Hispanic participants than non-Hispanic participants and lower sensitivity for Black and Asian participants than non-Hispanic White participants in several predictions, while sex differences were generally not significant except for some transitions.
+
+  **Date:** 2023-11-07
+
+- (*Radiology Artificial Intelligence'23*) **Risk of Bias in Chest Radiography Deep Learning Foundation                     Models**
+
+  ![X-ray](assets/badges/domain-x-ray.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg)
+
+  [Paper](https://doi.org/10.1148/ryai.230060)
+
+  **TLDR:** This study evaluates sex- and race-related bias in a chest radiography foundation model. It compares feature-distribution shifts with disease-detection disparities using CheXpert radiographs and a baseline deep learning model. The design distinguishes demographic differences in learned features from the subgroup performance consequences that must be measured separately.
+
+  **Date:** 2023-11-01
+
+- (*FAIMI resource'23*) **No Fair Lunch: A Causal Perspective on Dataset Bias in Machine Learning for Medical Imaging**
+
+  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg) · ![Survey](assets/badges/survey-survey.svg)
+
+  [Paper](https://arxiv.org/abs/2307.16526)
+
+  **TLDR:** No Fair Lunch examines why different medical-imaging dataset biases may require different mitigation strategies. It distinguishes causal mechanisms related to prevalence, presentation and annotation and provides a three-step reasoning framework. The abstract argues that apparently similar observed disparities can arise from different mechanisms, limiting one-size-fits-all fairness corrections.
+
+  **Date:** 2023-07-31
+
+- (*Science'23*) **Implications of predicting race variables from medical images**
+
+  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg)
+
+  [Paper](https://doi.org/10.1126/science.adh4260)
+
+  **TLDR:** This article discusses the implications of predicting race variables from medical images. It considers both risks and research opportunities associated with AI-derived race information. The available abstract frames a health-disparities discussion rather than demonstrating that a race-predictive model is clinically fair or unfair.
+
+  **Date:** 2023-07-14
+
+- (*Patterns'23*) **The path toward equal performance in medical machine learning**
+
+  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg) · ![Survey](assets/badges/survey-survey.svg)
+
+  [Paper](https://doi.org/10.1016/j.patter.2023.100790)
+
+  **TLDR:** This article distinguishes causes of unequal performance between patient groups in medical machine learning. It separates avoidable model underperformance from differences in the best achievable performance caused by task difficulty. The authors argue that leveling up performance requires diagnosing these mechanisms alongside representation, selection and label biases.
+
+  **Date:** 2023-07
+
+- (*Nature Biomedical Engineering'23*) **Algorithmic fairness in artificial intelligence for medicine and healthcare**
+
+  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg) · ![Survey](assets/badges/survey-survey.svg)
+
+  [Paper](https://doi.org/10.1038/s41551-023-01056-8)
+
+  **TLDR:** This perspective considers how insufficiently fair AI systems can undermine equitable healthcare. It connects clinical workflow biases to subgroup inequalities and reviews approaches including disentanglement, federated learning and explainability. The discussion emphasizes that fairness assessment and mitigation must be interpreted in the context of clinical data and deployment.
+
+  **Date:** 2023-06-28
+
+- (*ArXiv 2023'23*) **Harvard Glaucoma Fairness: A Retinal Nerve Disease Dataset for Fairness Learning and Fair Identity Normalization**
+
+  ![OCT](assets/badges/domain-oct.svg) · ![Dataset](assets/badges/focus-dataset.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg)
+
+  [Paper](https://arxiv.org/abs/2306.09264) [Code](https://github.com/luoyan407/Harvard-GF) [Data](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/A4XMO1)
+
+  **TLDR:** The paper addresses the scarcity of dedicated public medical imaging datasets for fairness learning in glaucoma detection. It introduces Harvard-GF, a 2D/3D retinal nerve disease dataset with balanced racial groups, and proposes an equity-scaled performance measure while evaluating a fair identity normalization approach. The abstract reports that the fair identity normalization approach showed superior performance against several fairness learning methods across racial, gender, and ethnicity tasks, supporting the dataset's utility for fairness comparisons.
+
+  **Date:** 2023-06-15
+
+- (*2023 ACM Conference on Fairness Accountability and Transparency'23*) **What's fair is… fair? Presenting JustEFAB, an ethical framework for operationalizing medical ethics and social justice in the integration of clinical machine learning**
+
+  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg) · ![Survey](assets/badges/survey-survey.svg)
+
+  [Paper](https://doi.org/10.1145/3593013.3594096)
+
+  **TLDR:** JustEFAB addresses the ethical integration of clinical machine learning. It proposes a framework connecting medical ethics and social justice to practical fairness decisions. The available record identifies an ethical framework rather than evidence that a particular model intervention improves subgroup performance.
+
+  **Date:** 2023-06-12
+
+- (*Alzheimers Research &amp Therapy'23*) **Higher performance for women than men in MRI-based Alzheimer’s disease detection**
+
+  ![MRI](assets/badges/domain-mri.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.1186/s13195-023-01225-6)
+
+  **TLDR:** This study tests whether an MRI-based Alzheimer disease classifier has sex and age biases despite balanced training data. A convolutional network is evaluated across repeated train-validation-test splits and interpreted with layer-wise relevance propagation. The reported higher performance for women shows that demographic balance in training does not automatically ensure equal subgroup performance.
+
+  **Date:** 2023-04-20
+
+- (*2023 IEEE 20th International Symposium on Biomedical Imaging ISBI'23*) **Detecting shortcuts in medical images-a case study in chest x-rays**
+
+  ![X-ray](assets/badges/domain-x-ray.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.1109/isbi53787.2023.10230572)
+
+  **TLDR:** This study investigates shortcut learning in chest X-ray analysis. It examines image cues such as drainage devices that may influence diagnostic predictions. The review uses this case to illustrate how clinically incidental visual features can contribute to unfair model behavior.
+
+  **Date:** 2023-04-18
+
+- (*2023 IEEE 20th International Symposium on Biomedical Imaging ISBI'23*) **A comparative study of fairness in medical machine learning**
+
+  ![Clinical photography](assets/badges/domain-clinical-photography.svg) ![X-ray](assets/badges/domain-x-ray.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Age](assets/badges/attributes-age.svg) ![Skin tone](assets/badges/attributes-skin-tone.svg)
+
+  [Paper](https://doi.org/10.1109/isbi53787.2023.10230368)
+
+  **TLDR:** This study compares fairness approaches in medical machine learning. The review records interventions spanning data redistribution, training constraints and post-training calibration. Its comparative contribution is placed under fairness evaluation rather than arbitrarily assigning the whole study to a single mitigation stage.
+
+  **Date:** 2023-04-18
+
+- (*Cancers'23*) **From Head and Neck Tumour and Lymph Node Segmentation to Survival Prediction on PET/CT: An End-to-End Framework Featuring Uncertainty, Fairness, and Multi-Region Multi-Modal Radiomics**
+
+  ![CT](assets/badges/domain-ct.svg) ![PET](assets/badges/domain-pet.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Age](assets/badges/attributes-age.svg)
+
+  [Paper](https://doi.org/10.3390/cancers15071932)
+
+  **TLDR:** This study combines head-and-neck tumor and lymph-node segmentation with recurrence-free survival prediction from PET and CT. It uses segmentation uncertainty, multimodal radiomics and bias evaluation across age, sex, treatment, HPV status and lesion size. The abstract reports segmentation and survival-prediction results, but those aggregate results alone do not establish equal performance across subgroups.
+
+  **Date:** 2023-03-23
+
+- (*eBioMedicine'23*) **Algorithmic encoding of protected characteristics in chest X-ray disease detection models**
+
+  ![X-ray](assets/badges/domain-x-ray.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.1016/j.ebiom.2023.104467)
+
+  **TLDR:** Chest X-ray disease detection models may encode protected characteristics such as race and biological sex, raising concerns about subgroup performance disparities. Using CheXpert and MIMIC-CXR, the study combines test-set resampling, transfer learning, multitask learning, and model inspection to probe whether protected characteristics are encoded and used by deep learning models. The paper reports shifted true and false positive rates that are partly reduced after correcting for population and prevalence shifts, and finds transfer learning alone insufficient for determining whether patient information is used.
+
+  **Date:** 2023-03
 
 - (*Referenced study'23*) **Visualizing chest X-ray dataset biases using GANs**
 
@@ -638,192 +840,12 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
   **Date:** 2023
 
-- (*JAMA Network Open'23*) **Algorithmic Fairness of Machine Learning Models for Alzheimer Disease Progression**
-
-  ![MRI](assets/badges/domain-mri.svg) ![PET](assets/badges/domain-pet.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg)
-
-  [Paper](https://doi.org/10.1001/jamanetworkopen.2023.42203)
-
-  **TLDR:** The study examines whether machine learning models for predicting progression to mild cognitive impairment and Alzheimer disease perform fairly across sex, ethnicity, and race groups using neuropsychological, MRI, PET, and cerebrospinal fluid predictors. It is a prognostic study evaluating logistic regression, support vector machine, and recurrent neural network models in Alzheimer Disease Neuroimaging Initiative participants with equal opportunity, equalized odds, and demographic parity metrics. The models were accurate in aggregate but failed to satisfy fairness metrics, with lower sensitivity for Hispanic participants than non-Hispanic participants and lower sensitivity for Black and Asian participants than non-Hispanic White participants in several predictions, while sex differences were generally not significant except for some transitions.
-
-  **Date:** 2023-11-07
-
-- (*Radiology Artificial Intelligence'23*) **Risk of Bias in Chest Radiography Deep Learning Foundation                     Models**
-
-  ![X-ray](assets/badges/domain-x-ray.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg)
-
-  [Paper](https://doi.org/10.1148/ryai.230060)
-
-  **TLDR:** This study evaluates sex- and race-related bias in a chest radiography foundation model. It compares feature-distribution shifts with disease-detection disparities using CheXpert radiographs and a baseline deep learning model. The design distinguishes demographic differences in learned features from the subgroup performance consequences that must be measured separately.
-
-  **Date:** 2023-11-01
-
-- (*Patterns'23*) **The path toward equal performance in medical machine learning**
-
-  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg) · ![Survey](assets/badges/survey-survey.svg)
-
-  [Paper](https://doi.org/10.1016/j.patter.2023.100790)
-
-  **TLDR:** This article distinguishes causes of unequal performance between patient groups in medical machine learning. It separates avoidable model underperformance from differences in the best achievable performance caused by task difficulty. The authors argue that leveling up performance requires diagnosing these mechanisms alongside representation, selection and label biases.
-
-  **Date:** 2023-07
-
-- (*FAIMI resource'23*) **No Fair Lunch: A Causal Perspective on Dataset Bias in Machine Learning for Medical Imaging**
-
-  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg) · ![Survey](assets/badges/survey-survey.svg)
-
-  [Paper](https://arxiv.org/abs/2307.16526)
-
-  **TLDR:** No Fair Lunch examines why different medical-imaging dataset biases may require different mitigation strategies. It distinguishes causal mechanisms related to prevalence, presentation and annotation and provides a three-step reasoning framework. The abstract argues that apparently similar observed disparities can arise from different mechanisms, limiting one-size-fits-all fairness corrections.
-
-  **Date:** 2023-07-31
-
-- (*Science'23*) **Implications of predicting race variables from medical images**
-
-  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg)
-
-  [Paper](https://doi.org/10.1126/science.adh4260)
-
-  **TLDR:** This article discusses the implications of predicting race variables from medical images. It considers both risks and research opportunities associated with AI-derived race information. The available abstract frames a health-disparities discussion rather than demonstrating that a race-predictive model is clinically fair or unfair.
-
-  **Date:** 2023-07-14
-
-- (*Nature Biomedical Engineering'23*) **Algorithmic fairness in artificial intelligence for medicine and healthcare**
-
-  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg) · ![Survey](assets/badges/survey-survey.svg)
-
-  [Paper](https://doi.org/10.1038/s41551-023-01056-8)
-
-  **TLDR:** This perspective considers how insufficiently fair AI systems can undermine equitable healthcare. It connects clinical workflow biases to subgroup inequalities and reviews approaches including disentanglement, federated learning and explainability. The discussion emphasizes that fairness assessment and mitigation must be interpreted in the context of clinical data and deployment.
-
-  **Date:** 2023-06-28
-
-- (*ArXiv 2023'23*) **Harvard Glaucoma Fairness: A Retinal Nerve Disease Dataset for Fairness Learning and Fair Identity Normalization**
-
-  ![OCT](assets/badges/domain-oct.svg) · ![Dataset](assets/badges/focus-dataset.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg)
-
-  [Paper](https://arxiv.org/abs/2306.09264) [Code](https://github.com/luoyan407/Harvard-GF) [Data](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/A4XMO1)
-
-  **TLDR:** The paper addresses the scarcity of dedicated public medical imaging datasets for fairness learning in glaucoma detection. It introduces Harvard-GF, a 2D/3D retinal nerve disease dataset with balanced racial groups, and proposes an equity-scaled performance measure while evaluating a fair identity normalization approach. The abstract reports that the fair identity normalization approach showed superior performance against several fairness learning methods across racial, gender, and ethnicity tasks, supporting the dataset's utility for fairness comparisons.
-
-  **Date:** 2023-06-15
-
-- (*2023 ACM Conference on Fairness Accountability and Transparency'23*) **What's fair is… fair? Presenting JustEFAB, an ethical framework for operationalizing medical ethics and social justice in the integration of clinical machine learning**
-
-  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg) · ![Survey](assets/badges/survey-survey.svg)
-
-  [Paper](https://doi.org/10.1145/3593013.3594096)
-
-  **TLDR:** JustEFAB addresses the ethical integration of clinical machine learning. It proposes a framework connecting medical ethics and social justice to practical fairness decisions. The available record identifies an ethical framework rather than evidence that a particular model intervention improves subgroup performance.
-
-  **Date:** 2023-06-12
-
-- (*Alzheimers Research &amp Therapy'23*) **Higher performance for women than men in MRI-based Alzheimer’s disease detection**
-
-  ![MRI](assets/badges/domain-mri.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://doi.org/10.1186/s13195-023-01225-6)
-
-  **TLDR:** This study tests whether an MRI-based Alzheimer disease classifier has sex and age biases despite balanced training data. A convolutional network is evaluated across repeated train-validation-test splits and interpreted with layer-wise relevance propagation. The reported higher performance for women shows that demographic balance in training does not automatically ensure equal subgroup performance.
-
-  **Date:** 2023-04-20
-
-- (*2023 IEEE 20th International Symposium on Biomedical Imaging ISBI'23*) **Detecting shortcuts in medical images-a case study in chest x-rays**
-
-  ![X-ray](assets/badges/domain-x-ray.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://doi.org/10.1109/isbi53787.2023.10230572)
-
-  **TLDR:** This study investigates shortcut learning in chest X-ray analysis. It examines image cues such as drainage devices that may influence diagnostic predictions. The review uses this case to illustrate how clinically incidental visual features can contribute to unfair model behavior.
-
-  **Date:** 2023-04-18
-
-- (*2023 IEEE 20th International Symposium on Biomedical Imaging ISBI'23*) **A comparative study of fairness in medical machine learning**
-
-  ![Clinical photography](assets/badges/domain-clinical-photography.svg) ![X-ray](assets/badges/domain-x-ray.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Age](assets/badges/attributes-age.svg) ![Skin tone](assets/badges/attributes-skin-tone.svg)
-
-  [Paper](https://doi.org/10.1109/isbi53787.2023.10230368)
-
-  **TLDR:** This study compares fairness approaches in medical machine learning. The review records interventions spanning data redistribution, training constraints and post-training calibration. Its comparative contribution is placed under fairness evaluation rather than arbitrarily assigning the whole study to a single mitigation stage.
-
-  **Date:** 2023-04-18
-
-- (*eBioMedicine'23*) **Algorithmic encoding of protected characteristics in chest X-ray disease detection models**
-
-  ![X-ray](assets/badges/domain-x-ray.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://doi.org/10.1016/j.ebiom.2023.104467)
-
-  **TLDR:** Chest X-ray disease detection models may encode protected characteristics such as race and biological sex, raising concerns about subgroup performance disparities. Using CheXpert and MIMIC-CXR, the study combines test-set resampling, transfer learning, multitask learning, and model inspection to probe whether protected characteristics are encoded and used by deep learning models. The paper reports shifted true and false positive rates that are partly reduced after correcting for population and prevalence shifts, and finds transfer learning alone insufficient for determining whether patient information is used.
-
-  **Date:** 2023-03
-
-- (*Cancers'23*) **From Head and Neck Tumour and Lymph Node Segmentation to Survival Prediction on PET/CT: An End-to-End Framework Featuring Uncertainty, Fairness, and Multi-Region Multi-Modal Radiomics**
-
-  ![CT](assets/badges/domain-ct.svg) ![PET](assets/badges/domain-pet.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Age](assets/badges/attributes-age.svg)
-
-  [Paper](https://doi.org/10.3390/cancers15071932)
-
-  **TLDR:** This study combines head-and-neck tumor and lymph-node segmentation with recurrence-free survival prediction from PET and CT. It uses segmentation uncertainty, multimodal radiomics and bias evaluation across age, sex, treatment, HPV status and lesion size. The abstract reports segmentation and survival-prediction results, but those aggregate results alone do not establish equal performance across subgroups.
-
-  **Date:** 2023-03-23
-
 </details>
 
 <details>
 <summary>2022 · 12 papers</summary>
 
 #### 2022
-
-- (*PCHIL 2022'22*) **Improving the Fairness of Chest X-ray Classifiers**
-
-  ![X-ray](assets/badges/domain-x-ray.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://proceedings.mlr.press/v174/zhang22a/zhang22a.pdf)
-
-  **TLDR:** This study examines fairness gaps in chest X-ray classification. It benchmarks prediction performance and bias-mitigation strategies across patient subgroups. The systematic review reports that the evaluated mitigation methods did not consistently outperform the baseline with statistical significance.
-
-  **Date:** 2022
-
-- (*MLHC'22*) **How fair is your graph? exploring fairness concerns in neuroimaging studies**
-
-  ![MRI](assets/badges/domain-mri.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://proceedings.mlr.press/v182/ribeiro22a.html)
-
-  **TLDR:** The paper addresses fairness concerns in graph-related neuroimaging studies. Its method is title-indicated as an exploration of fairness concerns in neuroimaging graphs, with no abstract or method evidence supplied. Results cannot be established from the available record, which provides only the title and systematic-review context.
-
-  **Date:** 2022
-
-- (*Lecture Notes in Computer Science'22*) **Feature Robustness and Sex Differences in Medical Imaging: A Case Study in MRI-Based Alzheimer’s Disease Detection**
-
-  ![MRI](assets/badges/domain-mri.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://doi.org/10.1007/978-3-031-16431-6_9)
-
-  **TLDR:** This case study investigates robustness and sex-related performance differences in MRI-based Alzheimer’s disease detection under changes to dataset splits and training-set sex composition. The authors compare a logistic regression model using manually selected volumetric features with a convolutional neural network trained on 3D MRI data from the ADNI dataset, then assess both models across varying splits, sex compositions, and disease stages. The abstract reports no clear pattern of majority-group advantage, finds that the logistic regression model is robust to dataset composition, and notes that CNN performance improves for both male and female subjects when more female subjects are included in training.
-
-  **Date:** 2022
-
-- (*Lecture Notes in Computer Science'22*) **A Systematic Study of Race and Sex Bias in CNN-Based Cardiac MR Segmentation**
-
-  ![MRI](assets/badges/domain-mri.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://doi.org/10.1007/978-3-031-23443-9_22)
-
-  **TLDR:** This study evaluates race and sex bias in convolutional-network cardiac MRI segmentation. It examines subgroup performance in an image segmentation setting rather than only diagnostic classification. The available record establishes the audit scope but does not support a specific numerical disparity or causal explanation.
-
-  **Date:** 2022
-
-- (*Lecture Notes in Computer Science'22*) **A Study of Demographic Bias in CNN-Based Brain MR Segmentation**
-
-  ![MRI](assets/badges/domain-mri.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://doi.org/10.1007/978-3-031-17899-3_2)
-
-  **TLDR:** The study examines demographic bias in CNN-based brain MR segmentation, focusing on race and sex differences in segmentation performance. The available systematic review describes a fairness evaluation that compares average Dice similarity coefficient at each spatial location in ADNI brain MRI segmentation. The review reports severe unfairness in some spatial regions but little or no disparity in others, supporting component-wise fairness evaluation rather than only overall utility.
-
-  **Date:** 2022
 
 - (*Journal of Medical and Biological Engineering'22*) **A Systematic Review of ‘Fair’ AI Model Development for Image Classification and Prediction**
 
@@ -895,22 +917,62 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
   **Date:** 2022-02-02
 
+- (*PCHIL 2022'22*) **Improving the Fairness of Chest X-ray Classifiers**
+
+  ![X-ray](assets/badges/domain-x-ray.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://proceedings.mlr.press/v174/zhang22a/zhang22a.pdf)
+
+  **TLDR:** This study examines fairness gaps in chest X-ray classification. It benchmarks prediction performance and bias-mitigation strategies across patient subgroups. The systematic review reports that the evaluated mitigation methods did not consistently outperform the baseline with statistical significance.
+
+  **Date:** 2022
+
+- (*MLHC'22*) **How fair is your graph? exploring fairness concerns in neuroimaging studies**
+
+  ![MRI](assets/badges/domain-mri.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://proceedings.mlr.press/v182/ribeiro22a.html)
+
+  **TLDR:** The paper addresses fairness concerns in graph-related neuroimaging studies. Its method is title-indicated as an exploration of fairness concerns in neuroimaging graphs, with no abstract or method evidence supplied. Results cannot be established from the available record, which provides only the title and systematic-review context.
+
+  **Date:** 2022
+
+- (*Lecture Notes in Computer Science'22*) **Feature Robustness and Sex Differences in Medical Imaging: A Case Study in MRI-Based Alzheimer’s Disease Detection**
+
+  ![MRI](assets/badges/domain-mri.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.1007/978-3-031-16431-6_9)
+
+  **TLDR:** This case study investigates robustness and sex-related performance differences in MRI-based Alzheimer’s disease detection under changes to dataset splits and training-set sex composition. The authors compare a logistic regression model using manually selected volumetric features with a convolutional neural network trained on 3D MRI data from the ADNI dataset, then assess both models across varying splits, sex compositions, and disease stages. The abstract reports no clear pattern of majority-group advantage, finds that the logistic regression model is robust to dataset composition, and notes that CNN performance improves for both male and female subjects when more female subjects are included in training.
+
+  **Date:** 2022
+
+- (*Lecture Notes in Computer Science'22*) **A Systematic Study of Race and Sex Bias in CNN-Based Cardiac MR Segmentation**
+
+  ![MRI](assets/badges/domain-mri.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.1007/978-3-031-23443-9_22)
+
+  **TLDR:** This study evaluates race and sex bias in convolutional-network cardiac MRI segmentation. It examines subgroup performance in an image segmentation setting rather than only diagnostic classification. The available record establishes the audit scope but does not support a specific numerical disparity or causal explanation.
+
+  **Date:** 2022
+
+- (*Lecture Notes in Computer Science'22*) **A Study of Demographic Bias in CNN-Based Brain MR Segmentation**
+
+  ![MRI](assets/badges/domain-mri.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.1007/978-3-031-17899-3_2)
+
+  **TLDR:** The study examines demographic bias in CNN-based brain MR segmentation, focusing on race and sex differences in segmentation performance. The available systematic review describes a fairness evaluation that compares average Dice similarity coefficient at each spatial location in ADNI brain MRI segmentation. The review reports severe unfairness in some spatial regions but little or no disparity in others, supporting component-wise fairness evaluation rather than only overall utility.
+
+  **Date:** 2022
+
 </details>
 
 <details>
 <summary>2021 · 10 papers</summary>
 
 #### 2021
-
-- (*FAIMI resource'21*) **Assessing Bias in Medical AI**
-
-  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg) · ![Survey](assets/badges/survey-survey.svg)
-
-  [Paper](https://www.cse.cuhk.edu.hk/~qdou/public/IMLH2021_files/64_CameraReady_ICML_2021_Interpretable_Machine_Learning_in_Healthcare_workshop.pdf)
-
-  **TLDR:** This article addresses the assessment of bias in medical AI. It focuses on evaluating the assumptions and evidence behind claims of fair model behavior. The available bibliographic record does not establish a specific empirical result or mitigation protocol.
-
-  **Date:** 2021
 
 - (*Nature Medicine'21*) **Underdiagnosis bias of artificial intelligence algorithms applied to chest radiographs in under-served patient populations**
 
@@ -1002,12 +1064,52 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
   **Date:** 2021-01-01
 
+- (*FAIMI resource'21*) **Assessing Bias in Medical AI**
+
+  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg) · ![Survey](assets/badges/survey-survey.svg)
+
+  [Paper](https://www.cse.cuhk.edu.hk/~qdou/public/IMLH2021_files/64_CameraReady_ICML_2021_Interpretable_Machine_Learning_in_Healthcare_workshop.pdf)
+
+  **TLDR:** This article addresses the assessment of bias in medical AI. It focuses on evaluating the assumptions and evidence behind claims of fair model behavior. The available bibliographic record does not establish a specific empirical result or mitigation protocol.
+
+  **Date:** 2021
+
 </details>
 
 <details>
 <summary>2020 · 5 papers</summary>
 
 #### 2020
+
+- (*Nature Machine Intelligence'20*) **Shortcut learning in deep neural networks**
+
+  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg)
+
+  [Paper](https://doi.org/10.1038/s42256-020-00257-z)
+
+  **TLDR:** This work examines shortcut learning in deep neural networks. It describes how models can exploit predictive cues that do not reflect the intended task solution. It supplies a general mechanism for interpreting medical AI failures without by itself demonstrating a particular protected-group disparity.
+
+  **Date:** 2020-11-10
+
+- (*Proceedings of the National Academy of Sciences'20*) **Gender imbalance in medical imaging datasets produces biased classifiers for computer-aided diagnosis**
+
+  ![X-ray](assets/badges/domain-x-ray.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.1073/pnas.1919012117)
+
+  **TLDR:** The study examines whether gender imbalance in medical imaging training data produces biased classifiers for computer-aided diagnosis. It reports a large-scale empirical evaluation using three deep neural network architectures and two public chest X-ray datasets for thoracic disease diagnosis under different gender-imbalance conditions. The abstract reports a consistent performance decrease for underrepresented genders when a minimum balance is not met and calls for explicit gender-balance guidance and robustness methods.
+
+  **Date:** 2020-05-26
+
+- (*The Lancet Digital Health'20*) **Ethical limitations of algorithmic fairness solutions in health care machine learning**
+
+  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg) · ![Survey](assets/badges/survey-survey.svg)
+
+  [Paper](https://doi.org/10.1016/s2589-7500(20)30065-0)
+
+  **TLDR:** This work discusses ethical limitations of technical algorithmic fairness solutions in healthcare. It examines fairness as a normative problem that cannot be resolved by a model metric alone. The available record supports an ethical framing, while specific clinical or empirical conclusions require the original article.
+
+  **Date:** 2020-05
 
 - (*Lecture Notes in Computer Science'20*) **Fairness of Classifiers Across Skin Tones in Dermatology**
 
@@ -1028,36 +1130,6 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
   **TLDR:** This work examines fairness in deep learning from a computational perspective. It provides a general methodological discussion rather than a single medical-imaging intervention. Its role in this catalog is background for evaluating fairness assumptions, with medical applicability determined by the specific downstream setting.
 
   **Date:** 2020
-
-- (*Nature Machine Intelligence'20*) **Shortcut learning in deep neural networks**
-
-  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg)
-
-  [Paper](https://doi.org/10.1038/s42256-020-00257-z)
-
-  **TLDR:** This work examines shortcut learning in deep neural networks. It describes how models can exploit predictive cues that do not reflect the intended task solution. It supplies a general mechanism for interpreting medical AI failures without by itself demonstrating a particular protected-group disparity.
-
-  **Date:** 2020-11-10
-
-- (*The Lancet Digital Health'20*) **Ethical limitations of algorithmic fairness solutions in health care machine learning**
-
-  ![Other biomedical](assets/badges/domain-other-biomedical.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg) · ![Survey](assets/badges/survey-survey.svg)
-
-  [Paper](https://doi.org/10.1016/s2589-7500(20)30065-0)
-
-  **TLDR:** This work discusses ethical limitations of technical algorithmic fairness solutions in healthcare. It examines fairness as a normative problem that cannot be resolved by a model metric alone. The available record supports an ethical framing, while specific clinical or empirical conclusions require the original article.
-
-  **Date:** 2020-05
-
-- (*Proceedings of the National Academy of Sciences'20*) **Gender imbalance in medical imaging datasets produces biased classifiers for computer-aided diagnosis**
-
-  ![X-ray](assets/badges/domain-x-ray.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://doi.org/10.1073/pnas.1919012117)
-
-  **TLDR:** The study examines whether gender imbalance in medical imaging training data produces biased classifiers for computer-aided diagnosis. It reports a large-scale empirical evaluation using three deep neural network architectures and two public chest X-ray datasets for thoracic disease diagnosis under different gender-imbalance conditions. The abstract reports a consistent performance decrease for underrepresented genders when a minimum balance is not met and calls for explicit gender-balance guidance and robustness methods.
-
-  **Date:** 2020-05-26
 
 </details>
 
@@ -1145,6 +1217,18 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
   **Date:** 2026-11-02
 
+##### 2026-10
+
+- (*Research Square preprint'26*) **Reliable Skin-Tone Fairness in Dermatology AI: From Lesion-Level Leakage to Tone-Adaptive Learning**
+
+  ![Dermoscopy](assets/badges/domain-dermoscopy.svg) ![Clinical photography](assets/badges/domain-clinical-photography.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![Pre-processing](assets/badges/pre-processing-pre-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg)
+
+  [Paper](https://doi.org/10.21203/rs.3.rs-11239538/v1)
+
+  **TLDR:** The study addresses skin-tone fairness in dermatology image classification, where darker skin can have reduced lesion visibility and limited representation. It introduces a tone-adaptive preprocessing pipeline that selectively applies contrast enhancement and risk-aware augmentation, then evaluates it across three dermatology benchmarks using a lesion-grouped leak-free split and ablation. Under the leak-free evaluation, the reported darker-skin sensitivity on PAD-UFES-20 improved from 0.655 to 0.714, mainly through contrast enhancement, while gains were limited on standardized dermoscopy and the small darker-skin subgroup limits inference.
+
+  **Date:** 2026-10-20
+
 ##### 2026-03
 
 - (*Medical Image Analysis'26*) **Rethinking fairness in medical imaging: Maximizing group-specific performance with application to skin disease diagnosis**
@@ -1156,6 +1240,28 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
   **TLDR:** This paper reframes medical imaging fairness as maximizing diagnostic accuracy for each patient group. It introduces SPARE, a data-reweighting algorithm that uses sample utility and group similarity when training group-specific models. The approach explicitly uses additional modeling resources to pursue group-specific performance rather than accepting a single-model accuracy-fairness compromise.
 
   **Date:** 2026-03
+
+##### Month unverified
+
+- (*MICCAI'26*) **Controllable Generation of Diverse Dermatological Imagery for Fair and Efficient Malignancy Classification**
+
+  ![Clinical photography](assets/badges/domain-clinical-photography.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Dataset](assets/badges/focus-dataset.svg) · ![Pre-processing](assets/badges/pre-processing-pre-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg)
+
+  [Paper](https://papers.miccai.org/miccai-2026/0203-Paper1473.html) [Code](https://github.com/hectorcarrion/ControllableGenDDI)
+
+  **TLDR:** Dermatological malignancy classification needs equitable performance across skin tones, but expert-annotated images for underrepresented tones and rare diseases are scarce. cgDDI combines latent diffusion inpainting, non-parametric lesion mapping, and textual-inversion plus LoRA generation with prior-preservation loss to synthesize skin-tone-balanced training imagery, including algorithmic-mask support. The paper reports 86.4% synthetic-only and 90.9% after real-data fine-tuning on DDI with leading fairness metrics, plus a +13.9% cross-dataset accuracy gain on unseen F17k data.
+
+  **Date:** 2026
+
+- (*MICCAI'26*) **CIPHER: Causal Intervention Pathways for Healthcare Equity and Robustness**
+
+  ![X-ray](assets/badges/domain-x-ray.svg) ![Dermoscopy](assets/badges/domain-dermoscopy.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![Pre-processing](assets/badges/pre-processing-pre-processing.svg)<br>![Age](assets/badges/attributes-age.svg) ![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Skin tone](assets/badges/attributes-skin-tone.svg)
+
+  [Paper](https://papers.miccai.org/miccai-2026/0168-Paper2601.html) [Code](https://github.com/fdu-farm/CIPHER)
+
+  **TLDR:** CIPHER addresses fairness in medical image diagnosis, where deep models can show substantial performance disparities across sensitive subgroups despite high average accuracy. The paper proposes a structural causal model of medical image formation and a diffusion-based augmentation framework that intervenes on four sensitive-attribute pathways using classifier-free guidance and null-text inversion, evaluated on chest X-ray and dermoscopy benchmarks under standard and shifted distributions. In the reported experiments, CIPHER reduced worst-group disparities by an average of 35.8% compared with disease-conditioned synthesis baselines while improving total diagnostic accuracy.
+
+  **Date:** 2026
 
 <details>
 <summary>2025 · 1 papers</summary>
@@ -1179,26 +1285,6 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
 #### 2023
 
-- (*Lecture Notes in Computer Science'23*) **EdgeMixup: embarrassingly simple data alteration to improve Lyme disease lesion segmentation and diagnosis fairness**
-
-  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![Pre-processing](assets/badges/pre-processing-pre-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg)
-
-  [Paper](https://doi.org/10.1007/978-3-031-43901-8_36)
-
-  **TLDR:** EdgeMixup addresses fairness in Lyme disease lesion segmentation and diagnosis. Its intervention alters training data through an edge-based mixing strategy. The available record identifies a data-level mitigation approach but does not establish the size or statistical reliability of its fairness gains.
-
-  **Date:** 2023
-
-- (*Lecture Notes in Computer Science'23*) **De-identification and obfuscation of gender attributes from retinal scans**
-
-  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![Pre-processing](assets/badges/pre-processing-pre-processing.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://doi.org/10.1007/978-3-031-45249-9_9)
-
-  **TLDR:** This study addresses gender-related information in retinal scans. It investigates de-identification and attribute obfuscation, which the systematic review treats as data-level harmonization. Removing identifiable attribute information is a distinct objective from proving equal downstream diagnostic performance.
-
-  **Date:** 2023
-
 - (*Medical Image Analysis'23*) **Equitable modelling of brain imaging by counterfactual augmentation with morphologically constrained 3D deep generative models**
 
   ![MRI](assets/badges/domain-mri.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![Pre-processing](assets/badges/pre-processing-pre-processing.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Age](assets/badges/attributes-age.svg)
@@ -1218,6 +1304,26 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
   **TLDR:** This study tests whether carefully trained neuroimaging models necessarily exhibit demographic bias. It evaluates Alzheimer disease, schizophrenia and autism models across multiple MRI studies and demographic subgroups. The abstract reports well-generalizing models with low measured bias, showing that unequal performance is not an inevitable outcome of medical machine learning.
 
   **Date:** 2023-01-30
+
+- (*Lecture Notes in Computer Science'23*) **EdgeMixup: embarrassingly simple data alteration to improve Lyme disease lesion segmentation and diagnosis fairness**
+
+  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![Pre-processing](assets/badges/pre-processing-pre-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg)
+
+  [Paper](https://doi.org/10.1007/978-3-031-43901-8_36)
+
+  **TLDR:** EdgeMixup addresses fairness in Lyme disease lesion segmentation and diagnosis. Its intervention alters training data through an edge-based mixing strategy. The available record identifies a data-level mitigation approach but does not establish the size or statistical reliability of its fairness gains.
+
+  **Date:** 2023
+
+- (*Lecture Notes in Computer Science'23*) **De-identification and obfuscation of gender attributes from retinal scans**
+
+  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![Pre-processing](assets/badges/pre-processing-pre-processing.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.1007/978-3-031-45249-9_9)
+
+  **TLDR:** This study addresses gender-related information in retinal scans. It investigates de-identification and attribute obfuscation, which the systematic review treats as data-level harmonization. Removing identifiable attribute information is a distinct objective from proving equal downstream diagnostic performance.
+
+  **Date:** 2023
 
 </details>
 
@@ -1242,26 +1348,6 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 <summary>2021 · 5 papers</summary>
 
 #### 2021
-
-- (*Lecture Notes in Computer Science'21*) **Fairness in Cardiac MR Image Analysis: An Investigation of Bias Due to Data Imbalance in Deep Learning Based Segmentation**
-
-  ![MRI](assets/badges/domain-mri.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![Pre-processing](assets/badges/pre-processing-pre-processing.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://doi.org/10.1007/978-3-030-87199-4_39)
-
-  **TLDR:** For deep-learning segmentation of cardiac magnetic resonance images, the study examines fairness gaps associated with training-data imbalance across race and sex groups. The review extraction reports that stratified batch resampling was applied to a baseline segmentation model, with an adversarial in-processing branch also indexed. The review reports that stratified batch resampling was associated with a significant fairness improvement, although effect sizes and full experimental details cannot be established from the available record.
-
-  **Date:** 2021
-
-- (*Lecture Notes in Computer Science'21*) **Confound removal and normalization in practice: a neuroimaging based sex prediction case study**
-
-  ![MRI](assets/badges/domain-mri.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![Pre-processing](assets/badges/pre-processing-pre-processing.svg)<br>![Age](assets/badges/attributes-age.svg)
-
-  [Paper](https://doi.org/10.1007/978-3-030-67670-4_1)
-
-  **TLDR:** This study investigates how confound removal and normalization affect neuroimaging-based sex prediction. It compares whole-data and cross-validated confound regression together with Z-score normalization across alternative pipelines. The key fairness-related concern is whether preprocessing choices distort generalization estimates or leave confounding information in the analysis.
-
-  **Date:** 2021
 
 - (*ArXiv 2021'21*) **AI Fairness via Domain Adaptation**
 
@@ -1292,6 +1378,26 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
   **TLDR:** This study examines biases introduced when neuroimaging scans are pooled across independent studies. It analyzes dataset identifiability and latent confounding before presenting methods for dataset harmonization. The abstract reports strong dataset-identification performance, demonstrating that combining larger datasets does not automatically remove study-specific information.
 
   **Date:** 2021-01
+
+- (*Lecture Notes in Computer Science'21*) **Fairness in Cardiac MR Image Analysis: An Investigation of Bias Due to Data Imbalance in Deep Learning Based Segmentation**
+
+  ![MRI](assets/badges/domain-mri.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![Pre-processing](assets/badges/pre-processing-pre-processing.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.1007/978-3-030-87199-4_39)
+
+  **TLDR:** For deep-learning segmentation of cardiac magnetic resonance images, the study examines fairness gaps associated with training-data imbalance across race and sex groups. The review extraction reports that stratified batch resampling was applied to a baseline segmentation model, with an adversarial in-processing branch also indexed. The review reports that stratified batch resampling was associated with a significant fairness improvement, although effect sizes and full experimental details cannot be established from the available record.
+
+  **Date:** 2021
+
+- (*Lecture Notes in Computer Science'21*) **Confound removal and normalization in practice: a neuroimaging based sex prediction case study**
+
+  ![MRI](assets/badges/domain-mri.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![Pre-processing](assets/badges/pre-processing-pre-processing.svg)<br>![Age](assets/badges/attributes-age.svg)
+
+  [Paper](https://doi.org/10.1007/978-3-030-67670-4_1)
+
+  **TLDR:** This study investigates how confound removal and normalization affect neuroimaging-based sex prediction. It compares whole-data and cross-validated confound regression together with Z-score normalization across alternative pipelines. The key fairness-related concern is whether preprocessing choices distort generalization estimates or leave confounding information in the analysis.
+
+  **Date:** 2021
 
 </details>
 
@@ -1339,6 +1445,16 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
 ##### 2026-11
 
+- (*Research Square preprint'26*) **FSD-Net: A Unified Skin-Tone-Aware Framework for Fair Skin Lesion Segmentation and Classification**
+
+  ![Dermoscopy](assets/badges/domain-dermoscopy.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg)
+
+  [Paper](https://doi.org/10.21203/rs.3.rs-11319017/v1)
+
+  **TLDR:** Dermoscopic segmentation and classification models can perform unevenly across skin tones because darker Fitzpatrick types are underrepresented and fairness methods often target only classification. FSD-Net conditions a ViT-B/16 segmentation backbone with a continuous ITA score through FiLM and adds CLAHE, tone-aware sampling, focal loss, ROI cropping, Swin-V2-Tiny classification, and test-time augmentation, with skin-tone-stratified evaluation on ISIC-2017, ISIC-2018, PH2, and patient-disjoint HAM10000. The reported results indicate Dice coefficients of 0.851, 0.892, and 0.927 on the three segmentation datasets and 84.2% HAM10000 classification accuracy with an equalized opportunity gap of 0.025 that falls to 0.004 with test-time augmentation, while the FiLM ablation is framed as suggestive rather than confirmatory after correction.
+
+  **Date:** 2026-11-18
+
 - (*arXiv'26*) **Explanation-Aware Fairness Beyond Output Parity: Joint Output-Attribution Regularization for Medical Image Classification**
 
   ![Dermoscopy](assets/badges/domain-dermoscopy.svg) ![OCT](assets/badges/domain-oct.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) ![Theory and measurement](assets/badges/focus-theory-and-measurement.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
@@ -1373,6 +1489,78 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
   **Date:** 2026-05-25
 
+##### Month unverified
+
+- (*MICCAI'26*) **Robust Mitigation of Age-Dependent Confounding Effects via Sample-Difficulty Decorrelation**
+
+  ![X-ray](assets/badges/domain-x-ray.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Mitigation](assets/badges/focus-mitigation.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Age](assets/badges/attributes-age.svg)
+
+  [Paper](https://papers.miccai.org/miccai-2026/0904-Paper2145.html)
+
+  **TLDR:** In medical image classification, age can act as a confounder that produces age-dependent true- and false-positive disparities and may worsen under train-test age shifts. The proposed framework adds a label-conditioned, Huber-weighted slope penalty to the training objective to decorrelate age from model-perceived difficulty, with an Age Coverage Score scaling the penalty by mini-batch age variance. Across two radiology datasets, the method reduced age-dependent true- and false-positive disparities with minimal AUC impact and remained robust to increasing train-test age distribution shifts.
+
+  **Date:** 2026
+
+- (*MICCAI'26*) **Group-Conditioned Representation Modulation for Fair Skin Disease Diagnosis**
+
+  ![Dermoscopy](assets/badges/domain-dermoscopy.svg) ![Clinical photography](assets/badges/domain-clinical-photography.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Mitigation](assets/badges/focus-mitigation.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://papers.miccai.org/miccai-2026/0436-Paper1968.html)
+
+  **TLDR:** The paper addresses performance disparities across demographic groups in skin disease diagnosis from dermatological images. It proposes a group-specific interference masking framework that scores convolutional channels on a pretrained backbone and applies group-conditioned binary masks during fine-tuning without adding trainable parameters. The reported experiments on Fitzpatrick-17k and ISIC 2019 indicate reduced inter-group performance gaps with competitive overall accuracy, though the available record does not establish broader clinical benefit.
+
+  **Date:** 2026
+
+- (*MICCAI'26*) **FairPneum: Improving Fairness in Pneumonia Diagnosis and Lesion Segmentation**
+
+  ![CT](assets/badges/domain-ct.svg) ![X-ray](assets/badges/domain-x-ray.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Site and geography](assets/badges/attributes-site-and-geography.svg) ![Other](assets/badges/attributes-other.svg)
+
+  [Paper](https://papers.miccai.org/miccai-2026/0371-Paper0602.html)
+
+  **TLDR:** FairPneum targets fairness in pneumonia diagnosis and lesion segmentation when demographic and subtype imbalances cause uneven model performance. The study inserts hierarchical adversarial embedding disentanglement and counterfactual re-entanglement modules after encoder stages and evaluates the framework with convolutional and transformer backbones on a public chest X-ray dataset and an in-house pneumonia CT dataset. Reported results indicate that FairPneum reduced group disparities while maintaining or slightly improving overall classification and segmentation performance relative to fairness baselines.
+
+  **Date:** 2026
+
+- (*MICCAI'26*) **Fairness Beyond Demographics: Optimizing Performance Across Appearance-Based Hidden Cohorts in Medical Imaging**
+
+  ![Dermoscopy](assets/badges/domain-dermoscopy.svg) ![Mammography](assets/badges/domain-mammography.svg) ![Clinical photography](assets/badges/domain-clinical-photography.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Age](assets/badges/attributes-age.svg) ![Intersectional](assets/badges/attributes-intersectional.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Skin tone](assets/badges/attributes-skin-tone.svg)
+
+  [Paper](https://papers.miccai.org/miccai-2026/0370-Paper4959.html)
+
+  **TLDR:** Medical image models can perform unevenly across latent patient subgroups that visible demographic labels may not capture. The paper introduces label-free hidden-cohort fairness, which clusters image embeddings into appearance-based cohorts with a Gaussian mixture model and treats the discovered cohorts as sensitive attributes in fairness-aware training, alongside the HIDFairBench benchmark. Across the benchmark, the authors report that this training achieved state-of-the-art fairness and accuracy on single and intersectional demographic attributes without demographic labels during training.
+
+  **Date:** 2026
+
+- (*MICCAI'26*) **FairGE: Gated Expert Routing for Intersectional Fairness in Medical Foundation Models**
+
+  ![Dermoscopy](assets/badges/domain-dermoscopy.svg) ![Fundus photography](assets/badges/domain-fundus-photography.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Age](assets/badges/attributes-age.svg) ![Intersectional](assets/badges/attributes-intersectional.svg) ![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://papers.miccai.org/miccai-2026/0369-Paper2301.html) [Code](https://github.com/yuchenshao749/FairGE)
+
+  **TLDR:** FairGE targets intersectional fairness when frozen medical foundation-model visual encoders are adapted for diagnosis across multiple protected attributes. The study introduces a fairness-aware adaptation framework combining multi-attribute gated mixture-of-experts adapters with an adversarial purification module, and evaluates it on HAM10000 and Harvard-FairVLMed. Reported experiments show reduced marginal and intersectional disparities, improved worst-group performance, and preserved overall AUC on the two benchmarks.
+
+  **Date:** 2026
+
+- (*MICCAI'26*) **Fair Curriculum Learning for Concept Bottleneck Models in Dermatology**
+
+  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg)
+
+  [Paper](https://papers.miccai.org/miccai-2026/0368-Paper3379.html)
+
+  **TLDR:** Dermatology image classifiers can underperform on darker skin types, and concept bottleneck models add interpretability without explicit fairness safeguards. The paper proposes Fair Curriculum CBM, a four-phase in-training curriculum that sequences balanced sampling, demographic parity, equalized odds with adversarial debiasing, and performance-parity sampling while training all 23 concepts jointly. On SkinCon across six Fitzpatrick types, the authors report higher lowest-group F1 and smaller performance gaps than difficulty-based curriculum learning, with an overall F1 gain and no significant degradation on lighter types.
+
+  **Date:** 2026
+
+- (*MICCAI'26*) **AEGIS: Anatomy-Embedded Group-Invariant Segmentation for Fair Medical Foundation Models**
+
+  ![MRI](assets/badges/domain-mri.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Site and geography](assets/badges/attributes-site-and-geography.svg)
+
+  [Paper](https://papers.miccai.org/miccai-2026/0036-Paper0597.html) [Code](https://github.com/lettuce09/AEGIS)
+
+  **TLDR:** AEGIS addresses subgroup disparities in parameter-efficient adaptation of medical foundation models for head and neck squamous cell carcinoma segmentation. The framework couples attribute-conditional prototype feature alignment with history-aware dynamic loss weighting during fine-tuning and evaluates segmentation accuracy and equal accuracy gaps across gender, age, and site subgroups on an in-house multi-center cohort and external benchmarks. The supplied record reports a favorable empirical accuracy-fairness trade-off with overall Dice preserved and subgroup gaps reduced on the evaluated cohorts, so the finding is limited to the authors' reported experiments.
+
+  **Date:** 2026
+
 <details>
 <summary>2024 · 2 papers</summary>
 
@@ -1405,16 +1593,6 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
 #### 2023
 
-- (*Lecture Notes in Computer Science'23*) **CIRCLe: Color Invariant Representation Learning for Unbiased Classification of Skin Lesions**
-
-  ![Clinical photography](assets/badges/domain-clinical-photography.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg)
-
-  [Paper](https://doi.org/10.1007/978-3-031-25069-9_14) [Code](https://github.com/sfu-mial/CIRCLe)
-
-  **TLDR:** CIRCLe targets skin-color-related bias in skin lesion classification. It combines color-based data synthesis with contrastive representation learning to encourage color-invariant features. The method links training-data variation to learned invariance, with the main representation-learning intervention placed under in-processing.
-
-  **Date:** 2023
-
 - (*Nature Communications'23*) **Improving model fairness in image-based computer-aided diagnosis**
 
   ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Age](assets/badges/attributes-age.svg) ![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
@@ -1445,12 +1623,52 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
   **Date:** 2023-01-04
 
+- (*Lecture Notes in Computer Science'23*) **CIRCLe: Color Invariant Representation Learning for Unbiased Classification of Skin Lesions**
+
+  ![Clinical photography](assets/badges/domain-clinical-photography.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg)
+
+  [Paper](https://doi.org/10.1007/978-3-031-25069-9_14) [Code](https://github.com/sfu-mial/CIRCLe)
+
+  **TLDR:** CIRCLe targets skin-color-related bias in skin lesion classification. It combines color-based data synthesis with contrastive representation learning to encourage color-invariant features. The method links training-data variation to learned invariance, with the main representation-learning intervention placed under in-processing.
+
+  **Date:** 2023
+
 </details>
 
 <details>
 <summary>2022 · 8 papers</summary>
 
 #### 2022
+
+- (*ECCVW 2022'22*) **FairDisCo: Fairer AI in Dermatology via Disentanglement Contrastive Learning**
+
+  ![Clinical photography](assets/badges/domain-clinical-photography.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg)
+
+  [Paper](https://arxiv.org/abs/2208.10013) [Code](https://github.com/siyi-wind/FairDisCo)
+
+  **TLDR:** Deep learning models for skin lesion diagnosis can show ethnic disparity, with lesions on darker skin types underrepresented and diagnosed less accurately. FairDisCo is a disentanglement deep learning framework with contrastive learning that uses an additional network branch to remove skin-type information from representations and another contrastive branch to enhance feature extraction, and it is compared with resampling, reweighting, and attribute-aware fairness methods on Fitzpatrick17k and Diverse Dermatology Images. The abstract reports fairer and superior skin lesion classification performance for FairDisCo, but exact gains and statistical significance cannot be established from the available record.
+
+  **Date:** 2022-08-22
+
+- (*ArXiv 2022'22*) **Detecting and preventing shortcut learning for fair medical ai using shortcut testing (short)**
+
+  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg)
+
+  [Paper](https://doi.org/10.1038/s41467-023-39902-7)
+
+  **TLDR:** Clinical machine learning models may learn shortcut correlations in training data and produce unfair subgroup performance, so the task is to detect and prevent shortcut learning in medical AI. The authors propose a multi-task-learning shortcut-testing method for assessing and mitigating shortcut learning as part of fairness assessment and demonstrate it on radiology and dermatology tasks. The abstract reports that the approach reveals cases where shortcutting is not responsible for unfairness, supporting a holistic view of mitigation, while quantitative results cannot be established from the available record.
+
+  **Date:** 2022-07-21
+
+- (*Referenced study'22*) **Rényi fair information bottleneck for image classification**
+
+  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg)
+
+  [Paper](https://arxiv.org/abs/2203.04950)
+
+  **TLDR:** RFIB addresses the joint objectives of predictive utility, fairness and compact representation learning. It derives a variational loss using tunable Renyi divergence and evaluates demographic-parity and equalized-odds constraints on EyePACS classification. The abstract reports favorable utility-fairness metrics relative to compared methods on this medical imaging dataset.
+
+  **Date:** 2022-03-09
 
 - (*Lecture Notes in Computer Science'22*) **Pseudo bias-balanced learning for debiased chest x-ray classification**
 
@@ -1502,42 +1720,32 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
   **Date:** 2022
 
-- (*ECCVW 2022'22*) **FairDisCo: Fairer AI in Dermatology via Disentanglement Contrastive Learning**
-
-  ![Clinical photography](assets/badges/domain-clinical-photography.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg)
-
-  [Paper](https://arxiv.org/abs/2208.10013) [Code](https://github.com/siyi-wind/FairDisCo)
-
-  **TLDR:** Deep learning models for skin lesion diagnosis can show ethnic disparity, with lesions on darker skin types underrepresented and diagnosed less accurately. FairDisCo is a disentanglement deep learning framework with contrastive learning that uses an additional network branch to remove skin-type information from representations and another contrastive branch to enhance feature extraction, and it is compared with resampling, reweighting, and attribute-aware fairness methods on Fitzpatrick17k and Diverse Dermatology Images. The abstract reports fairer and superior skin lesion classification performance for FairDisCo, but exact gains and statistical significance cannot be established from the available record.
-
-  **Date:** 2022-08-22
-
-- (*ArXiv 2022'22*) **Detecting and preventing shortcut learning for fair medical ai using shortcut testing (short)**
-
-  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Not specified](assets/badges/attributes-not-specified.svg)
-
-  [Paper](https://doi.org/10.1038/s41467-023-39902-7)
-
-  **TLDR:** Clinical machine learning models may learn shortcut correlations in training data and produce unfair subgroup performance, so the task is to detect and prevent shortcut learning in medical AI. The authors propose a multi-task-learning shortcut-testing method for assessing and mitigating shortcut learning as part of fairness assessment and demonstrate it on radiology and dermatology tasks. The abstract reports that the approach reveals cases where shortcutting is not responsible for unfairness, supporting a holistic view of mitigation, while quantitative results cannot be established from the available record.
-
-  **Date:** 2022-07-21
-
-- (*Referenced study'22*) **Rényi fair information bottleneck for image classification**
-
-  ![Medical imaging (modality unspecified)](assets/badges/domain-medical-imaging-modality-unspecified.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Skin tone](assets/badges/attributes-skin-tone.svg)
-
-  [Paper](https://arxiv.org/abs/2203.04950)
-
-  **TLDR:** RFIB addresses the joint objectives of predictive utility, fairness and compact representation learning. It derives a variational loss using tunable Renyi divergence and evaluates demographic-parity and equalized-odds constraints on EyePACS classification. The abstract reports favorable utility-fairness metrics relative to compared methods on this medical imaging dataset.
-
-  **Date:** 2022-03-09
-
 </details>
 
 <details>
 <summary>2021 · 5 papers</summary>
 
 #### 2021
+
+- (*ArXiv 2021'21*) **Technical Challenges for Training Fair Neural Networks**
+
+  ![X-ray](assets/badges/domain-x-ray.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://arxiv.org/abs/2102.06764)
+
+  **TLDR:** Fairness constraints for deep neural networks remain poorly understood in high-stakes settings such as facial recognition and medical imaging. The study empirically tests state-of-the-art architectures on facial recognition and automated medical diagnosis datasets to examine how fairness objectives affect training. The abstract reports that large models overfit to fairness objectives and produce unintended consequences, while specific numerical results and clinical implications cannot be established from the available record.
+
+  **Date:** 2021-02-12
+
+- (*2021 IEEE Winter Conference on Applications of Computer Vision WA'21*) **Representation Learning with Statistical Independence to Mitigate Bias**
+
+  ![MRI](assets/badges/domain-mri.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.1109/wacv48630.2021.00256)
+
+  **TLDR:** The paper addresses bias in learned representations for prediction tasks, including medical imaging, where dataset or task bias can undermine fair model behavior. It proposes an adversarial training model with two competing objectives and a new adversarial loss that encourages learned features to be maximally task-discriminative while minimally dependent on protected bias variables. In reported evaluations on synthetic data, medical images with task bias, and a gender classification dataset with dataset bias, the learned features yielded superior prediction performance and were described as unbiased.
+
+  **Date:** 2021-01
 
 - (*Lecture Notes in Computer Science'21*) **On the Fairness of Swarm Learning in Skin Lesion Classification**
 
@@ -1569,32 +1777,22 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
   **Date:** 2021
 
-- (*ArXiv 2021'21*) **Technical Challenges for Training Fair Neural Networks**
-
-  ![X-ray](assets/badges/domain-x-ray.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://arxiv.org/abs/2102.06764)
-
-  **TLDR:** Fairness constraints for deep neural networks remain poorly understood in high-stakes settings such as facial recognition and medical imaging. The study empirically tests state-of-the-art architectures on facial recognition and automated medical diagnosis datasets to examine how fairness objectives affect training. The abstract reports that large models overfit to fairness objectives and produce unintended consequences, while specific numerical results and clinical implications cannot be established from the available record.
-
-  **Date:** 2021-02-12
-
-- (*2021 IEEE Winter Conference on Applications of Computer Vision WA'21*) **Representation Learning with Statistical Independence to Mitigate Bias**
-
-  ![MRI](assets/badges/domain-mri.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://doi.org/10.1109/wacv48630.2021.00256)
-
-  **TLDR:** The paper addresses bias in learned representations for prediction tasks, including medical imaging, where dataset or task bias can undermine fair model behavior. It proposes an adversarial training model with two competing objectives and a new adversarial loss that encourages learned features to be maximally task-discriminative while minimally dependent on protected bias variables. In reported evaluations on synthetic data, medical images with task bias, and a gender classification dataset with dataset bias, the learned features yielded superior prediction performance and were described as unbiased.
-
-  **Date:** 2021-01
-
 </details>
 
 <details>
 <summary>2020 · 3 papers</summary>
 
 #### 2020
+
+- (*Nature Communications'20*) **Training confounder-free deep learning models for medical applications**
+
+  ![CT](assets/badges/domain-ct.svg) ![MRI](assets/badges/domain-mri.svg) ![X-ray](assets/badges/domain-x-ray.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.1038/s41467-020-19784-9)
+
+  **TLDR:** Deep learning models for medical imaging can learn spurious associations when confounders such as age or sex affect the relationship between images and outcomes. The paper introduces an end-to-end training approach that derives features invariant to confounders while accounting for correlations between confounders and prediction outcomes, evaluated on HIV diagnosis from MRI, adolescent sex differences in NCANDA, and pediatric bone age from X-ray images. The abstract reports that the method predicted accurately while reducing confounder-associated bias, but the available abstract does not provide quantitative effect sizes or statistical comparisons.
+
+  **Date:** 2020-11-26
 
 - (*Lecture Notes in Computer Science'20*) **Risk of Training Diagnostic Algorithms on Data with Demographic Bias**
 
@@ -1615,16 +1813,6 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
   **TLDR:** This study examines the fairness of privacy-preserving representations in medical applications. The systematic review places its representation-learning approach among training-time fairness methods. The available bibliographic record does not establish whether privacy protection improves downstream subgroup performance.
 
   **Date:** 2020
-
-- (*Nature Communications'20*) **Training confounder-free deep learning models for medical applications**
-
-  ![CT](assets/badges/domain-ct.svg) ![MRI](assets/badges/domain-mri.svg) ![X-ray](assets/badges/domain-x-ray.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
-
-  [Paper](https://doi.org/10.1038/s41467-020-19784-9)
-
-  **TLDR:** Deep learning models for medical imaging can learn spurious associations when confounders such as age or sex affect the relationship between images and outcomes. The paper introduces an end-to-end training approach that derives features invariant to confounders while accounting for correlations between confounders and prediction outcomes, evaluated on HIV diagnosis from MRI, adolescent sex differences in NCANDA, and pediatric bone age from X-ray images. The abstract reports that the method predicted accurately while reducing confounder-associated bias, but the available abstract does not provide quantitative effect sizes or statistical comparisons.
-
-  **Date:** 2020-11-26
 
 </details>
 

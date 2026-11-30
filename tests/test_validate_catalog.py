@@ -449,3 +449,13 @@ class DecimalSummaryTests(unittest.TestCase):
         sentences = ["This study audits gender bias.", "It compares clinical predictions.",
                      "It fixes 17.7% of errors while breaking 1.3% of correct predictions."]
         self.assertEqual(_sentences(" ".join(sentences)), sentences)
+
+
+class CatalogSortTests(unittest.TestCase):
+    def test_unknown_month_sorts_after_dated_papers(self):
+        from scripts.render_catalog import sort_key
+
+        rows = [{"title": "Paper", "publication_date": value}
+                for value in ("2026", "2026-09", "2025-12-30", "2026-09-12")]
+        dates = [row["publication_date"] for row in sorted(rows, key=sort_key, reverse=True)]
+        self.assertEqual(dates, ["2026-09-12", "2026-09", "2026", "2025-12-30"])

@@ -48,7 +48,9 @@ def entry(p):
 
 def sort_key(p):
     # Unknown month/day sorts after known dates in the same year, never invented.
-    return p['publication_date'].ljust(10,'0'), p['title'].casefold()
+    parts = [int(part) for part in p['publication_date'].split('-')]
+    calendar_key = tuple((parts + [0, 0])[:3])
+    return calendar_key, p['title'].casefold()
 
 
 def validate_records(records):

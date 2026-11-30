@@ -990,5 +990,194 @@
     "content_version": "a5c2845314fd52b4cba85284b94fa6350c2441e02225c1b6a4f78311e65418b5",
     "title": "Non-Invasive Blood Glucose Monitoring Using Machine Learning and Optical Approaches: A Systematic Literature Review and a Proposed Framework for Reproducible and Clinically Reliable Research.",
     "source_review_sha256": "99655431ba6898edfa08040e93694593b156353bfeb28eea56c596a5ee152264"
+  },
+  "p-53d198d32447f559a258": {
+    "decision": "approve",
+    "fingerprint": "a3f0e5aedac4158b594793841a1207409213637171e8694dbe25db92b108986d",
+    "note": "",
+    "paper_version": "5b6b52b24c231c560a3daca1a60f6416bde22105727c1f04dc43fddf7a832b41",
+    "content_version": "38e439455599fddaa2bf7fbecf0cfaa30198138cc0965761c32b657e071711ae",
+    "title": "Reliable Skin-Tone Fairness in Dermatology AI: From Lesion-Level Leakage to Tone-Adaptive Learning",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-afe7ffeed3546c2df3d8": {
+    "decision": "approve",
+    "fingerprint": "57fe734c772bbe189cec9373c32000dd7324adc6822a8c694e78711f7519c624",
+    "note": "",
+    "paper_version": "63cdb9d145f4ffc2cea842f82b500a4ad0f114d6c83885e52b9360e1e8305711",
+    "content_version": "2a405a0e34931f57b5de1669cc1f5100182835b52467c56454e7c29dac8b045c",
+    "title": "Design-based fairness monitoring for healthcare prediction with complex survey data.",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-3daf0c4282bca4f685cf": {
+    "decision": "approve",
+    "fingerprint": "0da233be050d6067fb4d25f3ddc0e1c6f772c8a38a8d7500774031c2ff99b2bb",
+    "note": "",
+    "paper_version": "3ce2d532879d7bc9756cca9c42803e527916b6907dc72db63d9e5e413b71226d",
+    "content_version": "e0d8a7562d8cd8c36f9107fa4d682564efe2c5a25cefa61d4a07635046838b0c",
+    "title": "FSD-Net: A Unified Skin-Tone-Aware Framework for Fair Skin Lesion Segmentation and Classification",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-fd455cc2a36673f35d55": {
+    "decision": "approve",
+    "fingerprint": "040b05828031626f292dadb8a47c10477854893e4264cf7f5ae4348ce244291d",
+    "note": "",
+    "paper_version": "8f265be76d7eb4bea658466f67f070c3b27b940f523239cceada34287d57151e",
+    "content_version": "0d4e58cf963b2cd427cbcb126537581d988f9918c8e7a5f20d07231bea09078a",
+    "title": "MelanoFusion: An Explainable and Uncertainty-Aware Hybrid CNN–Transformer Framework for Dermoscopic Melanoma Detection",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-fa33ff74e94399d2f0e4": {
+    "decision": "approve",
+    "fingerprint": "df5ce9c6e75f1ca0a87e893b4ecee139a521427d6046180dd3d186a7027f0da7",
+    "note": "",
+    "paper_version": "98fa8a081ca1aac20db3a3517b660fd544cfbce8d851a5a4de1ed62d1eb1ef66",
+    "content_version": "0f4c1fad9d20b5e70e8cae28c82011f39fd0c80574eb43205efad4993e3c83d4",
+    "title": "FairPneum: Improving Fairness in Pneumonia Diagnosis and Lesion Segmentation",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-3f9a2ee2dec669d59e15": {
+    "decision": "approve",
+    "fingerprint": "3e9a7a2cba49fdbd5fadc58d446f8b6a134a25fbc1bcff9ef6aac2a444c7876b",
+    "note": "",
+    "paper_version": "0bd767cd7601618e2e0a98fedebeccccf3704045199f62236bfa76e529f5f2dc",
+    "content_version": "c569432ca02910ad4b9a42dc9e1e321214887a1729a63bb60b5df1a767618b7b",
+    "title": "A Multi-Model Framework for Explainable Sepsis Mortality Prediction With Dynamic Fairness and Drift Analysis.",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-bc4b6d09d8998f726af9": {
+    "decision": "approve",
+    "fingerprint": "e05798dd3fb616c48fbaf419be8f4305f3f23df10cfc1abfa4cc74026e16b380",
+    "note": "",
+    "paper_version": "00229aa67aea668321c4a42f91cf07c0b0e9d261ef984959732fa0e37dac8cd2",
+    "content_version": "8cd1bd52fdfeac6351e237a1aaa27d7e88dd6dc7f98107ed1cf28a495bd719c2",
+    "title": "AEGIS: Anatomy-Embedded Group-Invariant Segmentation for Fair Medical Foundation Models",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-d8402c52ef989994698a": {
+    "decision": "approve",
+    "fingerprint": "f74306c76f80260d7a9d843ac3eecdee6b4e0c166a4f60e60043152af0f81515",
+    "note": "",
+    "paper_version": "0e3d8362f5b207335ed33e0259edcad9575ece2fa38cd2b8f5de91e98f66aeb6",
+    "content_version": "faf35655b5475785abfb317a3dd339ad164f860e57ed7d568772028a074cf994",
+    "title": "FairGE: Gated Expert Routing for Intersectional Fairness in Medical Foundation Models",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-ecb66669bd8fa0326b87": {
+    "decision": "approve",
+    "fingerprint": "c579d8fd6b0437b7b94acc9d9599d0d0a694c4a1a2bcefac5e9fe58909566258",
+    "note": "",
+    "paper_version": "a2d1924b5e8e6ff8c30cb03cec1f648da4ab3a8b06e8f57b5272d07b50013a63",
+    "content_version": "792a52effb6c4703538311b1aaa4fbc6503fe40413730aea4448c35fa629b2e3",
+    "title": "Controllable Generation of Diverse Dermatological Imagery for Fair and Efficient Malignancy Classification",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-eeaf2cb426e9dc3b77fa": {
+    "decision": "approve",
+    "fingerprint": "8ffcd396fe26739ff4a92777c7f416be6414b4707301e3df39216557c95bf978",
+    "note": "",
+    "paper_version": "2b51da800bfcd32d4392ea26639e8f75e0991c82e7aa5095e291902d7c7c041d",
+    "content_version": "3f24254695dbe6c430dbbe84be65deb4e4c12960e6e1174cd238009d1268d0eb",
+    "title": "CIPHER: Causal Intervention Pathways for Healthcare Equity and Robustness",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-f8792168c048c56497d6": {
+    "decision": "approve",
+    "fingerprint": "8d249ad7cf4ddf460e998cd8d3aad313a8faae2ae6101c0c463de00eb4c0adb4",
+    "note": "",
+    "paper_version": "82b8378ed36d9917c87771d1ab82827256064f0a5574c530a4ad764dc6c4298e",
+    "content_version": "25b5384e502772324ea1c4457b90a22735ea651f670296439d9625e12edf2fd2",
+    "title": "Robust Mitigation of Age-Dependent Confounding Effects via Sample-Difficulty Decorrelation",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-675a97ae8de0bf2b708b": {
+    "decision": "approve",
+    "fingerprint": "ff1a2ecb8e0553fa23e4740c9afeed7f896a049028197602c0b1052658281fee",
+    "note": "",
+    "paper_version": "03e1acfd95af75962a0fcea3da78943f83f8e25b50fda6001f377b8079a3e7b9",
+    "content_version": "cc461a9277f078aa3742171b589bceaf57d313d6567742312d9470f7d277a3fa",
+    "title": "Fair Curriculum Learning for Concept Bottleneck Models in Dermatology",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-aaa2c7f2ea357cdbb78f": {
+    "decision": "approve",
+    "fingerprint": "5f8320972e99be1ec97c5db3e5006abb9d8a86b7b5c9f1bdaf176d1b930d9fd0",
+    "note": "",
+    "paper_version": "90d08730d8e9c4dc9a439a39e2987d54643dc4cd586fdf494c4abf4829b217c0",
+    "content_version": "453c296eefcb4b4b7ce5e3e3d36ead22bb93a94ffbc12a439cb4b12f004a6c4c",
+    "title": "Group-Conditioned Representation Modulation for Fair Skin Disease Diagnosis",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-093d51b952e8b4d0c97a": {
+    "decision": "approve",
+    "fingerprint": "d9a50be078d1725d399a2f90f0c976ff5000033a714f0f05efb0ae7921a71e96",
+    "note": "",
+    "paper_version": "dbefbc18f1d075ab63ffaf1ec409634fd831dba7c7e1f5ff11070d480b0c0e89",
+    "content_version": "96486966b6ec8647fe7b9436bcbc1ae34a670bdadc6811a9098480ce27b7b266",
+    "title": "Fairness Beyond Demographics: Optimizing Performance Across Appearance-Based Hidden Cohorts in Medical Imaging",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-13cc881c6ffbf754dbd7": {
+    "decision": "approve",
+    "fingerprint": "8c378da9b69357fc9daa004bd81c8f7a7101e6851c3a5099a6c1cfd183a6f523",
+    "note": "",
+    "paper_version": "f7a15383c94a3c015aa8f33237b552a187890ae03425b57761fa20688b420bf7",
+    "content_version": "3269deb7512d95eeadc98322a42242dad7b0459d09beb6a6649554ff0b485006",
+    "title": "Implications of Image-Level Duplication in Public Glaucoma Datasets.",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-8ba36d760ea51eb05928": {
+    "decision": "approve",
+    "fingerprint": "937412a2c14da68e388b75e1c006d5ab1142ac42bc312aff2a5515690b27af78",
+    "note": "",
+    "paper_version": "2cf17043de82e943103c41d646e850ab932cfde9aa4cd1eb4ffd899a05cdb8a5",
+    "content_version": "1fd7fad0711233f82d62b3ddb4fb6348a86c57a50e5a954be09fb8aa7567f02b",
+    "title": "Predicting Depression Risk Using Machine Learning Among Students",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-e68fcceb7a02de0b9211": {
+    "decision": "approve",
+    "fingerprint": "edbc492d2ec33e15f0d6e6bed65312ad45c48ea2b299f9bc39db58c805a1a183",
+    "note": "",
+    "paper_version": "532cde8b9e660b27eb5aa2bf4073712b6c6229db22b4a5776c4032c357f0a56d",
+    "content_version": "ffe9ddffd1c3225ece71bd8f3c28736ab12a51593de7d909a2c1028625acff57",
+    "title": "ECG foundation models share an age-related performance disparity that originates in the data, not the models",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-42d870d33e88b77adb87": {
+    "decision": "approve",
+    "fingerprint": "46300411f53e4ff25cdd4cc06f91b5bd891bbcf1d5a45730c59f94d5e6375815",
+    "note": "",
+    "paper_version": "981060a7edf6c280b3c5df05815104af087c14689aeedc3b7be8bfbbb10fd6c1",
+    "content_version": "c2690d2ba24fd624d0e8f23653154d9926994d284009b8e382f122b2d90c8a91",
+    "title": "A Benchmark Protocol and Fairness Analysis Towards Open-Set EEG Seizure Type Classification",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-9cb5ea11e1ab547a2ef9": {
+    "decision": "approve",
+    "fingerprint": "f1027671b8e0320ef30f440f335721c2f85cbd6bc8021e44cb8645280eab8481",
+    "note": "",
+    "paper_version": "46beb0554b0d9827a3ff0d715e4528b11c69490de8a1b0ba355a8c597ce2c73f",
+    "content_version": "d80b3f282c2d7b91a10222e6ec08124db73a7cb37a8fa99b51c96dc0a5026516",
+    "title": "Benchmarking Foundation Models for Early Multi-retinopathy Detection at National Scale: Performance, Generalization, and Bias",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-0d1d397a10b629728f60": {
+    "decision": "approve",
+    "fingerprint": "520ea05d69a945b1552bf5f3d233ac96d61b96e848a8d7c4b680ade16eab8958",
+    "note": "",
+    "paper_version": "4946871d459f1377b71aeb4f9e60128b34f6c6f478d171bb8476e25105fe0877",
+    "content_version": "c33df793042e12f41ab6ea933da8ae45f8b848345711cd28f982265b1c6450ad",
+    "title": "Demographic Encoding is Not Exposure: Fairness and Privacy in Chest X-ray Foundation Models",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-2da32ad6d26bca4e7b9c": {
+    "decision": "approve",
+    "fingerprint": "eaff11eb0474a60d7c12a7e93b699e77e70d3fd78ed43f093cf60993f9fdb10e",
+    "note": "",
+    "paper_version": "5973f3a97f1ebd19eeba376881b1bc6bb87c5fc2b8827c890adc409b838b7a40",
+    "content_version": "3249ece9a72a409047e4b195ef16a030162ee0385183d94d1efd56dd9a822621",
+    "title": "Are Foundational Models Less Biased Than Specialized Models? An Ultrasound Study",
+    "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
   }
 }

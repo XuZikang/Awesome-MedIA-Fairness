@@ -8682,5 +8682,1530 @@
       "note": "精简表 20。人工已通过，按预印本收录。",
       "overrides_machine_screening": false
     }
+  },
+  {
+    "title": "Reliable Skin-Tone Fairness in Dermatology AI: From Lesion-Level Leakage to Tone-Adaptive Learning",
+    "doi": "10.21203/rs.3.rs-11239538/v1",
+    "authors": [
+      "Tahir MR",
+      "Habib S",
+      "Jabeen S",
+      "Khan Z"
+    ],
+    "publication_kind": "preprint",
+    "source": "europepmc",
+    "year": "2026",
+    "publication_date": "2026-10-20",
+    "venue": "Research Square (preprint)",
+    "kind": "main",
+    "links": {
+      "Paper": "https://doi.org/10.21203/rs.3.rs-11239538/v1"
+    },
+    "metadata": {
+      "Domain": [
+        "Dermoscopy",
+        "Clinical photography"
+      ],
+      "Focus": [
+        "Benchmark",
+        "Bias mechanisms",
+        "Evaluation",
+        "Mitigation"
+      ],
+      "Stage": [
+        "Pre-processing"
+      ],
+      "Attributes": [
+        "Skin tone"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Pre-processing",
+    "tldr_en": [
+      "The study addresses skin-tone fairness in dermatology image classification, where darker skin can have reduced lesion visibility and limited representation.",
+      "It introduces a tone-adaptive preprocessing pipeline that selectively applies contrast enhancement and risk-aware augmentation, then evaluates it across three dermatology benchmarks using a lesion-grouped leak-free split and ablation.",
+      "Under the leak-free evaluation, the reported darker-skin sensitivity on PAD-UFES-20 improved from 0.655 to 0.714, mainly through contrast enhancement, while gains were limited on standardized dermoscopy and the small darker-skin subgroup limits inference."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://assets-eu.researchsquare.com/files/rs-11239538/v1/v1_covered.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": "10.21203/rs.3.rs-11239538/v1"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "a3f0e5aedac4158b594793841a1207409213637171e8694dbe25db92b108986d",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "FSD-Net: A Unified Skin-Tone-Aware Framework for Fair Skin Lesion Segmentation and Classification",
+    "doi": "10.21203/rs.3.rs-11319017/v1",
+    "authors": [
+      "Khan U",
+      "Habib U",
+      "Qureshi SM",
+      "Hassan ME",
+      "Cheema AA",
+      "Tariq S"
+    ],
+    "publication_kind": "preprint",
+    "source": "europepmc",
+    "year": "2026",
+    "publication_date": "2026-11-18",
+    "venue": "Research Square (preprint)",
+    "kind": "main",
+    "links": {
+      "Paper": "https://doi.org/10.21203/rs.3.rs-11319017/v1"
+    },
+    "metadata": {
+      "Domain": [
+        "Dermoscopy"
+      ],
+      "Focus": [
+        "Bias mechanisms",
+        "Evaluation",
+        "Mitigation"
+      ],
+      "Stage": [
+        "In-processing"
+      ],
+      "Attributes": [
+        "Skin tone"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "In-processing",
+    "tldr_en": [
+      "Dermoscopic segmentation and classification models can perform unevenly across skin tones because darker Fitzpatrick types are underrepresented and fairness methods often target only classification.",
+      "FSD-Net conditions a ViT-B/16 segmentation backbone with a continuous ITA score through FiLM and adds CLAHE, tone-aware sampling, focal loss, ROI cropping, Swin-V2-Tiny classification, and test-time augmentation, with skin-tone-stratified evaluation on ISIC-2017, ISIC-2018, PH2, and patient-disjoint HAM10000.",
+      "The reported results indicate Dice coefficients of 0.851, 0.892, and 0.927 on the three segmentation datasets and 84.2% HAM10000 classification accuracy with an equalized opportunity gap of 0.025 that falls to 0.004 with test-time augmentation, while the FiLM ablation is framed as suggestive rather than confirmatory after correction."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://assets-eu.researchsquare.com/files/rs-11319017/v1/v1_covered.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": "10.21203/rs.3.rs-11319017/v1"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "0da233be050d6067fb4d25f3ddc0e1c6f772c8a38a8d7500774031c2ff99b2bb",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "MelanoFusion: An Explainable and Uncertainty-Aware Hybrid CNN–Transformer Framework for Dermoscopic Melanoma Detection",
+    "doi": "10.21203/rs.3.rs-11208377/v1",
+    "authors": [
+      "Raju VP",
+      "R S",
+      "Kumar TB",
+      "Nirkhi S",
+      "Motghare M"
+    ],
+    "publication_kind": "preprint",
+    "source": "europepmc",
+    "year": "2026",
+    "publication_date": "2026-11-19",
+    "venue": "Research Square (preprint)",
+    "kind": "main",
+    "links": {
+      "Paper": "https://doi.org/10.21203/rs.3.rs-11208377/v1"
+    },
+    "metadata": {
+      "Domain": [
+        "Dermoscopy"
+      ],
+      "Focus": [
+        "Evaluation"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Age",
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "The study addresses dermoscopic melanoma detection under lesion variation, calibration error, uncertainty, and subgroup disparities.",
+      "It presents MelanoFusion, a hybrid EfficientNetV2-S and Swin Transformer framework with cross-attention, lesion attention, feature-pyramid processing, a multi-scale transformer, an uncertainty head, and a fairness-oriented projection, and compares it with five reference models on HAM10000, ISIC 2018, and PH² within a multi-dimensional evaluation of discrimination, calibration, uncertainty, explainability, and subgroup behavior.",
+      "MelanoFusion showed favorable HAM10000 accuracy, specificity, and calibration but did not achieve the highest mean ROC-AUC, every tested component-removal condition improved validation AUC, and subgroup analysis found significant age-group sensitivity differences but no significant sex difference, while skin-tone fairness could not be established."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://assets-eu.researchsquare.com/files/rs-11208377/v1/v1_covered.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": "10.21203/rs.3.rs-11208377/v1"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "040b05828031626f292dadb8a47c10477854893e4264cf7f5ae4348ce244291d",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "FairPneum: Improving Fairness in Pneumonia Diagnosis and Lesion Segmentation",
+    "authors": [
+      "Chu, Yuetan",
+      "Jin, Xinran",
+      "Ma, Xinghua",
+      "Luo, Gongning",
+      "Gao, Xin"
+    ],
+    "conference": "MICCAI",
+    "publication_kind": "proceedings-article",
+    "source": "conference",
+    "year": "2026",
+    "publication_date": "2026",
+    "venue": "MICCAI",
+    "kind": "main",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/0371-Paper0602.html"
+    },
+    "metadata": {
+      "Domain": [
+        "CT",
+        "X-ray"
+      ],
+      "Focus": [
+        "Benchmark",
+        "Bias mechanisms",
+        "Evaluation",
+        "Mitigation"
+      ],
+      "Stage": [
+        "In-processing"
+      ],
+      "Attributes": [
+        "Age",
+        "Sex and gender",
+        "Site and geography",
+        "Other"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "In-processing",
+    "tldr_en": [
+      "FairPneum targets fairness in pneumonia diagnosis and lesion segmentation when demographic and subtype imbalances cause uneven model performance.",
+      "The study inserts hierarchical adversarial embedding disentanglement and counterfactual re-entanglement modules after encoder stages and evaluates the framework with convolutional and transformer backbones on a public chest X-ray dataset and an in-house pneumonia CT dataset.",
+      "Reported results indicate that FairPneum reduced group disparities while maintaining or slightly improving overall classification and segmentation performance relative to fairness baselines."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://papers.miccai.org/miccai-2026/paper/0602_paper.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "ccf",
+          "edition": "第七版",
+          "kind": "conference",
+          "title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+          "rank": "B",
+          "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "source_document": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "source_row": 6,
+          "pdf_page": 71,
+          "venue_url": "https://dblp.org/db/conf/miccai/index.html"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "df5ce9c6e75f1ca0a87e893b4ecee139a521427d6046180dd3d186a7027f0da7",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "AEGIS: Anatomy-Embedded Group-Invariant Segmentation for Fair Medical Foundation Models",
+    "authors": [
+      "Wang, Sen",
+      "Zhan, Zhaoyi",
+      "Xing, Zheng",
+      "Zhang, Minqing",
+      "Jiang, Chloe Meng",
+      "Wang, Zhiliang",
+      "Zhang, Ruimao",
+      "Duan, Xiaohui",
+      "Zhao, Weibing"
+    ],
+    "conference": "MICCAI",
+    "publication_kind": "proceedings-article",
+    "source": "conference",
+    "year": "2026",
+    "publication_date": "2026",
+    "venue": "MICCAI",
+    "kind": "main",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/0036-Paper0597.html",
+      "Code": "https://github.com/lettuce09/AEGIS"
+    },
+    "metadata": {
+      "Domain": [
+        "MRI"
+      ],
+      "Focus": [
+        "Evaluation",
+        "Mitigation",
+        "Bias mechanisms"
+      ],
+      "Stage": [
+        "In-processing"
+      ],
+      "Attributes": [
+        "Age",
+        "Sex and gender",
+        "Site and geography"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Code"
+      ]
+    },
+    "method": "In-processing",
+    "tldr_en": [
+      "AEGIS addresses subgroup disparities in parameter-efficient adaptation of medical foundation models for head and neck squamous cell carcinoma segmentation.",
+      "The framework couples attribute-conditional prototype feature alignment with history-aware dynamic loss weighting during fine-tuning and evaluates segmentation accuracy and equal accuracy gaps across gender, age, and site subgroups on an in-house multi-center cohort and external benchmarks.",
+      "The supplied record reports a favorable empirical accuracy-fairness trade-off with overall Dice preserved and subgroup gaps reduced on the evaluated cohorts, so the finding is limited to the authors' reported experiments."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://papers.miccai.org/miccai-2026/paper/0597_paper.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "verified",
+      "url": "https://github.com/lettuce09/AEGIS",
+      "evidence": "Article availability statement"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "ccf",
+          "edition": "第七版",
+          "kind": "conference",
+          "title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+          "rank": "B",
+          "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "source_document": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "source_row": 6,
+          "pdf_page": 71,
+          "venue_url": "https://dblp.org/db/conf/miccai/index.html"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "e05798dd3fb616c48fbaf419be8f4305f3f23df10cfc1abfa4cc74026e16b380",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "FairGE: Gated Expert Routing for Intersectional Fairness in Medical Foundation Models",
+    "authors": [
+      "Shao, Yuchen",
+      "Xie, Yutong",
+      "Chen, Jian",
+      "Chen, Qi"
+    ],
+    "conference": "MICCAI",
+    "publication_kind": "proceedings-article",
+    "source": "conference",
+    "year": "2026",
+    "publication_date": "2026",
+    "venue": "MICCAI",
+    "kind": "main",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/0369-Paper2301.html",
+      "Code": "https://github.com/yuchenshao749/FairGE"
+    },
+    "metadata": {
+      "Domain": [
+        "Dermoscopy",
+        "Fundus photography"
+      ],
+      "Focus": [
+        "Bias mechanisms",
+        "Evaluation",
+        "Mitigation"
+      ],
+      "Stage": [
+        "In-processing"
+      ],
+      "Attributes": [
+        "Age",
+        "Intersectional",
+        "Race and ethnicity",
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Code"
+      ]
+    },
+    "method": "In-processing",
+    "tldr_en": [
+      "FairGE targets intersectional fairness when frozen medical foundation-model visual encoders are adapted for diagnosis across multiple protected attributes.",
+      "The study introduces a fairness-aware adaptation framework combining multi-attribute gated mixture-of-experts adapters with an adversarial purification module, and evaluates it on HAM10000 and Harvard-FairVLMed.",
+      "Reported experiments show reduced marginal and intersectional disparities, improved worst-group performance, and preserved overall AUC on the two benchmarks."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://papers.miccai.org/miccai-2026/paper/2301_paper.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "verified",
+      "url": "https://github.com/yuchenshao749/FairGE",
+      "evidence": "Article availability statement"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "ccf",
+          "edition": "第七版",
+          "kind": "conference",
+          "title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+          "rank": "B",
+          "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "source_document": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "source_row": 6,
+          "pdf_page": 71,
+          "venue_url": "https://dblp.org/db/conf/miccai/index.html"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "f74306c76f80260d7a9d843ac3eecdee6b4e0c166a4f60e60043152af0f81515",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Controllable Generation of Diverse Dermatological Imagery for Fair and Efficient Malignancy Classification",
+    "authors": [
+      "Carrión, Héctor",
+      "Norouzi, Narges"
+    ],
+    "conference": "MICCAI",
+    "publication_kind": "proceedings-article",
+    "source": "conference",
+    "year": "2026",
+    "publication_date": "2026",
+    "venue": "MICCAI",
+    "kind": "main",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/0203-Paper1473.html",
+      "Code": "https://github.com/hectorcarrion/ControllableGenDDI"
+    },
+    "metadata": {
+      "Domain": [
+        "Clinical photography"
+      ],
+      "Focus": [
+        "Mitigation",
+        "Evaluation",
+        "Dataset"
+      ],
+      "Stage": [
+        "Pre-processing"
+      ],
+      "Attributes": [
+        "Skin tone"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Code"
+      ]
+    },
+    "method": "Pre-processing",
+    "tldr_en": [
+      "Dermatological malignancy classification needs equitable performance across skin tones, but expert-annotated images for underrepresented tones and rare diseases are scarce.",
+      "cgDDI combines latent diffusion inpainting, non-parametric lesion mapping, and textual-inversion plus LoRA generation with prior-preservation loss to synthesize skin-tone-balanced training imagery, including algorithmic-mask support.",
+      "The paper reports 86.4% synthetic-only and 90.9% after real-data fine-tuning on DDI with leading fairness metrics, plus a +13.9% cross-dataset accuracy gain on unseen F17k data."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://papers.miccai.org/miccai-2026/paper/1473_paper.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "verified",
+      "url": "https://github.com/hectorcarrion/ControllableGenDDI",
+      "evidence": "Repository paper citation"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "ccf",
+          "edition": "第七版",
+          "kind": "conference",
+          "title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+          "rank": "B",
+          "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "source_document": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "source_row": 6,
+          "pdf_page": 71,
+          "venue_url": "https://dblp.org/db/conf/miccai/index.html"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "c579d8fd6b0437b7b94acc9d9599d0d0a694c4a1a2bcefac5e9fe58909566258",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "CIPHER: Causal Intervention Pathways for Healthcare Equity and Robustness",
+    "authors": [
+      "Jia, Xinyu",
+      "Guo, Weidong",
+      "Zhao, Wangyuan",
+      "Guo, Yi",
+      "Li, Zeju",
+      "Wang, Yuanyuan"
+    ],
+    "conference": "MICCAI",
+    "publication_kind": "proceedings-article",
+    "source": "conference",
+    "year": "2026",
+    "publication_date": "2026",
+    "venue": "MICCAI",
+    "kind": "main",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/0168-Paper2601.html",
+      "Code": "https://github.com/fdu-farm/CIPHER"
+    },
+    "metadata": {
+      "Domain": [
+        "X-ray",
+        "Dermoscopy"
+      ],
+      "Focus": [
+        "Bias mechanisms",
+        "Evaluation",
+        "Mitigation"
+      ],
+      "Stage": [
+        "Pre-processing"
+      ],
+      "Attributes": [
+        "Age",
+        "Race and ethnicity",
+        "Sex and gender",
+        "Skin tone"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Code"
+      ]
+    },
+    "method": "Pre-processing",
+    "tldr_en": [
+      "CIPHER addresses fairness in medical image diagnosis, where deep models can show substantial performance disparities across sensitive subgroups despite high average accuracy.",
+      "The paper proposes a structural causal model of medical image formation and a diffusion-based augmentation framework that intervenes on four sensitive-attribute pathways using classifier-free guidance and null-text inversion, evaluated on chest X-ray and dermoscopy benchmarks under standard and shifted distributions.",
+      "In the reported experiments, CIPHER reduced worst-group disparities by an average of 35.8% compared with disease-conditioned synthesis baselines while improving total diagnostic accuracy."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://papers.miccai.org/miccai-2026/paper/2601_paper.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "verified",
+      "url": "https://github.com/fdu-farm/CIPHER",
+      "evidence": "Article availability statement"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "ccf",
+          "edition": "第七版",
+          "kind": "conference",
+          "title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+          "rank": "B",
+          "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "source_document": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "source_row": 6,
+          "pdf_page": 71,
+          "venue_url": "https://dblp.org/db/conf/miccai/index.html"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "8ffcd396fe26739ff4a92777c7f416be6414b4707301e3df39216557c95bf978",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Robust Mitigation of Age-Dependent Confounding Effects via Sample-Difficulty Decorrelation",
+    "authors": [
+      "Kurian, Nikhil Cherian",
+      "Parra, Victor Caquilpan",
+      "Shoby, Abin",
+      "Whitbread, Luke",
+      "Palmer, Lyle J."
+    ],
+    "conference": "MICCAI",
+    "publication_kind": "proceedings-article",
+    "source": "conference",
+    "year": "2026",
+    "publication_date": "2026",
+    "venue": "MICCAI",
+    "kind": "main",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/0904-Paper2145.html"
+    },
+    "metadata": {
+      "Domain": [
+        "X-ray"
+      ],
+      "Focus": [
+        "Bias mechanisms",
+        "Mitigation",
+        "Evaluation"
+      ],
+      "Stage": [
+        "In-processing"
+      ],
+      "Attributes": [
+        "Age"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "In-processing",
+    "tldr_en": [
+      "In medical image classification, age can act as a confounder that produces age-dependent true- and false-positive disparities and may worsen under train-test age shifts.",
+      "The proposed framework adds a label-conditioned, Huber-weighted slope penalty to the training objective to decorrelate age from model-perceived difficulty, with an Age Coverage Score scaling the penalty by mini-batch age variance.",
+      "Across two radiology datasets, the method reduced age-dependent true- and false-positive disparities with minimal AUC impact and remained robust to increasing train-test age distribution shifts."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://papers.miccai.org/miccai-2026/paper/2145_paper.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "ccf",
+          "edition": "第七版",
+          "kind": "conference",
+          "title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+          "rank": "B",
+          "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "source_document": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "source_row": 6,
+          "pdf_page": 71,
+          "venue_url": "https://dblp.org/db/conf/miccai/index.html"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "8d249ad7cf4ddf460e998cd8d3aad313a8faae2ae6101c0c463de00eb4c0adb4",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Fair Curriculum Learning for Concept Bottleneck Models in Dermatology",
+    "authors": [
+      "Cockayne, Matthew J.",
+      "Ortolani, Marco",
+      "Al-Bander, Baidaa"
+    ],
+    "conference": "MICCAI",
+    "publication_kind": "proceedings-article",
+    "source": "conference",
+    "year": "2026",
+    "publication_date": "2026",
+    "venue": "MICCAI",
+    "kind": "main",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/0368-Paper3379.html"
+    },
+    "metadata": {
+      "Domain": [
+        "Medical imaging (modality unspecified)"
+      ],
+      "Focus": [
+        "Bias mechanisms",
+        "Evaluation",
+        "Mitigation"
+      ],
+      "Stage": [
+        "In-processing"
+      ],
+      "Attributes": [
+        "Skin tone"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "In-processing",
+    "tldr_en": [
+      "Dermatology image classifiers can underperform on darker skin types, and concept bottleneck models add interpretability without explicit fairness safeguards.",
+      "The paper proposes Fair Curriculum CBM, a four-phase in-training curriculum that sequences balanced sampling, demographic parity, equalized odds with adversarial debiasing, and performance-parity sampling while training all 23 concepts jointly.",
+      "On SkinCon across six Fitzpatrick types, the authors report higher lowest-group F1 and smaller performance gaps than difficulty-based curriculum learning, with an overall F1 gain and no significant degradation on lighter types."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://papers.miccai.org/miccai-2026/paper/3379_paper.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "ccf",
+          "edition": "第七版",
+          "kind": "conference",
+          "title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+          "rank": "B",
+          "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "source_document": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "source_row": 6,
+          "pdf_page": 71,
+          "venue_url": "https://dblp.org/db/conf/miccai/index.html"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "ff1a2ecb8e0553fa23e4740c9afeed7f896a049028197602c0b1052658281fee",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Group-Conditioned Representation Modulation for Fair Skin Disease Diagnosis",
+    "authors": [
+      "Xu, Gelei",
+      "Fan, Haoran",
+      "Shi, Yiyu"
+    ],
+    "conference": "MICCAI",
+    "publication_kind": "proceedings-article",
+    "source": "conference",
+    "year": "2026",
+    "publication_date": "2026",
+    "venue": "MICCAI",
+    "kind": "main",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/0436-Paper1968.html"
+    },
+    "metadata": {
+      "Domain": [
+        "Dermoscopy",
+        "Clinical photography"
+      ],
+      "Focus": [
+        "Bias mechanisms",
+        "Mitigation",
+        "Evaluation"
+      ],
+      "Stage": [
+        "In-processing"
+      ],
+      "Attributes": [
+        "Skin tone",
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "In-processing",
+    "tldr_en": [
+      "The paper addresses performance disparities across demographic groups in skin disease diagnosis from dermatological images.",
+      "It proposes a group-specific interference masking framework that scores convolutional channels on a pretrained backbone and applies group-conditioned binary masks during fine-tuning without adding trainable parameters.",
+      "The reported experiments on Fitzpatrick-17k and ISIC 2019 indicate reduced inter-group performance gaps with competitive overall accuracy, though the available record does not establish broader clinical benefit."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://papers.miccai.org/miccai-2026/paper/1968_paper.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "ccf",
+          "edition": "第七版",
+          "kind": "conference",
+          "title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+          "rank": "B",
+          "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "source_document": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "source_row": 6,
+          "pdf_page": 71,
+          "venue_url": "https://dblp.org/db/conf/miccai/index.html"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "5f8320972e99be1ec97c5db3e5006abb9d8a86b7b5c9f1bdaf176d1b930d9fd0",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Fairness Beyond Demographics: Optimizing Performance Across Appearance-Based Hidden Cohorts in Medical Imaging",
+    "authors": [
+      "Masroor, Milad",
+      "Nguyen, Cuong",
+      "Wells, Kevin",
+      "Carneiro, Gustavo"
+    ],
+    "conference": "MICCAI",
+    "publication_kind": "proceedings-article",
+    "source": "conference",
+    "year": "2026",
+    "publication_date": "2026",
+    "venue": "MICCAI",
+    "kind": "main",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/0370-Paper4959.html"
+    },
+    "metadata": {
+      "Domain": [
+        "Dermoscopy",
+        "Mammography",
+        "Clinical photography"
+      ],
+      "Focus": [
+        "Benchmark",
+        "Bias mechanisms",
+        "Evaluation",
+        "Mitigation"
+      ],
+      "Stage": [
+        "In-processing"
+      ],
+      "Attributes": [
+        "Age",
+        "Intersectional",
+        "Sex and gender",
+        "Skin tone"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "In-processing",
+    "tldr_en": [
+      "Medical image models can perform unevenly across latent patient subgroups that visible demographic labels may not capture.",
+      "The paper introduces label-free hidden-cohort fairness, which clusters image embeddings into appearance-based cohorts with a Gaussian mixture model and treats the discovered cohorts as sensitive attributes in fairness-aware training, alongside the HIDFairBench benchmark.",
+      "Across the benchmark, the authors report that this training achieved state-of-the-art fairness and accuracy on single and intersectional demographic attributes without demographic labels during training."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://papers.miccai.org/miccai-2026/paper/4959_paper.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "ccf",
+          "edition": "第七版",
+          "kind": "conference",
+          "title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+          "rank": "B",
+          "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "source_document": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "source_row": 6,
+          "pdf_page": 71,
+          "venue_url": "https://dblp.org/db/conf/miccai/index.html"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "d9a50be078d1725d399a2f90f0c976ff5000033a714f0f05efb0ae7921a71e96",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Predicting Depression Risk Using Machine Learning Among Students",
+    "doi": "10.20944/preprints202611.0844.v1",
+    "authors": [
+      "Jhanjhia NZ",
+      "Majid Mehmood R",
+      "Alqahtani H",
+      "Husham M A",
+      "Zeinali S",
+      "Asadiof F"
+    ],
+    "publication_kind": "preprint",
+    "source": "europepmc",
+    "year": "2026",
+    "publication_date": "2026-11-09",
+    "venue": "Preprints.org (preprint)",
+    "kind": "main",
+    "links": {
+      "Paper": "https://doi.org/10.20944/preprints202611.0844.v1"
+    },
+    "metadata": {
+      "Domain": [
+        "Other biomedical"
+      ],
+      "Focus": [
+        "Evaluation",
+        "Mitigation"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "The task is to predict non-clinical depression risk among students using routinely available demographic, academic, lifestyle, and psychosocial variables.",
+      "The study compares logistic regression, random forest, and XGBoost on a public Kaggle student dataset with an 80/20 stratified split, evaluates the best model for gender-subgroup fairness, tests an exploratory gender-reweighting variant, and applies SHAP and LIME for interpretability.",
+      "Reported results show XGBoost had accuracy 0.848 and ROC-AUC 0.923, male and female recall was nearly equal at 0.885 and 0.881, and reweighting left performance essentially unchanged, indicating minimal measured gender disparity in this dataset."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://www.preprints.org/manuscript/202611.0844",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": "10.20944/preprints202611.0844.v1"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "937412a2c14da68e388b75e1c006d5ab1142ac42bc312aff2a5515690b27af78",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "ECG foundation models share an age-related performance disparity that originates in the data, not the models",
+    "doi": "10.64898/2026.10.30.26366943",
+    "authors": [
+      "Lung D",
+      "Breyer M",
+      "Moscato F",
+      "Haberbusch M"
+    ],
+    "publication_kind": "preprint",
+    "source": "europepmc",
+    "year": "2026",
+    "publication_date": "2026-11-02",
+    "venue": "medRxiv (preprint)",
+    "kind": "main",
+    "links": {
+      "Paper": "https://doi.org/10.64898/2026.10.30.26366943"
+    },
+    "metadata": {
+      "Domain": [
+        "Physiological signals"
+      ],
+      "Focus": [
+        "Evaluation",
+        "Bias mechanisms",
+        "Mitigation"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Age",
+        "Sex and gender",
+        "Race and ethnicity"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "ECG foundation models are proposed for clinical use and promoted as fair, but subgroup-stratified fairness is rarely measured across age, sex, and race.",
+      "The study probed frozen embeddings from four architecturally distinct ECG foundation models across thirteen cohorts and thirty-one endpoints, stratified by age, sex, and race, and tested post-hoc correction, larger labelled training sets, comorbidity exclusion, low-rank fine-tuning, untrained copies, and classical ECG baselines.",
+      "In the preprint, disparities concentrated on age rather than sex or race and survived mitigation, while untrained networks and a classical model reproduced the endpoint-specific age gaps, supporting age-stratified reporting and age-specific thresholds rather than model switching."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://www.medrxiv.org/content/10.64898/2026.10.30.26366943v1.full.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": "10.64898/2026.10.30.26366943"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "edbc492d2ec33e15f0d6e6bed65312ad45c48ea2b299f9bc39db58c805a1a183",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "A Benchmark Protocol and Fairness Analysis Towards Open-Set EEG Seizure Type Classification",
+    "arxiv_id": "2611.27783",
+    "authors": [
+      "Targol Bakhtiarvand",
+      "Terrance E. Boult",
+      "Jugal Kalita",
+      "Adham Atyabi"
+    ],
+    "publication_kind": "preprint",
+    "source": "arxiv",
+    "year": "2026",
+    "publication_date": "2026-11-20",
+    "venue": "arXiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2611.27783",
+      "Code": "https://github.com/Targolb/openset-seizure-tusz"
+    },
+    "metadata": {
+      "Domain": [
+        "Physiological signals"
+      ],
+      "Focus": [
+        "Benchmark",
+        "Evaluation",
+        "Bias mechanisms"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Other"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Code"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "Closed-set EEG seizure type classifiers can force a wrong label when deployment includes rare or atypical seizure types outside the training label space, where abstaining would be safer.",
+      "The study introduces an open-set recognition benchmark protocol on the Temple University Hospital Seizure Corpus, defines known and unknown classes from the clinical taxonomy and subject counts, and tests seven post-hoc scorers on a partially fine-tuned EEG foundation model under subject-disjoint leave-one-class-out evaluation over three seeds.",
+      "The best true-unknown mean AUROC was 0.66 with Mahalanobis, held-out known types from unseen subjects were detected only slightly above chance at 0.54 to 0.58, and per-subject rejection rates were highly uneven, so the record does not establish a reliable scorer ranking or a fairness improvement."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2611.27783v1",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "verified",
+      "url": "https://github.com/Targolb/openset-seizure-tusz",
+      "evidence": "Repository paper citation"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "46300411f53e4ff25cdd4cc06f91b5bd891bbcf1d5a45730c59f94d5e6375815",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Benchmarking Foundation Models for Early Multi-retinopathy Detection at National Scale: Performance, Generalization, and Bias",
+    "authors": [
+      "Cheng, Wenquan",
+      "Guo, Jia",
+      "Wang, Jinyuan",
+      "Sun, Yihua",
+      "Han, Haojie",
+      "Chen, Fang",
+      "Liao, Hongen",
+      "Wong, Tien Yin",
+      "Sun, Xiaodong",
+      "Jia, Huixun"
+    ],
+    "conference": "MICCAI",
+    "publication_kind": "proceedings-article",
+    "source": "conference",
+    "year": "2026",
+    "publication_date": "2026",
+    "venue": "MICCAI",
+    "kind": "main",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/0094-Paper4580.html"
+    },
+    "metadata": {
+      "Domain": [
+        "Fundus photography"
+      ],
+      "Focus": [
+        "Benchmark",
+        "Evaluation",
+        "Bias mechanisms"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Age",
+        "Sex and gender",
+        "Site and geography"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "Early multi-retinopathy screening at national scale needs evidence on whether foundation models remain efficient, generalizable, and fair across heterogeneous populations and devices.",
+      "The study built OphFM-bench from 503,689 adults and 605,224 color fundus images across 1,010 hospitals in 27 Chinese provinces and compared retina-specific, medical vision-language, and general-purpose foundation models under linear probing and fine-tuning across screening efficiency, spatial generalization, and fairness by age, sex, and urban-rural residency.",
+      "The benchmark found that high AUC could mask false-positive burdens in low-prevalence settings, geographic shift degraded screening-tail metrics more than AUC, and fairness conclusions depended on the decision rule, with age the primary bias axis and fine-tuning sometimes worsening equal-opportunity gaps at a fixed threshold."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://papers.miccai.org/miccai-2026/paper/4580_paper.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "ccf",
+          "edition": "第七版",
+          "kind": "conference",
+          "title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+          "rank": "B",
+          "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "source_document": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "source_row": 6,
+          "pdf_page": 71,
+          "venue_url": "https://dblp.org/db/conf/miccai/index.html"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "f1027671b8e0320ef30f440f335721c2f85cbd6bc8021e44cb8645280eab8481",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Demographic Encoding is Not Exposure: Fairness and Privacy in Chest X-ray Foundation Models",
+    "arxiv_id": "2611.31014",
+    "authors": [
+      "Sahar Askari",
+      "Amin Golnari"
+    ],
+    "publication_kind": "preprint",
+    "source": "arxiv",
+    "year": "2026",
+    "publication_date": "2026-11-23",
+    "venue": "arXiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2611.31014",
+      "Code": "https://github.com/SAMZ2610/privacy_bias_fairness"
+    },
+    "metadata": {
+      "Domain": [
+        "X-ray"
+      ],
+      "Focus": [
+        "Bias mechanisms",
+        "Evaluation",
+        "Mitigation",
+        "Theory and measurement"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Age",
+        "Race and ethnicity",
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Code"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "This study examines whether demographic encoding, diagnostic fairness gaps, and membership-inference vulnerability are aligned in chest X-ray foundation models.",
+      "The authors trained 200 linear or multilayer-perceptron heads on frozen BiomedCLIP, DINOv2, and RAD-DINO embeddings and audited them on CheXpert and NIH ChestX-ray14, using equivalence tests and a LEACE erasure intervention.",
+      "In this audit, demographic encoding was statistically unrelated to patient membership vulnerability, and erasing linearly decodable demographics left leakage unchanged while reducing age-related underdiagnosis gaps."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2611.31014v1",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "verified",
+      "url": "https://github.com/SAMZ2610/privacy_bias_fairness",
+      "evidence": "Article availability statement"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "520ea05d69a945b1552bf5f3d233ac96d61b96e848a8d7c4b680ade16eab8958",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Are Foundational Models Less Biased Than Specialized Models? An Ultrasound Study",
+    "authors": [
+      "Fournel, Joris",
+      "Ambsdorf, Jakob",
+      "Jürgensen, Benjamin Jønch",
+      "Boland, Christopher",
+      "Elgebaly, Aya",
+      "Mikolaj, Kamil",
+      "Pegios, Paraskevas",
+      "Sejer, Emilie Pi Fogtmann",
+      "Tolsgaard, Martin",
+      "Christensen, Anders Nymark",
+      "Nielsen, Mads",
+      "Feragen, Aasa"
+    ],
+    "conference": "MICCAI",
+    "publication_kind": "proceedings-article",
+    "source": "conference",
+    "year": "2026",
+    "publication_date": "2026",
+    "venue": "MICCAI",
+    "kind": "main",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/0069-Paper4565.html"
+    },
+    "metadata": {
+      "Domain": [
+        "Ultrasound"
+      ],
+      "Focus": [
+        "Evaluation",
+        "Bias mechanisms",
+        "Mitigation",
+        "Theory and measurement"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Race and ethnicity",
+        "Site and geography",
+        "Other"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "The study asks whether self-supervised foundation models are less biased than classically supervised models on prenatal ultrasound tasks.",
+      "It compares a DINOv2-pretrained ViT-B foundation model with task-specific supervised baselines on spontaneous preterm birth prediction and fetal scan weight estimation, using radar-based bias profiles across clinical and acquisition subgroups.",
+      "The foundation model largely reproduced the supervised baseline's bias profile, and task-aligned pretraining data outperformed scaling to 13 million images for preterm birth prediction while naive rare-device oversampling degraded performance."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://papers.miccai.org/miccai-2026/paper/4565_paper.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "ccf",
+          "edition": "第七版",
+          "kind": "conference",
+          "title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+          "rank": "B",
+          "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "source_document": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "source_row": 6,
+          "pdf_page": 71,
+          "venue_url": "https://dblp.org/db/conf/miccai/index.html"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "eaff11eb0474a60d7c12a7e93b699e77e70d3fd78ed43f093cf60993f9fdb10e",
+      "note": "",
+      "overrides_machine_screening": false
+    }
   }
 ]
