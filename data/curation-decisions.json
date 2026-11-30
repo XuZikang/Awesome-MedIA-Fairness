@@ -1179,5 +1179,122 @@
     "content_version": "3249ece9a72a409047e4b195ef16a030162ee0385183d94d1efd56dd9a822621",
     "title": "Are Foundational Models Less Biased Than Specialized Models? An Ultrasound Study",
     "source_review_sha256": "ad90665ba8b05bf4019408e699d1fdbd72e1b0f449cb435d1e6fba3e9d0b65e1"
+  },
+  "p-802f852b1e8f331fe15d": {
+    "decision": "reject",
+    "fingerprint": "e5ef69529f433d3333a314732a319797e194cc0ffb312574356c61e097f7dc65",
+    "note": "原审核表 02，用户排除。",
+    "paper_version": "da951dff89c26ddb7eedf1ec5c631db4184e194fafb7d4efc00aba21e3d4fec6",
+    "content_version": "a45b9f5f36d6a772aa85e85b500528b2eae3df6909201988ccee178bf03b0886",
+    "title": "Governed Auditing of Hidden Failure Slice Discovery in Emergency Department Admission Models Agnostic to Sensitive Attributes",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-3295b40be2839e3ffd5b": {
+    "decision": "reject",
+    "fingerprint": "9d803cf521974ec7034e281294408e9f5b5d938c58109657761c26fb0d813c9a",
+    "note": "原审核表 11，用户排除。",
+    "paper_version": "ae3c1b9bd867c711b284b7db78176616367f169b4e1845ec7409dcc641c45418",
+    "content_version": "a84b471f95f9d110e2dfaea079cb30cc4ec445762a0e83f189cf9f8e92a04289",
+    "title": "BMR-Restormer: A transformer-based blind inpainting network for ultrasound marker removal.",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-8d909e34930f49d314e1": {
+    "decision": "reject",
+    "fingerprint": "f4165ef76baf320f0904de0e5bb3d193b66ffa54bfdd33d04298e98cad50010e",
+    "note": "原审核表 17，用户排除。",
+    "paper_version": "dbc7134963d6871f21ba8168357121417cd5bc6883aafbadd29c55d6dc6beed8",
+    "content_version": "b4d49d1366070182ac4601bf5e998dc49020bbe37cfc2c3e90c51db9d24de6ad",
+    "title": "Machine Learning Classification of Psychosis Using Acoustic Speech Features: Illustrating the Assessment Methodology in a Correctional Setting.",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-199ff41b32e4c0c6796a": {
+    "decision": "reject",
+    "fingerprint": "2dbd9f11cffc37087e62fb01d922d7709f41ee1ce53e2e9ecf1c04c53fbbd430",
+    "note": "原审核表 18，用户排除。",
+    "paper_version": "5e7123d6599b8e1e2d52234c45f9bca7824d53f53fc3298791b96c51b24de79d",
+    "content_version": "230d02c434b57daf5e96a1d86b296eb2535c984074558e5e891a996da619c452",
+    "title": "Leakage-Free Is Not Confounder-Free: What a Patient-Level Split Cannot Certify About a Medical Imaging Benchmark",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-cc9092de484d4c94f075": {
+    "decision": "reject",
+    "fingerprint": "3bdff0a2de36931feb6bc147c9c9db6f3ba2d960b55393fb637c30bbdd087f9a",
+    "note": "原审核表 21，用户排除。",
+    "paper_version": "bd50e6b73cc87a0280314ea1177fe818d01cbb38fc0ce1f32dc60e0e4b06873f",
+    "content_version": "c0b7d4c2a31eecb32487bafe7448cbd4a37cab8aa8f719035dcebef5aac1fae7",
+    "title": "Routine to Emergency: A Machine Learning Approach for Predicting ED Visits Among Patients with T2D",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-489c864cec1997116ea0": {
+    "decision": "reject",
+    "fingerprint": "c6594285a52152ded11aacb3b537e99b9c0bcb55cd3956acd6a9ae1200b4446f",
+    "note": "原审核表 24，用户排除。",
+    "paper_version": "a0c377db6b659eb83c20d8602f8a931d3278b884d62117f59ab5ad3c3ee2fdba",
+    "content_version": "929e0ce56d4e6645b61ccb5bef790e72d3084b7be31d4a8f729235011d75721a",
+    "title": "Tabular Foundation AI Models in Healthcare: A WHO-Inspired Benchmark for Responsible AI and Trustworthiness",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-5ca48dbd0d18fdc259a9": {
+    "decision": "reject",
+    "fingerprint": "374c5563dbe641b6200e3017563873f948ae24dacdde6e37e2d3e45fa3ba6be2",
+    "note": "原审核表 25，用户排除。",
+    "paper_version": "2132b2f242b0947420c780acf91445895b5aff7781a07fab2aa7cc0d32790e0b",
+    "content_version": "58a28478b30ee3bb98a6c69f79f33ee06e43fb1323dbecfc8652766285ec58e2",
+    "title": "Population-based multi-horizon machine-learning prognostication for prostate adenocarcinoma: 10-year competing-risk and race-stratified validation",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-b450c1e3be8d7e77257b": {
+    "decision": "reject",
+    "fingerprint": "bf9f2e01145857b608f0f00af2b566c3a03c9f7222ab10040889c0b4449c33f8",
+    "note": "原审核表 26，用户排除。",
+    "paper_version": "1c997ed670f227cb4f22229edeec0accc99ae05b761c209816de5f404478f063",
+    "content_version": "6225d7df297f9070a6064bde604ed95bde089744fe0434d57efcd9dcf1a8d70e",
+    "title": "When multi-institutional dataset aggregation masks shortcut-like behavior in Foundation Models for medical imaging.",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-dbb8ad0d041291c72225": {
+    "decision": "reject",
+    "fingerprint": "317f9251c7e448847ac19df90587596903b453600fba45e077072bd769dfb401",
+    "note": "原审核表 27，用户排除。",
+    "paper_version": "c3509e00acbb82672b5164d7f214d2ce8405a0d605718a670f169222627e5d1a",
+    "content_version": "e839f438496dec272e8cb5cf3d952d831e01fe1defb4246d0dcaa3c658b6e7b7",
+    "title": "Anatomical and spectral foundation of skin pigmentation bias in optical oximetry",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-f601c24e9402da55151a": {
+    "decision": "reject",
+    "fingerprint": "327a6c3f3408b02bd5535856c9451181246b053ed22529f30cad5440e7e34eff",
+    "note": "原审核表 28，用户排除。",
+    "paper_version": "260e7e45add6556042a0b3b7f83a6f9a87dba613d4e5ce6c0d816a625842b54b",
+    "content_version": "8a2b2c42d8fdf7f223df6415a2723e4b02d6f09749e74711ec34a3f246888e8b",
+    "title": "Transforming Pixels to Phenomics-based Representations for Generalizable Medical AI: Findings from the International AID-MRI Study",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-c3083ca58bc9a9905bcc": {
+    "decision": "reject",
+    "fingerprint": "5d849557f46038278514a23898e5534e3571de8bb5631feaaa1814e2164e44fc",
+    "note": "原审核表 31，用户排除。",
+    "paper_version": "030f0537b384273baab0843b7c713b7c33e024cf383ee0686ed80bd8b14bf896",
+    "content_version": "7dfd823f751b2bc4fa0c270e6a27668be1a16c5b8e8587c7fad0754daa80d833",
+    "title": "Evidence of limited biases in probed language-based assessments.",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-ee8b2a7189a3d8b4887f": {
+    "decision": "reject",
+    "fingerprint": "21d37622152aa9daea0671d3a0debe6dd0fd2587124678fab34cdfe44a6b48e4",
+    "note": "原审核表 32，用户排除。",
+    "paper_version": "468bdf967674310e3e1ac3bd4fa750d8ead2f0e69c3dff2553cb76d9b3fe5b7f",
+    "content_version": "a9dd4195bf3e0f51a9f865f42c4a28f0d1ab5878210045d5a2ace372bf52a0d6",
+    "title": "Large Language Models' Simulation of Patient Comprehension of Discharge Summaries: Multimodel Evaluation Study.",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-3f85173155408b67cbb3": {
+    "decision": "reject",
+    "fingerprint": "671d98236488f48b4927f55c573af210704587954464b837081cc01c152e2d88",
+    "note": "原审核表 34，用户排除。",
+    "paper_version": "1b049d9bf3e522bbe739b6543d73e8f6de33725de9472933b4e0792adc593e1a",
+    "content_version": "d2a2020211460050c2f1dc625e65fdc6a41726c37f38554b2bf480f7172a8848",
+    "title": "Leveraging HCUP Data to Predict Preventable Admissions in Patients with Chronic Kidney Diseases",
+    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
   }
 }
