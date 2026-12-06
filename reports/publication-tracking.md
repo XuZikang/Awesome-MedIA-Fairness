@@ -1,9 +1,9 @@
-# 预印本与正式版本追踪 · 2026-11-28
+# 预印本与正式版本追踪 · 2026-12-05
 
 身份关系与出版渠道检查不自动更改README、题名、日期或收录决定。
 仅凭同名或相同作者不会自动合并；有冲突的现存记录保留并送人工核实。
 
-本轮完成 19 次检查；失败 1 次；发现／确认正式身份 16 条；身份冲突 0 条。
+本轮完成 20 次检查；失败 0 次；发现／确认正式身份 15 条；身份冲突 0 条。
 
 ## p-004ba623cc2e6001aabe
 
@@ -88,6 +88,12 @@ Beyond clinical symptoms: A psychosocial and machine learning approach to unders
 Digital Scribes in Dentistry: Opportunities, Risks and Practical Considerations.
 
 - [正式记录](https://doi.org/10.1111/adj.70086)：Digital Scribes in Dentistry: Opportunities, Risks and Practical Considerations；Australian Dental Journal；own_registered_doi
+
+## p-0567b2c4403d4c3e05fb
+
+Causal mediation analysis of contact with COVID-19 patients and burnout syndrome in physiotherapists in Japan: secondary analysis of a multicentre observational study.
+
+- [正式记录](https://doi.org/10.1080/20008066.2026.2692771)：Causal mediation analysis of contact with COVID-19 patients and burnout syndrome in physiotherapists in Japan: secondary analysis of a multicentre observational study；European Journal of Psychotraumatology；own_registered_doi
 
 ## p-05c60193f5811117e901
 
@@ -197,6 +203,12 @@ Multiview Integration for Robust Echocardiographic Embeddings: Accessible AI for
 
 - [正式记录](https://doi.org/10.1016/j.jacadv.2026.103488)：Multiview Integration for Robust Echocardiographic Embeddings；JACC: Advances；own_registered_doi
 
+## p-0b0ebc9070896b7e0d8f
+
+The Restored Physician: When Artificial Intelligence Serves Healing Instead of Throughput.
+
+- [正式记录](https://doi.org/10.1016/j.mayocp.2026.10.019)：The Restored Physician: When Artificial Intelligence Serves Healing Instead of Throughput；Mayo Clinic Proceedings；own_registered_doi
+
 ## p-0c1ca259681286c61509
 
 Ethics of Surveillance in the Public Health Response to the Opioid Crisis.
@@ -208,6 +220,12 @@ Ethics of Surveillance in the Public Health Response to the Opioid Crisis.
 Hidden Pitfalls of artificial intelligence in pediatric emergency radiology: a pictorial review of failure modes, clinical implications, and mitigation strategies.
 
 - [正式记录](https://doi.org/10.1007/s10140-026-02563-2)：Hidden Pitfalls of artificial intelligence in pediatric emergency radiology: a pictorial review of failure modes, clinical implications, and mitigation strategies；Emergency Radiology；own_registered_doi
+
+## p-0c753989557e4ea72fd3
+
+Stakeholder perspectives on AI-assisted pain assessment in pediatrics: A qualitative study of shared needs and divergent priorities.
+
+- [正式记录](https://doi.org/10.1016/j.jpain.2026.106415)：Stakeholder perspectives on AI-assisted pain assessment in pediatrics: A qualitative study of shared needs and divergent priorities；The Journal of Pain；own_registered_doi
 
 ## p-0c8552b1982b0a8ff7f6
 
@@ -251,11 +269,35 @@ Supporting Ergonomic Risk Assessment: An AI-driven Approach for Action Recogniti
 
 - [正式记录](https://doi.org/10.23749/mdl.2026.18921)：Supporting Ergonomic Risk Assessment: An AI-driven Approach for Action Recognition Using Standard Video Recordings；La Medicina del Lavoro；own_registered_doi
 
+## p-0e38bc871511afaab4ff
+
+APA 2025, Division 40 symposium: Ethics in action: proactively addressing diversity and social determinants of health in neuropsychology.
+
+- [正式记录](https://doi.org/10.1080/13803395.2026.2701881)：APA 2025, Division 40 symposium: Ethics in action: proactively addressing diversity and social determinants of health in neuropsychology；Journal of Clinical and Experimental Neuropsychology；own_registered_doi
+
 ## p-0e9097764436d8abc868
 
 The New Gravity: How Generative AI Remapped Innovation and What Academia Must Do Next.
 
 - [正式记录](https://doi.org/10.2196/89741)：The New Gravity: How Generative AI Remapped Innovation and What Academia Must Do Next；JMIR Medical Education；own_registered_doi
+
+## p-0eb14a6d46f8f104b47c
+
+Item-writing flaws and answer-position bias in large language model-generated medical multiple-choice questions: a benchmark study of 15 models with an open corpus and a rule-based detector.
+
+- [正式记录](https://doi.org/10.3352/jeehp.2026.23.36)：Item-writing flaws and answer-position bias in large language model-generated medical multiple-choice questions: a benchmark study of 15 models with an open corpus and a rule-based detector；Journal of Educational Evaluation for Health Professions；own_registered_doi
+
+## p-0ef408fd609dad2f6516
+
+Health Literacy and Communication in Stroke Prevention, Management, and Recovery: A Scientific Statement From the American Heart Association.
+
+- [正式记录](https://doi.org/10.1161/str.0000000000000537)：Health Literacy and Communication in Stroke Prevention, Management, and Recovery: A Scientific Statement From the American Heart Association；Stroke；own_registered_doi
+
+## p-0ef43e765130077b006e
+
+Artificial intelligence in chronic kidney disease care: An integrative review of outcomes and sociotechnical factors.
+
+- [正式记录](https://doi.org/10.1016/j.ijmedinf.2026.106806)：Artificial intelligence in chronic kidney disease care: An integrative review of outcomes and sociotechnical factors；International Journal of Medical Informatics；own_registered_doi
 
 ## p-0f04eeaa9bee15404b6b
 
@@ -263,6 +305,70 @@ Algorithmic Bias from the Perspectives of Healthcare Professionals
 
 - 待核实：Title-search counterpart is unconfirmed; verify primary publication identity before merging or applying its rank
 - [待核实的可能正式版本](https://doi.org/10.5220/0013076500003911)：Algorithmic Bias from the Perspectives of Healthcare Professionals；不自动合并
+
+## p-0f29043f64118c8a4f09
+
+Fluorescence Encoding-Enabled Multiplexed Droplet Digital Recombinase Polymerase Amplification-CRISPR/Cas12a Assay for Rapid Screening of Lower Respiratory Tract Infection-Associated Bacterial Pathogens.
+
+- [正式记录](https://doi.org/10.1021/acsnano.6c13618)：Fluorescence
+Encoding-Enabled Multiplexed Droplet
+Digital Recombinase Polymerase Amplification-CRISPR/Cas12a Assay for
+Rapid Screening of Lower Respiratory Tract Infection-Associated Bacterial
+Pathogens；ACS Nano；own_registered_doi
+
+## p-0f3502fa3922e6a7412d
+
+Associations between methodological quality and representation in clinical trials of systemic lupus erythematosus therapies.
+
+- [正式记录](https://doi.org/10.1177/09612033261499150)：Associations between methodological quality and representation in clinical trials of systemic lupus erythematosus therapies；Lupus；own_registered_doi
+
+## p-0ff27465d98d66456a1b
+
+Digital transformation in intensive care: A risk-management framework for AI-enabled safety-critical infrastructure.
+
+- [正式记录](https://doi.org/10.1002/jhrm.70042)：Digital transformation in intensive care: A risk‐management framework for AI‐enabled safety‐critical infrastructure；Journal of Healthcare Risk Management；own_registered_doi
+
+## p-102f2c250012d5cd6b69
+
+Association of bilingual language use with brain age: MRI evidence from bilinguals, translators, and interpreters.
+
+- [正式记录](https://doi.org/10.1016/j.ynirp.2026.100427)：Association of bilingual language use with brain age: MRI evidence from bilinguals, translators, and interpreters；NeuroImage: Reports；own_registered_doi
+
+## p-103ada15cebbb7f64a8f
+
+The Role of Artificial Intelligence in PET Imaging.
+
+- [正式记录](https://doi.org/10.1016/j.rcl.2026.07.010)：The Role of Artificial Intelligence in PET Imaging；Radiologic Clinics of North America；own_registered_doi
+
+## p-1059c0d8e9172068b87e
+
+Characteristics associated with attending community-based versus clinic-based HIV testing services among overseas-born gay, bisexual, and men who have sex with men in Sydney, Australia.
+
+- [正式记录](https://doi.org/10.1071/sh26088)：Characteristics associated with attending community-based versus clinic-based HIV testing services among overseas-born gay, bisexual, and men who have sex with men in Sydney, Australia；Sexual Health；own_registered_doi
+
+## p-1113bff507608d38b282
+
+Sense of belonging among underrepresented medical students: a scoping review.
+
+- [正式记录](https://doi.org/10.1007/s10459-026-10599-9)：Sense of belonging among underrepresented medical students: a scoping review；Advances in Health Sciences Education；own_registered_doi
+
+## p-11142b1729015cc61ea3
+
+Responsible Artificial Intelligence: Guiding Principles for Orthopaedic Surgery.
+
+- [正式记录](https://doi.org/10.5435/jaaos-d-25-01409)：Responsible Artificial Intelligence: Guiding Principles for Orthopaedic Surgery；Journal of the American Academy of Orthopaedic Surgeons；own_registered_doi
+
+## p-116a51b0a17bf719f779
+
+Comparing deep learning and classical regression approaches for predicting healthcare expenditure and spending: a systematic review.
+
+- [正式记录](https://doi.org/10.1080/13696998.2026.2630598)：Comparing deep learning and classical regression approaches for predicting healthcare expenditure and spending: a systematic review；Journal of Medical Economics；own_registered_doi
+
+## p-11a0ba65de9fc94bbcd8
+
+Navigating the cultural iceberg: Addressing algorithmic bias, hallucination, and semantic flattening in AI-assisted qualitative thematic analysis.
+
+- [正式记录](https://doi.org/10.1016/j.ajp.2026.105154)：Navigating the cultural iceberg: Addressing algorithmic bias, hallucination, and semantic flattening in AI-assisted qualitative thematic analysis；Asian Journal of Psychiatry；own_registered_doi
 
 ## p-28764d10539b6fe0cf0c
 
@@ -296,6 +402,12 @@ FairMedFM: Fairness Benchmarking for Medical Imaging Foundation Models
 
 - 待核实：Title-search counterpart is unconfirmed; verify primary publication identity before merging or applying its rank
 - [待核实的可能正式版本](https://doi.org/10.52202/079017-3535)：FairMedFM: Fairness Benchmarking for Medical Imaging Foundation Models；不自动合并
+
+## p-b143509919ce169e332c
+
+Diagnosing source-nested label confounding in pooled biological data.
+
+- 待核实：Same title but no shared verified identifier; requires manual publication-identity reconciliation
 
 ## p-cb6eb929d7f879132fb0
 
