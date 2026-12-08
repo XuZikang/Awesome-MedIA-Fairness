@@ -14,7 +14,7 @@
 
 精读判断：全文给出原创公平性评估方法并实施多模型、多数据集实证审计；明确年龄/性别分组、匹配设计和已知答案实验，五项证据均满足。
 
-公开代码：https://github.com/StellarDrift15/Retinal_Shortcuts（Article availability statement）
+公开代码：[Code](https://github.com/StellarDrift15/Retinal_Shortcuts) （Article availability statement）
 
 [全文](https://arxiv.org/html/2611.38022v1)
 

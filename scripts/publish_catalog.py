@@ -117,7 +117,7 @@ def sync_catalog(db, root, approval_file=None):
                                     'overrides_machine_screening':result.get('decision')!='suggest_include'}
             notes += ['## '+paper['title'], '', annotation['reason_zh'], '',
                       '初筛理由：'+result['reason_zh'], '', '精读判断：'+final['reason_zh'], '',
-                      '公开代码：'+(code['url']+'（'+code['evidence']+'）' if code.get('url') else '在所读证据中未核实到公开实现'), '', '证据：']
+                      '公开代码：'+('[Code]('+code['url']+') （'+code['evidence']+'）' if code.get('url') else '在所读证据中未核实到公开实现'), '', '证据：']
             notes += ['- '+name+'：'+item['quote'] for name,item in final['criteria'].items()]
             notes += ['', '[全文]('+evidence['url']+')', '']
         except Exception as exc:

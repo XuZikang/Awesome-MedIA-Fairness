@@ -71,7 +71,9 @@ class PublicationTests(unittest.TestCase):
                            'method':'Fairness Evaluation','reason_zh':'分类依据为亚组评估。','evidence_quotes':[]}
                 with patch('scripts.publish_catalog.fetch_evidence',return_value={'level':'full_text','text':'paper text','url':p['url']}), \
                      patch('scripts.publish_catalog.review',return_value=result) as read_full, \
-                     patch('scripts.publish_catalog.annotate',return_value=editorial), patch('scripts.publish_catalog.render_catalog'):
+                     patch('scripts.publish_catalog.annotate',return_value=editorial), \
+                     patch('scripts.publish_catalog.verify_public_code',return_value={'status':'verified','url':'https://github.com/example/clinical','evidence':'Article availability statement'}), \
+                     patch('scripts.publish_catalog.render_catalog'):
                     save({**result,'evidence_level':'abstract'})
                     self.assertEqual(sync_catalog(db,root,approval_file)['added'],0)
                     approval_file.write_text(approval_file.read_text().replace('审核决定：待审核','审核决定：通过'))
@@ -89,5 +91,8 @@ class PublicationTests(unittest.TestCase):
                 self.assertEqual(published[0]['metadata']['Domain'],['Medical imaging (modality unspecified)'])
                 self.assertEqual(len(published[0]['tldr_en']),3)
                 self.assertNotIn('abstract',published[0])
-                self.assertIn('全文证据',(root/'reports/catalog-screening.md').read_text())
+                report=(root/'reports/catalog-screening.md').read_text()
+                self.assertIn('全文证据',report)
+                self.assertIn('[Code](https://github.com/example/clinical) （Article availability statement）',report)
+                self.assertNotIn('clinical（',report)
             finally:db.close()

@@ -70,7 +70,7 @@
 
 精读判断：方法论文提出并实证评估PEFT阶段的公平性干预；在HNSCC及两个OOD基准上按性别、年龄、站点计算Dice与EA Gap，满足五项证据标准。
 
-公开代码：https://github.com/lettuce09/AEGIS（Article availability statement）
+公开代码：[Code](https://github.com/lettuce09/AEGIS) （Article availability statement）
 
 [全文](https://papers.miccai.org/miccai-2026/paper/0597_paper.pdf)
 
@@ -82,7 +82,7 @@
 
 精读判断：原创方法论文，针对医学基础模型的交集公平性，提出多属性门控MoE与对抗净化，并在两个医学影像基准上定量评估AUC差距等指标，符合纳入标准。
 
-公开代码：https://github.com/yuchenshao749/FairGE（Article availability statement）
+公开代码：[Code](https://github.com/yuchenshao749/FairGE) （Article availability statement）
 
 [全文](https://papers.miccai.org/miccai-2026/paper/2301_paper.pdf)
 
@@ -94,7 +94,7 @@
 
 精读判断：五项证据齐备：皮肤恶性病变分类任务；评估PatchAlign分类器；明确定义并报告肤色公平性指标；按浅、中、深肤色分组；在留出真实DDI与F17k上做实证评测。合成数据属预处理干预。
 
-公开代码：https://github.com/hectorcarrion/ControllableGenDDI（Repository paper citation）
+公开代码：[Code](https://github.com/hectorcarrion/ControllableGenDDI) （Repository paper citation）
 
 [全文](https://papers.miccai.org/miccai-2026/paper/1473_paper.pdf)
 
@@ -106,7 +106,7 @@
 
 精读判断：全文报告明确临床影像任务、扩散生成算法、四条因果偏差路径、年龄/种族/性别/肤色分组及定量最差组差距评估，属原创方法学贡献。
 
-公开代码：https://github.com/fdu-farm/CIPHER（Article availability statement）
+公开代码：[Code](https://github.com/fdu-farm/CIPHER) （Article availability statement）
 
 [全文](https://papers.miccai.org/miccai-2026/paper/2601_paper.pdf)
 
@@ -194,7 +194,7 @@
 
 精读判断：该文是TUSZ开放集癫痫分类的原创基准与公平性评估，定义受试者层面拒绝率差异并做统计检验，报告阴性结果；符合五条纳入标准。
 
-公开代码：https://github.com/Targolb/openset-seizure-tusz（Repository paper citation）
+公开代码：[Code](https://github.com/Targolb/openset-seizure-tusz) （Repository paper citation）
 
 [全文](https://arxiv.org/html/2611.27783v1)
 
@@ -218,7 +218,7 @@
 
 精读判断：全文为胸片基础模型的原始联合审计，明确测量人口学编码、诊断公平差距与成员推断脆弱性，实施LEACE干预并在两个数据集上完成实证评估，五项证据标准均满足。
 
-公开代码：https://github.com/SAMZ2610/privacy_bias_fairness（Article availability statement）
+公开代码：[Code](https://github.com/SAMZ2610/privacy_bias_fairness) （Article availability statement）
 
 [全文](https://arxiv.org/html/2611.31014v1)
 

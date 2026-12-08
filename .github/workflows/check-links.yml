@@ -12,6 +12,9 @@ on:
       - CITATION.cff
       - LICENSE-CONTENT
       - docs/**
+      - reports/**
+      - scripts/publish_catalog.py
+      - tests/test_publish_catalog.py
       - scripts/evaluate_link_report.py
   schedule:
     - cron: "23 4 * * 1"
@@ -48,3 +51,12 @@ jobs:
 
       - name: Evaluate link report
         run: python3 scripts/evaluate_link_report.py lychee/out.json
+
+      - name: Preserve link diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-report
+          path: lychee/out.json
+          if-no-files-found: warn
+          retention-days: 14
