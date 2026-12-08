@@ -10207,5 +10207,686 @@
       "note": "",
       "overrides_machine_screening": false
     }
+  },
+  {
+    "title": "Shortcut or Overlap? Separating Demographic Reliance from Genuine Biology in Medical Vision Foundation Models",
+    "arxiv_id": "2611.38022",
+    "authors": [
+      "Ritvij Sharma"
+    ],
+    "publication_kind": "preprint",
+    "source": "arxiv",
+    "year": "2026",
+    "publication_date": "2026-11-24",
+    "venue": "arXiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2611.38022",
+      "Code": "https://github.com/StellarDrift15/Retinal_Shortcuts"
+    },
+    "metadata": {
+      "Domain": [
+        "Fundus photography",
+        "X-ray"
+      ],
+      "Focus": [
+        "Bias mechanisms",
+        "Evaluation",
+        "Theory and measurement"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Age",
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Code"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "Medical vision foundation models can lower disease AUC after age and sex are erased, but this drop may reflect either a demographic shortcut or genuine biological overlap.",
+      "The study introduces a matched erasure test that pairs diseased and healthy patients by age and sex, retrains and re-erases features, calibrates against shuffled demographics, and evaluates six foundation models on retinal photographs and chest radiographs.",
+      "After age and sex matching, no measured erasure cost exceeded the test's 0.005 AUC resolution, so the audited cases are best interpreted as demographic shortcuts rather than demonstrated biological overlap."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2611.38022v1",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "verified",
+      "url": "https://github.com/StellarDrift15/Retinal_Shortcuts",
+      "evidence": "Article availability statement"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "e542ef216c9c35f17a89ebe4101506f376d4cad3b6177b524eb2518547424c62",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models",
+    "arxiv_id": "2612.05130",
+    "authors": [
+      "Yupeng Zhang",
+      "Usman Naseem",
+      "Jinman Kim"
+    ],
+    "publication_kind": "preprint",
+    "source": "arxiv",
+    "year": "2026",
+    "publication_date": "2026-12-03",
+    "venue": "arXiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.05130"
+    },
+    "metadata": {
+      "Domain": [
+        "Fundus photography",
+        "OCT",
+        "Scanning laser ophthalmoscopy"
+      ],
+      "Focus": [
+        "Bias mechanisms",
+        "Evaluation",
+        "Mitigation",
+        "Theory and measurement"
+      ],
+      "Stage": [
+        "In-processing"
+      ],
+      "Attributes": [
+        "Race and ethnicity",
+        "Sex and gender",
+        "Age",
+        "Intersectional"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "In-processing",
+    "tldr_en": [
+      "Vision-language glaucoma diagnosis can misread a physiologically large cup in a large optic disc as disease because a single population norm ignores disc-size-dependent cup-to-disc ratio baselines.",
+      "The paper proposes Physio-MoE, which infers an image-derived disc-size phenotype and soft-gates phenotype-specific LoRA experts over a frozen vision-language backbone, adding normative deviation features and a healthy-only MMD loss, and evaluates it on three cohorts and three backbones.",
+      "Reported results show higher AUC and lower demographic-parity difference than matched baselines in all nine configurations, and the true-positive-rate gap across eight Race × Gender × Age subgroups falls from 40.9% to 21.0%."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2612.05130v1",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "76132f132d29f8320c1ff1f74f02fd879d679e84a23b371ed3734ad4d366f22d",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Equity-Aware Self-supervised Multi-domain Connectome Representation Learning for Major Depressive Disorder Diagnosis",
+    "doi": "10.1007/978-3-032-38069-2_16",
+    "authors": [
+      "Barman, Jyotismita",
+      "Singh, Vipul Kumar",
+      "Yusuf, Mohammad",
+      "Gandhi, Tapan K.",
+      "Jayadeva",
+      "Kumar, Sandeep"
+    ],
+    "conference": "MICCAI",
+    "publication_kind": "proceedings-article",
+    "source": "conference",
+    "year": "2026",
+    "publication_date": "2026",
+    "venue": "MICCAI",
+    "kind": "main",
+    "links": {
+      "Paper": "https://papers.miccai.org/miccai-2026/0352-Paper4867.html"
+    },
+    "metadata": {
+      "Domain": [
+        "MRI"
+      ],
+      "Focus": [
+        "Evaluation",
+        "Mitigation"
+      ],
+      "Stage": [
+        "In-processing"
+      ],
+      "Attributes": [
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "In-processing",
+    "tldr_en": [
+      "The study addresses cross-site Major Depressive Disorder diagnosis from resting-state functional connectomes while reducing demographic subgroup disparities.",
+      "It proposes RESOLVE, a self-supervised graph framework that learns time- and frequency-domain connectivity representations with topology-preserving reconstruction and Optimal Transport latent alignment before fine-tuning a diagnostic classifier.",
+      "Experiments on REST-meta-MDD report a better balance between diagnostic performance and demographic subgroup disparities than the evaluated baseline methods."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://papers.miccai.org/miccai-2026/paper/4867_paper.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "ccf",
+          "edition": "第七版",
+          "kind": "conference",
+          "title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+          "rank": "B",
+          "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+          "source_document": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+          "source_row": 6,
+          "pdf_page": 71,
+          "venue_url": "https://dblp.org/db/conf/miccai/index.html"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "d19f0958ab70cf1b7c98f09f55071578b6db0b661d4ff53b387d24df726c6509",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Population-based multi-horizon machine-learning prognostication for prostate adenocarcinoma: 10-year competing-risk and race-stratified validation",
+    "doi": "10.64898/2026.11.24.26368666",
+    "authors": [
+      "Song J",
+      "Herrera-Caceres J",
+      "Raman JD",
+      "Chavarriaga Soto J"
+    ],
+    "publication_kind": "preprint",
+    "source": "medrxiv",
+    "year": "2026",
+    "publication_date": "2026-11-25",
+    "venue": "medRxiv (preprint)",
+    "kind": "main",
+    "links": {
+      "Paper": "https://doi.org/10.64898/2026.11.24.26368666"
+    },
+    "metadata": {
+      "Domain": [
+        "EHR and clinical prediction"
+      ],
+      "Focus": [
+        "Evaluation",
+        "Bias mechanisms"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Race and ethnicity"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "The study asks whether machine learning can jointly predict 1- to 10-year prostate cancer-specific, other-cause, and all-cause mortality, and whether excluding race and ethnicity improves model fairness in prostate adenocarcinoma prognostication.",
+      "It develops discrete-time competing-risk models with four machine-learning algorithms and spline regression, compares them with established risk tools, and audits discrimination and calibration by race and ethnicity with and without race and ethnicity predictors in a population-based retrospective cohort.",
+      "The models performed similarly to spline regression and showed good overall calibration, but excluding race and ethnicity left discrimination unchanged while worsening other-cause mortality calibration for Black, Asian or Pacific Islander, and Hispanic men, supporting race-stratified calibration auditing."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368666v1.full.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": "10.64898/2026.11.24.26368666"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "f0fca800873640afbf0abbd204be22ccf56b0a49cac7f3832998e24008e652c0",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "External Evaluation Reveals Reduced Performance of the PathFX Survival Model in 1018 Patients With Extremity Metastases.",
+    "doi": "10.1097/CORR.0000000000003955",
+    "pmid": "42171494",
+    "authors": [
+      "Tom M de Groot",
+      "Marcos R Gonzalez",
+      "Lotte R van der Linden",
+      "Iris Skornja",
+      "Olivier Q Groot",
+      "Joseph H Schwab",
+      "Job N Doornberg",
+      "Paul C Jutte",
+      "Santiago A Lozano-Calderón"
+    ],
+    "journal_title": "Clinical orthopaedics and related research",
+    "journal_issns": [
+      "1528-1132"
+    ],
+    "publication_kind": "journal-article",
+    "source": "pubmed",
+    "year": "2026",
+    "publication_date": "2026-05-22",
+    "venue": "Clinical orthopaedics and related research",
+    "kind": "main",
+    "links": {
+      "Paper": "https://pubmed.ncbi.nlm.nih.gov/42171494/"
+    },
+    "metadata": {
+      "Domain": [
+        "EHR and clinical prediction"
+      ],
+      "Focus": [
+        "Evaluation"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Race and ethnicity",
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "External validation is needed to determine whether the PathFX survival model remains accurate and fair for contemporary patients undergoing surgery for metastatic long-bone disease.",
+      "The authors retrospectively applied the publicly available PathFX calculator to routinely collected data from 1018 adults treated surgically for metastatic long-bone disease and assessed discrimination, calibration, Brier score, decision curves, and prespecified subgroup differences.",
+      "PathFX showed modest discrimination and systematic underestimation of survival, with generally worse short-term accuracy in patients who were not White, so the authors concluded it is inadequate for clinical decision-making without recalibration or redevelopment."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://doi.org/10.1097/CORR.0000000000003955",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "cas",
+          "edition": "2025",
+          "kind": "journal",
+          "title": "CLINICAL ORTHOPAEDICS AND RELATED RESEARCH",
+          "rank": 2,
+          "source_url": "https://huaxue.hebtu.edu.cn/a/2025/09/23/A5A5BBD96F6B4410B87B6D4C43BDFD63.html",
+          "source_document": "https://huaxue.hebtu.edu.cn/dynamic/download.jsp?id=9e222130fffe4b2889b220c168c727e6",
+          "source_row": 4114,
+          "pdf_page": null,
+          "venue_url": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "b8241a12d18d8a6c9cfe11d8cdb2d16558eab0a083d4c00bed7b998442dd8bae",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Conformal uncertainty quantification to evaluate predictive fairness of foundation AI model for skin lesion classes across patient demographics.",
+    "doi": "10.1007/s13755-025-00412-z",
+    "pmid": "41458068",
+    "authors": [
+      "Swarnava Bhattacharyya",
+      "Umapada Pal",
+      "Tapabrata Chakraborti"
+    ],
+    "journal_title": "Health information science and systems",
+    "journal_issns": [
+      "2047-2501"
+    ],
+    "publication_kind": "journal-article",
+    "source": "pubmed",
+    "year": "2025",
+    "publication_date": "2025-12-24",
+    "venue": "Health information science and systems",
+    "kind": "main",
+    "links": {
+      "Paper": "https://pubmed.ncbi.nlm.nih.gov/41458068/"
+    },
+    "metadata": {
+      "Domain": [
+        "Clinical photography"
+      ],
+      "Focus": [
+        "Evaluation",
+        "Mitigation",
+        "Bias mechanisms"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Age",
+        "Race and ethnicity",
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "This study addresses predictive transparency and demographic fairness evaluation for skin lesion classification with foundation-model embeddings on public benchmark datasets.",
+      "It applies conformal prediction to vision transformer foundation-model embeddings to quantify predictive uncertainty by sex, age, and ethnicity, with a dynamic F1-score-based sampler as a secondary class-imbalance mitigation step.",
+      "The authors report low calibration errors and interpret conformal set size and coverage as an individualized fairness and robustness signal for the foundation model."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://link.springer.com/content/pdf/10.1007/s13755-025-00412-z.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "cas",
+          "edition": "2025",
+          "kind": "journal",
+          "title": "Health Information Science and Systems",
+          "rank": 2,
+          "source_url": "https://huaxue.hebtu.edu.cn/a/2025/09/23/A5A5BBD96F6B4410B87B6D4C43BDFD63.html",
+          "source_document": "https://huaxue.hebtu.edu.cn/dynamic/download.jsp?id=9e222130fffe4b2889b220c168c727e6",
+          "source_row": 8005,
+          "pdf_page": null,
+          "venue_url": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "d6e3ac148cc304b06c9fe9c443ab85bc665b43aa96d12ac9febabac8e046735d",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Benchmarking electrocardiogram foundation and task-specific models for occlusive myocardial infarction detection and culprit vessel localisation",
+    "doi": "10.64898/2026.12.01.26368299",
+    "authors": [
+      "Ho, A. F. W.",
+      "Yeo, J. W.",
+      "Chen, S.",
+      "Huang, B.",
+      "Niu, C.",
+      "Loh, D. R.",
+      "Yeo, K. K.",
+      "Hausenloy, D.",
+      "Ong, M. E. H.",
+      "Keh, Y. S.",
+      "Ting, D. S. W.",
+      "Liu, N.",
+      "Jin, M.",
+      "Li, S. Z."
+    ],
+    "publication_kind": "preprint",
+    "source": "medrxiv",
+    "year": "2026",
+    "publication_date": "2026-12-02",
+    "venue": "medRxiv (preprint)",
+    "kind": "main",
+    "links": {
+      "Paper": "https://doi.org/10.64898/2026.12.01.26368299"
+    },
+    "metadata": {
+      "Domain": [
+        "Physiological signals"
+      ],
+      "Focus": [
+        "Benchmark",
+        "Evaluation",
+        "Bias mechanisms"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Age",
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "The study addresses detection of angiographically defined occlusive myocardial infarction and culprit vessel localisation from 12-lead electrocardiograms, where conventional ST-elevation criteria are insufficient.",
+      "It benchmarks 17 ECG foundation models and four task-specific models on a public dataset using five-fold patient-level cross-validation, a withheld same-centre test partition, linear probing and fine-tuning, plus calibration, label-efficiency, decision-curve and age/sex fairness analyses.",
+      "Fine-tuned ST-MEM reached mean cross-validation AUROC 0.920, but at validation-selected 95% sensitivity it produced 292 false-positive predictions per 1,000 ECGs, and fairness analysis found the lowest discrimination among men aged 65 years and older."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26368299v1.full.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": "10.64898/2026.12.01.26368299"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "25c04d60b3476d859658c4d393ad363281aaaf0319bab9a72a69cd7945d29dd4",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Evaluating algorithmic fairness in the performance of the AHA PREVENT equations versus pooled cohort equations among single-race and multiracial populations.",
+    "doi": "10.1016/j.ajpc.2026.101736",
+    "pmid": "42828276",
+    "authors": [
+      "Adrian Matias Bacong",
+      "Xiaowei Yan",
+      "Qiwen Huang",
+      "Hannah Husby",
+      "Jiang Li",
+      "Pragati Kenkare",
+      "Fatima Rodriguez",
+      "Latha Palaniappan"
+    ],
+    "journal_title": "American journal of preventive cardiology",
+    "journal_issns": [
+      "2666-6677"
+    ],
+    "publication_kind": "journal-article",
+    "source": "pubmed",
+    "year": "2026",
+    "publication_date": "2026-07-06",
+    "venue": "American journal of preventive cardiology",
+    "kind": "main",
+    "links": {
+      "Paper": "https://pubmed.ncbi.nlm.nih.gov/42828276/"
+    },
+    "metadata": {
+      "Domain": [
+        "EHR and clinical prediction"
+      ],
+      "Focus": [
+        "Evaluation"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Race and ethnicity"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "The study evaluates whether the AHA PREVENT ASCVD risk equation performs accurately and fairly across single-race and disaggregated multiracial primary care populations compared with the Pooled Cohort Equations.",
+      "It uses a retrospective electronic health record cohort of 298,276 patients aged 40 to 79 years in a California integrated health system and compares discrimination, calibration, Disparate Impact, Average Odds Difference, and Equal Opportunity Difference.",
+      "The AHA PREVENT ASCVD equation showed good discrimination and generally good calibration across most groups and was fairer than the Pooled Cohort Equations on all three fairness metrics in the reported analysis."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13632069/",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "eligible",
+      "reason_zh": "精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。",
+      "evidence": [
+        {
+          "source": "cas",
+          "edition": "2025",
+          "kind": "journal",
+          "title": "American Journal of Preventive Cardiology",
+          "rank": 2,
+          "source_url": "https://huaxue.hebtu.edu.cn/a/2025/09/23/A5A5BBD96F6B4410B87B6D4C43BDFD63.html",
+          "source_document": "https://huaxue.hebtu.edu.cn/dynamic/download.jsp?id=9e222130fffe4b2889b220c168c727e6",
+          "source_row": 1024,
+          "pdf_page": null,
+          "venue_url": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "4c6e4d45d8ce5ab0e081eb8074b2f80cd59c0b64448c323361f8fda5c3da8392",
+      "note": "",
+      "overrides_machine_screening": false
+    }
   }
 ]

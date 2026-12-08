@@ -4,7 +4,7 @@ A collection of research on **medical algorithm fairness**, covering medical ima
 
 [![Catalog validation](https://github.com/XuZikang/Awesome-MedIA-Fairness/actions/workflows/validate-catalog.yml/badge.svg)](https://github.com/XuZikang/Awesome-MedIA-Fairness/actions/workflows/validate-catalog.yml) [![Link health](https://github.com/XuZikang/Awesome-MedIA-Fairness/actions/workflows/check-links.yml/badge.svg)](https://github.com/XuZikang/Awesome-MedIA-Fairness/actions/workflows/check-links.yml)
 
-**165 papers** · Evaluation & mitigation · Human-reviewed additions
+**173 papers** · Evaluation & mitigation · Human-reviewed additions
 
 **Browse:** [Papers](#-papers) · [Taxonomy](#-taxonomy) · [Resources](#-datasets-benchmarks-and-toolkits) · [Weekly review](reports/review-latest.md) · [Contributing](#-contributing)
 
@@ -50,16 +50,48 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
 | Methodology | Papers | Latest records |
 |---|---:|---|
-| [Fairness Evaluation](#fairness-evaluation) | 105 | 2026-11-23 |
+| [Fairness Evaluation](#fairness-evaluation) | 111 | 2026-12-02 |
 | [Pre-processing](#unfairness-mitigation-pre-processing) | 20 | 2026-11-11 |
-| [In-processing](#unfairness-mitigation-in-processing) | 33 | 2026-11-18 |
+| [In-processing](#unfairness-mitigation-in-processing) | 35 | 2026-12-03 |
 | [Post-processing](#unfairness-mitigation-post-processing) | 7 | 2026-11-17 |
 
 ### Fairness Evaluation
 
 #### 2026
 
+##### 2026-12
+
+- (*medRxiv preprint'26*) **Benchmarking electrocardiogram foundation and task-specific models for occlusive myocardial infarction detection and culprit vessel localisation**
+
+  ![Physiological signals](assets/badges/domain-physiological-signals.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://doi.org/10.64898/2026.12.01.26368299)
+
+  **TLDR:** The study addresses detection of angiographically defined occlusive myocardial infarction and culprit vessel localisation from 12-lead electrocardiograms, where conventional ST-elevation criteria are insufficient. It benchmarks 17 ECG foundation models and four task-specific models on a public dataset using five-fold patient-level cross-validation, a withheld same-centre test partition, linear probing and fine-tuning, plus calibration, label-efficiency, decision-curve and age/sex fairness analyses. Fine-tuned ST-MEM reached mean cross-validation AUROC 0.920, but at validation-selected 95% sensitivity it produced 292 false-positive predictions per 1,000 ECGs, and fairness analysis found the lowest discrimination among men aged 65 years and older.
+
+  **Date:** 2026-12-02
+
 ##### 2026-11
+
+- (*medRxiv preprint'26*) **Population-based multi-horizon machine-learning prognostication for prostate adenocarcinoma: 10-year competing-risk and race-stratified validation**
+
+  ![EHR and clinical prediction](assets/badges/domain-ehr-and-clinical-prediction.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg)
+
+  [Paper](https://doi.org/10.64898/2026.11.24.26368666)
+
+  **TLDR:** The study asks whether machine learning can jointly predict 1- to 10-year prostate cancer-specific, other-cause, and all-cause mortality, and whether excluding race and ethnicity improves model fairness in prostate adenocarcinoma prognostication. It develops discrete-time competing-risk models with four machine-learning algorithms and spline regression, compares them with established risk tools, and audits discrimination and calibration by race and ethnicity with and without race and ethnicity predictors in a population-based retrospective cohort. The models performed similarly to spline regression and showed good overall calibration, but excluding race and ethnicity left discrimination unchanged while worsening other-cause mortality calibration for Black, Asian or Pacific Islander, and Hispanic men, supporting race-stratified calibration auditing.
+
+  **Date:** 2026-11-25
+
+- (*arXiv'26*) **Shortcut or Overlap? Separating Demographic Reliance from Genuine Biology in Medical Vision Foundation Models**
+
+  ![Fundus photography](assets/badges/domain-fundus-photography.svg) ![X-ray](assets/badges/domain-x-ray.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Theory and measurement](assets/badges/focus-theory-and-measurement.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://arxiv.org/abs/2611.38022) [Code](https://github.com/StellarDrift15/Retinal_Shortcuts)
+
+  **TLDR:** Medical vision foundation models can lower disease AUC after age and sex are erased, but this drop may reflect either a demographic shortcut or genuine biological overlap. The study introduces a matched erasure test that pairs diseased and healthy patients by age and sex, retrains and re-erases features, calibrates against shuffled demographics, and evaluates six foundation models on retinal photographs and chest radiographs. After age and sex matching, no measured erasure cost exceeded the test's 0.005 AUC resolution, so the audited cases are best interpreted as demographic shortcuts rather than demonstrated biological overlap.
+
+  **Date:** 2026-11-24
 
 - (*arXiv'26*) **Demographic Encoding is Not Exposure: Fairness and Privacy in Chest X-ray Foundation Models**
 
@@ -419,6 +451,28 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
   **Date:** 2026-07-07
 
+- (*American journal of preventive cardiology'26*) **Evaluating algorithmic fairness in the performance of the AHA PREVENT equations versus pooled cohort equations among single-race and multiracial populations.**
+
+  ![EHR and clinical prediction](assets/badges/domain-ehr-and-clinical-prediction.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg)
+
+  [Paper](https://pubmed.ncbi.nlm.nih.gov/42828276/)
+
+  **TLDR:** The study evaluates whether the AHA PREVENT ASCVD risk equation performs accurately and fairly across single-race and disaggregated multiracial primary care populations compared with the Pooled Cohort Equations. It uses a retrospective electronic health record cohort of 298,276 patients aged 40 to 79 years in a California integrated health system and compares discrimination, calibration, Disparate Impact, Average Odds Difference, and Equal Opportunity Difference. The AHA PREVENT ASCVD equation showed good discrimination and generally good calibration across most groups and was fairer than the Pooled Cohort Equations on all three fairness metrics in the reported analysis.
+
+  **Date:** 2026-07-06
+
+##### 2026-05
+
+- (*Clinical orthopaedics and related research'26*) **External Evaluation Reveals Reduced Performance of the PathFX Survival Model in 1018 Patients With Extremity Metastases.**
+
+  ![EHR and clinical prediction](assets/badges/domain-ehr-and-clinical-prediction.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://pubmed.ncbi.nlm.nih.gov/42171494/)
+
+  **TLDR:** External validation is needed to determine whether the PathFX survival model remains accurate and fair for contemporary patients undergoing surgery for metastatic long-bone disease. The authors retrospectively applied the publicly available PathFX calculator to routinely collected data from 1018 adults treated surgically for metastatic long-bone disease and assessed discrimination, calibration, Brier score, decision curves, and prespecified subgroup differences. PathFX showed modest discrimination and systematic underestimation of survival, with generally worse short-term accuracy in patients who were not White, so the authors concluded it is inadequate for clinical decision-making without recalibration or redevelopment.
+
+  **Date:** 2026-05-22
+
 ##### Month unverified
 
 - (*MICCAI'26*) **Benchmarking Foundation Models for Early Multi-retinopathy Detection at National Scale: Performance, Generalization, and Bias**
@@ -442,9 +496,19 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
   **Date:** 2026
 
 <details>
-<summary>2025 · 5 papers</summary>
+<summary>2025 · 6 papers</summary>
 
 #### 2025
+
+- (*Health information science and systems'25*) **Conformal uncertainty quantification to evaluate predictive fairness of foundation AI model for skin lesion classes across patient demographics.**
+
+  ![Clinical photography](assets/badges/domain-clinical-photography.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Age](assets/badges/attributes-age.svg) ![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://pubmed.ncbi.nlm.nih.gov/41458068/)
+
+  **TLDR:** This study addresses predictive transparency and demographic fairness evaluation for skin lesion classification with foundation-model embeddings on public benchmark datasets. It applies conformal prediction to vision transformer foundation-model embeddings to quantify predictive uncertainty by sex, age, and ethnicity, with a dynamic F1-score-based sampler as a secondary class-imbalance mitigation step. The authors report low calibration errors and interpret conformal set size and coverage as an individualized fairness and robustness signal for the foundation model.
+
+  **Date:** 2025-12-24
 
 - (*Scientific Reports'25*) **An investigation of race bias in deep learning-based segmentation of prostate MRI images**
 
@@ -1443,6 +1507,18 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
 #### 2026
 
+##### 2026-12
+
+- (*arXiv'26*) **Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models**
+
+  ![Fundus photography](assets/badges/domain-fundus-photography.svg) ![OCT](assets/badges/domain-oct.svg) ![Scanning laser ophthalmoscopy](assets/badges/domain-scanning-laser-ophthalmoscopy.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) ![Theory and measurement](assets/badges/focus-theory-and-measurement.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Age](assets/badges/attributes-age.svg) ![Intersectional](assets/badges/attributes-intersectional.svg)
+
+  [Paper](https://arxiv.org/abs/2612.05130)
+
+  **TLDR:** Vision-language glaucoma diagnosis can misread a physiologically large cup in a large optic disc as disease because a single population norm ignores disc-size-dependent cup-to-disc ratio baselines. The paper proposes Physio-MoE, which infers an image-derived disc-size phenotype and soft-gates phenotype-specific LoRA experts over a frozen vision-language backbone, adding normative deviation features and a healthy-only MMD loss, and evaluates it on three cohorts and three backbones. Reported results show higher AUC and lower demographic-parity difference than matched baselines in all nine configurations, and the true-positive-rate gap across eight Race × Gender × Age subgroups falls from 40.9% to 21.0%.
+
+  **Date:** 2026-12-03
+
 ##### 2026-11
 
 - (*Research Square preprint'26*) **FSD-Net: A Unified Skin-Tone-Aware Framework for Fair Skin Lesion Segmentation and Classification**
@@ -1548,6 +1624,16 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
   [Paper](https://papers.miccai.org/miccai-2026/0368-Paper3379.html)
 
   **TLDR:** Dermatology image classifiers can underperform on darker skin types, and concept bottleneck models add interpretability without explicit fairness safeguards. The paper proposes Fair Curriculum CBM, a four-phase in-training curriculum that sequences balanced sampling, demographic parity, equalized odds with adversarial debiasing, and performance-parity sampling while training all 23 concepts jointly. On SkinCon across six Fitzpatrick types, the authors report higher lowest-group F1 and smaller performance gaps than difficulty-based curriculum learning, with an overall F1 gain and no significant degradation on lighter types.
+
+  **Date:** 2026
+
+- (*MICCAI'26*) **Equity-Aware Self-supervised Multi-domain Connectome Representation Learning for Major Depressive Disorder Diagnosis**
+
+  ![MRI](assets/badges/domain-mri.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Mitigation](assets/badges/focus-mitigation.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://papers.miccai.org/miccai-2026/0352-Paper4867.html)
+
+  **TLDR:** The study addresses cross-site Major Depressive Disorder diagnosis from resting-state functional connectomes while reducing demographic subgroup disparities. It proposes RESOLVE, a self-supervised graph framework that learns time- and frequency-domain connectivity representations with topology-preserving reconstruction and Optimal Transport latent alignment before fine-tuning a diagnostic classifier. Experiments on REST-meta-MDD report a better balance between diagnostic performance and demographic subgroup disparities than the evaluated baseline methods.
 
   **Date:** 2026
 

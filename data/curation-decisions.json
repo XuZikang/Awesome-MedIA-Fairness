@@ -1235,13 +1235,13 @@
     "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
   },
   "p-5ca48dbd0d18fdc259a9": {
-    "decision": "reject",
-    "fingerprint": "374c5563dbe641b6200e3017563873f948ae24dacdde6e37e2d3e45fa3ba6be2",
-    "note": "原审核表 25，用户排除。",
-    "paper_version": "2132b2f242b0947420c780acf91445895b5aff7781a07fab2aa7cc0d32790e0b",
-    "content_version": "58a28478b30ee3bb98a6c69f79f33ee06e43fb1323dbecfc8652766285ec58e2",
+    "decision": "approve",
+    "fingerprint": "f0fca800873640afbf0abbd204be22ccf56b0a49cac7f3832998e24008e652c0",
+    "note": "",
+    "paper_version": "b6a5018f1d31fd513cd1209e199e4f9925b82c9713053ee9534c56efb7bcff8e",
+    "content_version": "a78a200e0702b19394a4e6e630848a68a27b3b3fab8a2ae1472adecac68617a2",
     "title": "Population-based multi-horizon machine-learning prognostication for prostate adenocarcinoma: 10-year competing-risk and race-stratified validation",
-    "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+    "source_review_sha256": "93288d9934b98b3edcc701943e3bda502f64490d3b10731798afb0e3e2ce3ff2"
   },
   "p-b450c1e3be8d7e77257b": {
     "decision": "reject",
@@ -1296,5 +1296,104 @@
     "content_version": "d2a2020211460050c2f1dc625e65fdc6a41726c37f38554b2bf480f7172a8848",
     "title": "Leveraging HCUP Data to Predict Preventable Admissions in Patients with Chronic Kidney Diseases",
     "source_review_sha256": "0827aa3517d47c4e007d4599991622dfa7b7cca42d0ba17f8dc07305c5578a4c"
+  },
+  "p-1605fb75b17fe1d8c75b": {
+    "decision": "approve",
+    "fingerprint": "e542ef216c9c35f17a89ebe4101506f376d4cad3b6177b524eb2518547424c62",
+    "note": "",
+    "paper_version": "45a0dd5d8775e9c4ebee682239d7eefe477c44302c0cb8a0ac5f6fa86729271f",
+    "content_version": "64929d85f07826fa47496cd3947edbe791de997dd5320b14da0255e84703414c",
+    "title": "Shortcut or Overlap? Separating Demographic Reliance from Genuine Biology in Medical Vision Foundation Models",
+    "source_review_sha256": "93288d9934b98b3edcc701943e3bda502f64490d3b10731798afb0e3e2ce3ff2"
+  },
+  "p-71ab3a3377982c7f2da2": {
+    "decision": "approve",
+    "fingerprint": "76132f132d29f8320c1ff1f74f02fd879d679e84a23b371ed3734ad4d366f22d",
+    "note": "",
+    "paper_version": "bab108be281fc373ce6bd376d0bcc62dd2e19654e329f372caf46da8c412988d",
+    "content_version": "31601f4537827d8978339db6626f13e9594153d49b6fbeb6eb7b1e5e13328925",
+    "title": "Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models",
+    "source_review_sha256": "93288d9934b98b3edcc701943e3bda502f64490d3b10731798afb0e3e2ce3ff2"
+  },
+  "p-8a2e3c69f02146c3f550": {
+    "decision": "approve",
+    "fingerprint": "7348bf3969dcf591c9cbae02b55b5f3dc33a7dd6d6e9eb78f9349b2d2fa4384b",
+    "note": "",
+    "paper_version": "e8f28b2a2750cb6cd7b772bb07b80fea72b513d76910f9d7b7ed13c1210723d6",
+    "content_version": "af2b7f8e632f5824edd9c66392d23dfd3128a9ae5b9703816be2ee2d71b6b5c6",
+    "title": "FairEnc: A Fair vision-language model with fair vision and text encoders for glaucoma detection.",
+    "source_review_sha256": "93288d9934b98b3edcc701943e3bda502f64490d3b10731798afb0e3e2ce3ff2"
+  },
+  "p-c04d10cbe8d546d4a78b": {
+    "decision": "approve",
+    "fingerprint": "d19f0958ab70cf1b7c98f09f55071578b6db0b661d4ff53b387d24df726c6509",
+    "note": "",
+    "paper_version": "29294b3df44cb920b9bf31997d83099f737916c5be94c9749e46a41b3489fcf3",
+    "content_version": "d7632e7b8f1a466cd28e9422c2417690b1afe134fcf313c8257e98ed58022eb4",
+    "title": "Equity-Aware Self-supervised Multi-domain Connectome Representation Learning for Major Depressive Disorder Diagnosis",
+    "source_review_sha256": "93288d9934b98b3edcc701943e3bda502f64490d3b10731798afb0e3e2ce3ff2"
+  },
+  "p-35131566396e8530a869": {
+    "decision": "approve",
+    "fingerprint": "b8241a12d18d8a6c9cfe11d8cdb2d16558eab0a083d4c00bed7b998442dd8bae",
+    "note": "",
+    "paper_version": "5260cbe7743d6b43deb384fbeda4a1675743a6d23f2060b3b0f95d39f7437ce8",
+    "content_version": "4fd910ff5fbfabfeb1a41734e97437ade5259c60f7471a5e1132603e001bfaee",
+    "title": "External Evaluation Reveals Reduced Performance of the PathFX Survival Model in 1018 Patients With Extremity Metastases.",
+    "source_review_sha256": "93288d9934b98b3edcc701943e3bda502f64490d3b10731798afb0e3e2ce3ff2"
+  },
+  "p-496389542d1f90ac8172": {
+    "decision": "approve",
+    "fingerprint": "2e335f831f7eae1e1cda925198a8899b75f5790c2fca07695e561edaac0a2310",
+    "note": "",
+    "paper_version": "0d49f80478844a8b9488cdb2e0958eef60380a31ea19ce2da838ea59dabc0daa",
+    "content_version": "c507f3b31477f292cda3736927a55d895dd8d8b102a44b4d0fd97d306e4e876b",
+    "title": "Sex-specific clinical history improves disease prediction while revealing context-dependent effects on fairness in multimorbid populations.",
+    "source_review_sha256": "93288d9934b98b3edcc701943e3bda502f64490d3b10731798afb0e3e2ce3ff2"
+  },
+  "p-69b61ef485d01d15abf2": {
+    "decision": "approve",
+    "fingerprint": "c1894dc39e7a837b91f47e2773d3d2976529944f6b7204fa9e536667f864f598",
+    "note": "",
+    "paper_version": "b5c404e9edd666040e8d2b02f151a5b9e95c161d08c699f8896144b97314c1b2",
+    "content_version": "fe5c03595ef65a447e07b9ca6b5236025ff0803ccd524bc605c59ccc257c8743",
+    "title": "Quantifying fairness of polygenic risk scores: modelling and analysis for cardiovascular risk prediction",
+    "source_review_sha256": "93288d9934b98b3edcc701943e3bda502f64490d3b10731798afb0e3e2ce3ff2"
+  },
+  "p-6b95c07b99b01631aede": {
+    "decision": "approve",
+    "fingerprint": "d6e3ac148cc304b06c9fe9c443ab85bc665b43aa96d12ac9febabac8e046735d",
+    "note": "",
+    "paper_version": "af4f6332519cacf6baf515ad7fd3adc1de803cc9b705ae6c002131333045a302",
+    "content_version": "f07e990a74147e1ee7e9093bc6aa05d242c26ca9944776a5765d3f19c667bd54",
+    "title": "Conformal uncertainty quantification to evaluate predictive fairness of foundation AI model for skin lesion classes across patient demographics.",
+    "source_review_sha256": "93288d9934b98b3edcc701943e3bda502f64490d3b10731798afb0e3e2ce3ff2"
+  },
+  "p-8bc663d2562c0d93629c": {
+    "decision": "approve",
+    "fingerprint": "00087b834b8812e53c433647a7e9fd2abe120834add7e364f580631a59d381ca",
+    "note": "",
+    "paper_version": "46ccc74a69935028c5bdf91e64f3334b4db6464c09ff6416431ed6c2cc52d919",
+    "content_version": "94e4186c4415c196e21da063d45afcb0716dfe99e2ee7ebcfda602af6be5763a",
+    "title": "Development and internal validation of a machine learning model for work-related sick leave in Brazilian workers with mental disorders.",
+    "source_review_sha256": "93288d9934b98b3edcc701943e3bda502f64490d3b10731798afb0e3e2ce3ff2"
+  },
+  "p-d9adc80981ad597b6565": {
+    "decision": "approve",
+    "fingerprint": "25c04d60b3476d859658c4d393ad363281aaaf0319bab9a72a69cd7945d29dd4",
+    "note": "",
+    "paper_version": "aab7bb67b34e0712eb83a0135ba6bb9f9b48defd6ac7a99e8f3cfa6e3857b88b",
+    "content_version": "6c860f5eaeaa9b549d274a2bda361ba29f3f97ed59fbd1d28bfefaf6595ac957",
+    "title": "Benchmarking electrocardiogram foundation and task-specific models for occlusive myocardial infarction detection and culprit vessel localisation",
+    "source_review_sha256": "93288d9934b98b3edcc701943e3bda502f64490d3b10731798afb0e3e2ce3ff2"
+  },
+  "p-45e51f22d54867f305e7": {
+    "decision": "approve",
+    "fingerprint": "4c6e4d45d8ce5ab0e081eb8074b2f80cd59c0b64448c323361f8fda5c3da8392",
+    "note": "",
+    "paper_version": "44015218097064fd18a42248be3930211d76c3047265d0764091a4d527d836b5",
+    "content_version": "5ba4574314221170ab5f609bdc03afed8f2dc7fb537d09e9271ee9829b451f88",
+    "title": "Evaluating algorithmic fairness in the performance of the AHA PREVENT equations versus pooled cohort equations among single-race and multiracial populations.",
+    "source_review_sha256": "93288d9934b98b3edcc701943e3bda502f64490d3b10731798afb0e3e2ce3ff2"
   }
 }
