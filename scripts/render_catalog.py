@@ -86,6 +86,7 @@ def main(root=None):
         '[![Catalog validation]('+REPO+'/actions/workflows/validate-catalog.yml/badge.svg)]('+REPO+'/actions/workflows/validate-catalog.yml) '+
         '[![Link health]('+REPO+'/actions/workflows/check-links.yml/badge.svg)]('+REPO+'/actions/workflows/check-links.yml)','',
         f"**{len(records)} papers** · Evaluation & mitigation · Human-reviewed additions",'',
+        '**[Explore the searchable research library →](https://xuzikang.github.io/Awesome-MedIA-Fairness/)** — filter by year, methodology, modality, research focus and protected attribute.','',
         '**Browse:** [Papers](#-papers) · [Taxonomy](#-taxonomy) · [Resources](#-datasets-benchmarks-and-toolkits) · [Weekly review](reports/review-latest.md) · [Contributing](#-contributing)','',
         '<details>','<summary>Scope and inclusion criteria</summary>','',
         'Studies must address algorithmic fairness, subgroup disparities, bias mechanisms, fairness measurement or mitigation in a medical task. Negative findings are eligible. Predicting a protected attribute does not by itself establish downstream discrimination. General fairness foundations are listed separately.','',

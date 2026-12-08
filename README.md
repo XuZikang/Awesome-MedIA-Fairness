@@ -6,6 +6,8 @@ A collection of research on **medical algorithm fairness**, covering medical ima
 
 **173 papers** · Evaluation & mitigation · Human-reviewed additions
 
+**[Explore the searchable research library →](https://xuzikang.github.io/Awesome-MedIA-Fairness/)** — filter by year, methodology, modality, research focus and protected attribute.
+
 **Browse:** [Papers](#-papers) · [Taxonomy](#-taxonomy) · [Resources](#-datasets-benchmarks-and-toolkits) · [Weekly review](reports/review-latest.md) · [Contributing](#-contributing)
 
 <details>

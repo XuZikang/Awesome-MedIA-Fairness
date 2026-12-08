@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore human-reviewed research on medical algorithm fairness. Filter by modality, methodology, year and protected attribute.">
+  <meta name="theme-color" content="#164b47">
+  <title>MedIA Fairness — Research Library</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#results">Skip to papers</a>
+<header class="topbar"><a class="brand" href="./"><span class="mark" aria-hidden="true">M<span>F</span></span> MedIA Fairness</a><nav aria-label="Project"><a href="https://github.com/XuZikang/Awesome-MedIA-Fairness">GitHub ↗</a><a href="https://github.com/XuZikang/Awesome-MedIA-Fairness/blob/main/reports/review-latest.md">Weekly review ↗</a></nav></header>
+<main>
+<section class="intro"><div><p class="eyebrow">THE RESEARCH LIBRARY</p><h1>A clearer view of<br>fairness in medical AI.</h1><p class="lede">Explore evaluation, bias mechanisms and mitigation across medical imaging, clinical prediction and foundation models.</p><p class="review-note"><span aria-hidden="true">●</span> Human-reviewed catalog · Evidence-grounded summaries</p></div><div class="stats" aria-label="Catalog overview"><div><strong id="total">—</strong><span>Papers curated</span></div><div><strong id="methods">4</strong><span>Methodology groups</span></div><div><strong id="code-total">—</strong><span>With verified code</span></div></div></section>
+<div class="workspace"><aside aria-label="Filter papers"><div class="filter-heading"><h2>Refine your reading</h2><button id="reset" type="button">Reset all</button></div><form id="filters"><label>Search<input id="q" type="search" placeholder="Title, author, topic…" autocomplete="off"></label><label>Methodology<select id="method"><option value="">All methodologies</option></select></label><label>Year<select id="year"><option value="">All years</option></select></label><label>Modality / clinical domain<select id="domain"><option value="">All modalities & domains</option></select></label><label>Research focus<select id="focus"><option value="">All research focuses</option></select></label><label>Protected attribute<select id="attribute"><option value="">All attributes</option></select></label><label>Article type<select id="kind"><option value="">All article types</option><option value="main">Original studies</option><option value="survey">Reviews & perspectives</option></select></label><label class="check"><input type="checkbox" id="code"> With verified code only</label></form><p class="aside-note">Classification follows the <a href="https://doi.org/10.1038/s41746-024-01276-5">2024 systematic review ↗</a>. Preprints retain their original venue labels.</p></aside>
+<section id="results" tabindex="-1" aria-label="Paper results"><div class="results-top"><div><p class="eyebrow">EXPLORE THE CATALOG</p><h2 id="count" role="status" aria-live="polite">Loading papers…</h2></div><label class="sort">Sort by<select id="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label></div><div id="active" class="active" aria-label="Active filters"></div><div id="papers"></div><div id="empty" hidden><h3>No papers match these filters.</h3><p>Try a broader search or reset the filters.</p><button id="empty-reset">Clear filters</button></div><nav class="pagination" aria-label="Results pages"><button id="previous">← Previous</button><span id="page-info"></span><button id="next">Next →</button></nav></section></div>
+<noscript><p>This searchable library requires JavaScript. <a href="https://github.com/XuZikang/Awesome-MedIA-Fairness#-papers">Read the full Markdown catalog instead.</a></p></noscript>
+</main><footer><span>Awesome-MedIA-Fairness · Curated by Zikang Xu</span><span><a href="https://github.com/XuZikang/Awesome-MedIA-Fairness/blob/main/docs/review-workflow.md">How papers are reviewed ↗</a> · Annotations CC BY 4.0</span></footer>
+</body></html>
