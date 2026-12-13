@@ -1,9 +1,9 @@
-# 预印本与正式版本追踪 · 2026-12-05
+# 预印本与正式版本追踪 · 2026-12-12
 
 身份关系与出版渠道检查不自动更改README、题名、日期或收录决定。
 仅凭同名或相同作者不会自动合并；有冲突的现存记录保留并送人工核实。
 
-本轮完成 20 次检查；失败 0 次；发现／确认正式身份 15 条；身份冲突 0 条。
+本轮完成 20 次检查；失败 0 次；发现／确认正式身份 6 条；身份冲突 0 条。
 
 ## p-004ba623cc2e6001aabe
 
@@ -34,6 +34,12 @@ Artificial Intelligence for sepsis prediction: A review of real-world clinical i
 A physiology- and measurement-informed framework for evaluating PPG features in cuffless blood pressure estimation.
 
 - [正式记录](https://doi.org/10.1088/1361-6579/aeb063)：A physiology- and measurement-informed framework for evaluating PPG features in cuffless blood pressure estimation；Physiological Measurement；own_registered_doi
+
+## p-00ce1e2a456305e59eec
+
+Precision Nutrition for Cardiometabolic Health in Hispanic and Latino Populations in the United States: A Narrative Review and Conceptual Framework.
+
+- [正式记录](https://doi.org/10.3390/nu18234060)：Precision Nutrition for Cardiometabolic Health in Hispanic and Latino Populations in the United States: A Narrative Review and Conceptual Framework；Nutrients；own_registered_doi
 
 ## p-014d28297e30dc61bb6f
 
@@ -155,6 +161,12 @@ Critical advances and translational bottlenecks of gut microbiota-gut-brain axis
 
 - [正式记录](https://doi.org/10.1016/j.jneuroim.2026.579117)：Critical advances and translational bottlenecks of gut microbiota-gut-brain axis targeted therapy for neurodegenerative and neurodevelopmental disorders；Journal of Neuroimmunology；own_registered_doi
 
+## p-07d1e5c977ea240d982a
+
+Trade-Offs in Cardiovascular Risk Prediction Using Race and Social Determinants of Health in US Adults: Findings From CARDIA.
+
+- [正式记录](https://doi.org/10.1161/circoutcomes.126.013704)：Trade-Offs in Cardiovascular Risk Prediction Using Race and Social Determinants of Health in US Adults: Findings From CARDIA；Circulation: Population Health and Outcomes；own_registered_doi
+
 ## p-07d6f477b05fbc1d175c
 
 Fourier Transform Infrared Spectroscopy in Cancer Diagnosis and Prognostication: Clinical Translation and Future Perspectives.
@@ -173,6 +185,12 @@ Bias recognition and mitigation strategies in artificial intelligence healthcare
 
 - [正式记录](https://doi.org/10.1038/s41746-025-01503-7)：Bias recognition and mitigation strategies in artificial intelligence healthcare applications；npj Digital Medicine；own_registered_doi
 
+## p-0a2d753bf759c72d7ba3
+
+Mapping artificial intelligence integration in objective structured clinical examinations: A scoping review.
+
+- [正式记录](https://doi.org/10.1080/0142159x.2026.2685794)：Mapping artificial intelligence integration in objective structured clinical examinations: A scoping review；Medical Teacher；own_registered_doi
+
 ## p-0a390b95349dfe653b38
 
 Reducing Demographic Bias in Medical Imaging Using Siamese Representation Learning.
@@ -184,6 +202,12 @@ Reducing Demographic Bias in Medical Imaging Using Siamese Representation Learni
 Algorithmic individual fairness and healthcare: a scoping review
 
 - [正式记录](https://doi.org/10.1093/jamiaopen/ooae149)：Algorithmic individual fairness and healthcare: a scoping review；JAMIA Open；registered_has_preprint
+
+## p-0a47d781b2ce739aa5bb
+
+Research progress in medical imaging technology: A narrative review.
+
+- [正式记录](https://doi.org/10.1097/md.0000000000051867)：Research progress in medical imaging technology: A narrative review；Medicine；own_registered_doi
 
 ## p-0a4faf77c877a91865b0
 
@@ -322,6 +346,12 @@ Associations between methodological quality and representation in clinical trial
 
 - [正式记录](https://doi.org/10.1177/09612033261499150)：Associations between methodological quality and representation in clinical trials of systemic lupus erythematosus therapies；Lupus；own_registered_doi
 
+## p-0fdee28663ca12a9cc71
+
+Evaluating skin tone representation in artificial intelligence: a systematic review.
+
+- [正式记录](https://doi.org/10.1016/j.jnma.2026.101147)：Evaluating skin tone representation in artificial intelligence: a systematic review；Journal of the National Medical Association；own_registered_doi
+
 ## p-0ff27465d98d66456a1b
 
 Digital transformation in intensive care: A risk-management framework for AI-enabled safety-critical infrastructure.
@@ -369,6 +399,12 @@ Comparing deep learning and classical regression approaches for predicting healt
 Navigating the cultural iceberg: Addressing algorithmic bias, hallucination, and semantic flattening in AI-assisted qualitative thematic analysis.
 
 - [正式记录](https://doi.org/10.1016/j.ajp.2026.105154)：Navigating the cultural iceberg: Addressing algorithmic bias, hallucination, and semantic flattening in AI-assisted qualitative thematic analysis；Asian Journal of Psychiatry；own_registered_doi
+
+## p-11b8ddf0f7728bda9b34
+
+Machine Learning Models for Biological Age Estimation From Routine Blood Biomarkers: Systematic Review and Quality Assessment.
+
+- [正式记录](https://doi.org/10.2196/107121)：Machine Learning Models for Biological Age Estimation From Routine Blood Biomarkers: Systematic Review and Quality Assessment；Journal of Medical Internet Research；own_registered_doi
 
 ## p-28764d10539b6fe0cf0c
 

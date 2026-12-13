@@ -1,6 +1,6 @@
-# 文献人工审核单 · 2026-12-05
+# 文献人工审核单 · 2026-12-12
 
-共 8 篇。
+共 7 篇。
 初筛推荐且渠道符合条件的候选，方法学优先。预印本单独标注。
 可按编号回复通过／排除／暂缓，也可填写审核决定与备注并保留编号、证据版本。通过后进入全文精读。
 [排除抽查](screening-exclusions.md) · [证据、渠道与已通过的待办](screening-pending.md)
@@ -21,22 +21,6 @@
 
 [初筛证据](https://europepmc.org/article/PPR/PPR1384401)
 
-## p-763e596269be25e1780a
-
-文章：[Design and validation of a responsible artificial intelligence-based system for the referral of diabetic retinopathy patients.](https://pubmed.ncbi.nlm.nih.gov/41399713/)
-
-审核决定：待审核
-审核备注：
-证据版本：ebf752b0b4b7f2db24d5f13a4d1d7300f73ccb53b69be12b65e1392009b91ccb
-
-渠道：CAS 2 区 · 类型：methodology · 证据：abstract
-
-提出RAIS-DR责任型AI糖尿病视网膜病变转诊系统，在1046例本地未见数据上与FDA批准的EyeArt对比，按患者和图像两种粒度评估可转诊DR与全因转诊，并报告人口学子群的Disparate Impact（0.984–1.031）与接近零的Equal Opportunity Difference。
-
-判断：摘要显示该工作在糖尿病视网膜病变转诊这一临床任务上构建并评估AI系统，明确以DI与EOD量化人口学子群间公平性，并给出实测对比结果，五项标准均有直接证据；子群属性未具体化，故阶段与标签待全文确认。
-
-[初筛证据](https://pubmed.ncbi.nlm.nih.gov/41399713/)
-
 ## p-facd73c0ce5076a25bcc
 
 文章：[Covariate-Stratified Model for Cuffless Blood Pressure Estimation.](https://pubmed.ncbi.nlm.nih.gov/43123742/)
@@ -53,22 +37,6 @@
 
 [初筛证据](https://pubmed.ncbi.nlm.nih.gov/43123742/)
 
-## p-83662fe47b880b9eab76
-
-文章：[Patient-wise evaluation of sleep-disorder classifiers on the CAP Sleep Database: a benchmark, record-wise inflation, and recording-system and age confounds](https://arxiv.org/abs/2611.39604)
-
-审核决定：待审核
-审核备注：
-证据版本：d4c91a0333a3b575d91a9d769efca51da42954f17a76fe7c36e9cd9906cf62d1
-
-渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：evaluation · 证据：abstract
-
-在CAP睡眠数据库上对睡眠障碍分类器进行患者级基准评测：改为患者级交叉验证后，四种已发表方法的平衡准确率从0.680-0.991骤降至0.177-0.415；并量化记录系统与年龄混杂被特征编码的程度（健康对照中识别记录系统的AUC由1.000降至0.852，未被消除）。
-
-判断：摘要同时给出睡眠障碍临床分类任务、被评估的分类器及四种再实现方法、记录系统与年龄混杂被编码的测量、以及患者级交叉验证的实证对比结果，五项标准均有直接证据；属基准与偏倚机制类评测，非纯综述。
-
-[初筛证据](https://arxiv.org/abs/2611.39604)
-
 ## p-1522800ab1700f04cf16
 
 文章：[Classification of Parkinson's Disease Status From Sustained-Vowel Acoustic Features: A Participant-Level Machine Learning Benchmark](https://www.medrxiv.org/content/10.64898/2026.07.22.26358742v2)
@@ -84,6 +52,22 @@
 判断：摘要明确给出医学任务（语音帕金森病分类）、被评估的机器学习模型、性别混杂/偏倚的公平性测量问题、按性别分层的分组分析，以及实际执行的参与者级经验评估（bootstrap、重复划分、性别分层与特征归因稳定性），五项证据齐备，属任务特异的公平性审计基准。
 
 [初筛证据](https://www.medrxiv.org/content/10.64898/2026.07.22.26358742v2)
+
+## p-83662fe47b880b9eab76
+
+文章：[Patient-wise evaluation of sleep-disorder classifiers on the CAP Sleep Database: a benchmark, record-wise inflation, and recording-system and age confounds](https://arxiv.org/abs/2611.39604)
+
+审核决定：待审核
+审核备注：
+证据版本：d4c91a0333a3b575d91a9d769efca51da42954f17a76fe7c36e9cd9906cf62d1
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：evaluation · 证据：abstract
+
+在CAP睡眠数据库上对睡眠障碍分类器进行患者级基准评测：改为患者级交叉验证后，四种已发表方法的平衡准确率从0.680-0.991骤降至0.177-0.415；并量化记录系统与年龄混杂被特征编码的程度（健康对照中识别记录系统的AUC由1.000降至0.852，未被消除）。
+
+判断：摘要同时给出睡眠障碍临床分类任务、被评估的分类器及四种再实现方法、记录系统与年龄混杂被编码的测量、以及患者级交叉验证的实证对比结果，五项标准均有直接证据；属基准与偏倚机制类评测，非纯综述。
+
+[初筛证据](https://arxiv.org/abs/2611.39604)
 
 ## p-847a116b4d481bdee963
 
