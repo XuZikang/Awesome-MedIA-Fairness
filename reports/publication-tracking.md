@@ -1,9 +1,15 @@
-# 预印本与正式版本追踪 · 2026-12-12
+# 预印本与正式版本追踪 · 2026-12-19
 
 身份关系与出版渠道检查不自动更改README、题名、日期或收录决定。
 仅凭同名或相同作者不会自动合并；有冲突的现存记录保留并送人工核实。
 
-本轮完成 20 次检查；失败 0 次；发现／确认正式身份 6 条；身份冲突 0 条。
+本轮完成 20 次检查；失败 0 次；发现／确认正式身份 8 条；身份冲突 0 条。
+
+## p-0006ed13350f5dbf2d3e
+
+Machine Learning vs Established Equations for Low-Density Lipoprotein Cholesterol Estimation From Routine Lipid Panels in the All of Us Research Program: Retrospective Agreement Study.
+
+- [正式记录](https://doi.org/10.2196/94812)：Machine Learning vs Established Equations for Low-Density Lipoprotein Cholesterol Estimation From Routine Lipid Panels in the All of Us Research Program: Retrospective Agreement Study；JMIR Formative Research；own_registered_doi
 
 ## p-004ba623cc2e6001aabe
 
@@ -101,6 +107,12 @@ Causal mediation analysis of contact with COVID-19 patients and burnout syndrome
 
 - [正式记录](https://doi.org/10.1080/20008066.2026.2692771)：Causal mediation analysis of contact with COVID-19 patients and burnout syndrome in physiotherapists in Japan: secondary analysis of a multicentre observational study；European Journal of Psychotraumatology；own_registered_doi
 
+## p-056cb592f7d4542ff473
+
+Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current State-of-the-Art, Challenges, and Perspectives.
+
+- [正式记录](https://doi.org/10.1002/mco2.71225)：Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current State‐of‐the‐Art, Challenges, and Perspectives；MedComm；own_registered_doi
+
 ## p-05c60193f5811117e901
 
 Hierarchical detection of neonatal brain pathologies using a two-stage deep learning framework from magnetic resonance imaging.
@@ -178,6 +190,12 @@ Fourier Transform Infrared Spectroscopy in Cancer Diagnosis and Prognostication:
 Atopic Dermatitis in the Era of Exposome and Artificial Intelligence.
 
 - [正式记录](https://doi.org/10.3390/ijms27209209)：Atopic Dermatitis in the Era of Exposome and Artificial Intelligence；International Journal of Molecular Sciences；own_registered_doi
+
+## p-0973c55f97edffab1848
+
+Risk factors for delayed hearing loss in preschool children and their association with malnutrition: A single-center retrospective cross-sectional study.
+
+- [正式记录](https://doi.org/10.1097/md.0000000000051678)：Risk factors for delayed hearing loss in preschool children and their association with malnutrition: A single-center retrospective cross-sectional study；Medicine；own_registered_doi
 
 ## p-09bfed64bef4c8072b37
 
@@ -406,12 +424,229 @@ Machine Learning Models for Biological Age Estimation From Routine Blood Biomark
 
 - [正式记录](https://doi.org/10.2196/107121)：Machine Learning Models for Biological Age Estimation From Routine Blood Biomarkers: Systematic Review and Quality Assessment；Journal of Medical Internet Research；own_registered_doi
 
+## p-11d98940325751de1c01
+
+Development and Internal Validation of a Prediction Model for Identifying Performance-Based High Fall Risk in Older Adults.
+
+- [正式记录](https://doi.org/10.3390/jcm15239400)：Development and Internal Validation of a Prediction Model for Identifying Performance-Based High Fall Risk in Older Adults；Journal of Clinical Medicine；own_registered_doi
+
+## p-123de5164235acbb085c
+
+Algorithmic fairness in artificial intelligence for medicine and healthcare
+
+- [正式记录](https://doi.org/10.1038/s41551-023-01056-8)：Algorithmic fairness in artificial intelligence for medicine and healthcare；Nature Biomedical Engineering；own_registered_doi
+
+## p-132322c26a06978f2b1f
+
+Febrile infection in VesicoUreteral Reflux (FeVUR) study: a protocol for a multicentre retrospective observational study for risk stratification with machine learning.
+
+- [正式记录](https://doi.org/10.1136/bmjopen-2026-127158)：Febrile infection in VesicoUreteral Reflux (FeVUR) study: a protocol for a multicentre retrospective observational study for risk stratification with machine learning；BMJ Open；own_registered_doi
+
+## p-1346d065a32670a53db3
+
+Critical Validation of Deep Learning-Based Cervical Vertebral Fracture Detection on Computed Tomography Localizer Radiographs.
+
+- [正式记录](https://doi.org/10.1007/s10278-026-02464-3)：Critical Validation of Deep Learning-Based Cervical Vertebral Fracture Detection on Computed Tomography Localizer Radiographs；Journal of Imaging Informatics in Medicine；own_registered_doi
+
+## p-13cc881c6ffbf754dbd7
+
+Implications of Image-Level Duplication in Public Glaucoma Datasets.
+
+- [正式记录](https://doi.org/10.1001/jamaophthalmol.2026.5155)：Implications of Image-Level Duplication in Public Glaucoma Datasets；JAMA Ophthalmology；own_registered_doi
+
+## p-1423f020303a662753a5
+
+Direct Effects Multiplicative Inference (DEMI): causal prediction from pairwise clinical relationships, applied to antidepressant response.
+
+- [正式记录](https://doi.org/10.1016/j.jbi.2026.105111)：Direct Effects Multiplicative Inference (DEMI): causal prediction from pairwise clinical relationships, applied to antidepressant response；Journal of Biomedical Informatics；own_registered_doi
+
+## p-146fd2d3e9607bbd9129
+
+Wearable-Derived Data for Patient Frailty: Extending Hospital Frailty Risk Score While Confronting Bias and Inequities.
+
+- [正式记录](https://doi.org/10.1007/s11606-026-10576-3)：Wearable-Derived Data for Patient Frailty: Extending Hospital Frailty Risk Score While Confronting Bias and Inequities；Journal of General Internal Medicine；own_registered_doi
+
+## p-14b73715b28090b96d0e
+
+Sex-specific serum metabolomic signatures of chronic kidney failure: a machine learning and interaction analysis based on the UK biobank.
+
+- [正式记录](https://doi.org/10.1007/s11255-026-05430-8)：Sex-specific serum metabolomic signatures of chronic kidney failure: a machine learning and interaction analysis based on the UK biobank；International Urology and Nephrology；own_registered_doi
+
+## p-14c7041ec2e0883c9d7c
+
+Documented patient consent for ambient video monitoring technologies in an academic hospital: a cross-sectional analysis of consent outcomes and demographic differences.
+
+- [正式记录](https://doi.org/10.3389/fdgth.2026.1969218)：Documented patient consent for ambient video monitoring technologies in an academic hospital: a cross-sectional analysis of consent outcomes and demographic differences；Frontiers in Digital Health；own_registered_doi
+
+## p-1522c791ce29178823c2
+
+Cultivating "Everyone as a Caregiver": the five-education flower model for narrative medicine in general education.
+
+- [正式记录](https://doi.org/10.1186/s13010-026-00241-2)：Cultivating “Everyone as a Caregiver”: the five-education flower model for narrative medicine in general education；Philosophy, Ethics, and Humanities in Medicine；own_registered_doi
+
+## p-1552776d1c218b2994e3
+
+AI in clinical diagnostics in dermatology: applications, validation, and real-world use cases.
+
+- [正式记录](https://doi.org/10.1016/j.lpm.2026.104373)：AI in clinical diagnostics in dermatology: applications, validation, and real-world use cases；La Presse Médicale；own_registered_doi
+
+## p-1582a8a2e3798f9bf7f2
+
+Radiology No-Show Calculator: A Social Determinants of Health-Enriched Machine Learning Prediction Model With Financial Analysis.
+
+- [正式记录](https://doi.org/10.1016/j.jacr.2026.08.015)：Radiology No-Show Calculator: A Social Determinants of Health-Enriched Machine Learning Prediction Model With Financial Analysis；Journal of the American College of Radiology；own_registered_doi
+
+## p-15a334f18c388567da43
+
+Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis.
+
+- [正式记录](https://doi.org/10.1038/s41746-026-03516-2)：Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis；npj Digital Medicine；own_registered_doi
+
+## p-15ed546d8e15d79fd402
+
+Longitudinal pre-diagnostic blood samples predict osteoporosis risk.
+
+- [正式记录](https://doi.org/10.1016/j.isci.2026.117737)：Longitudinal pre-diagnostic blood samples predict osteoporosis risk；iScience；own_registered_doi
+
+## p-1600f1860252ff72fe72
+
+Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study.
+
+- [正式记录](https://doi.org/10.2196/109752)：Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study；JMIR Medical Education；registered_has_preprint
+
+## p-1607ccec012a87a0fdca
+
+Precision Lipid Management in the Era of Biotechnology and Artificial Intelligence: From Gene Editing to Smart Drug Delivery.
+
+- [正式记录](https://doi.org/10.1007/s43441-026-01033-8)：Precision Lipid Management in the Era of Biotechnology and Artificial Intelligence: From Gene Editing to Smart Drug Delivery；Therapeutic Innovation &amp; Regulatory Science；own_registered_doi
+
+## p-162dd03fb98c83e40172
+
+Causal effect of injury mechanism on clinical features and hospitalization costs: A double/debiased machine learning study of road traffic injuries versus falls.
+
+- [正式记录](https://doi.org/10.1016/j.injury.2026.113984)：Causal effect of injury mechanism on clinical features and hospitalization costs: A double/debiased machine learning study of road traffic injuries versus falls；Injury；own_registered_doi
+
+## p-166c065da3ef3c7b57fc
+
+ELLME: Small language models for Portuguese medical reasoning with expanded benchmarks and alignment optimization.
+
+- [正式记录](https://doi.org/10.1016/j.artmed.2026.103599)：ELLME: Small language models for Portuguese medical reasoning with expanded benchmarks and alignment optimization；Artificial Intelligence in Medicine；own_registered_doi
+
+## p-16890eb2aab853c92cfe
+
+Association of an AI-Assisted Previsit Platform with Outpatient Workflow Efficiency and Patient Experience in a Retrospective Cohort Study.
+
+- [正式记录](https://doi.org/10.3390/healthcare14234200)：Association of an AI-Assisted Previsit Platform with Outpatient Workflow Efficiency and Patient Experience in a Retrospective Cohort Study；Healthcare；own_registered_doi
+
+## p-16a19831d470b47bef65
+
+The early diagnostic value of emergency laboratory indicators in patients with acute compartment syndrome after tibiofibular fractures.
+
+- [正式记录](https://doi.org/10.1007/s00264-026-07061-1)：The early diagnostic value of emergency laboratory indicators in patients with acute compartment syndrome after tibiofibular fractures；International Orthopaedics；own_registered_doi
+
+## p-16d932da8047442b4c63
+
+Worldwide survey on artificial intelligence in occupational therapy.
+
+- [正式记录](https://doi.org/10.1177/10519815261469529)：Worldwide survey on artificial intelligence in occupational therapy；WORK: A Journal of Prevention, Assessment &amp; Rehabilitation；own_registered_doi
+
+## p-1708037807608329e541
+
+GLM7 and mortality in US adults aged 20-65 years: Decomposition of the embedded age term and a data-driven check in NHANES 1999-2014.
+
+- [正式记录](https://doi.org/10.1016/j.prp.2026.156784)：GLM7 and mortality in US adults aged 20–65 years: Decomposition of the embedded age term and a data-driven check in NHANES 1999–2014；Pathology - Research and Practice；own_registered_doi
+
+## p-171787f0269c1c87c800
+
+Multi-omics data integration in bioinformatics: methods, applications, and the path toward biological reasoning.
+
+- [正式记录](https://doi.org/10.1007/s10142-026-02107-4)：Multi-omics data integration in bioinformatics: methods, applications, and the path toward biological reasoning；Functional &amp; Integrative Genomics；own_registered_doi
+
+## p-18613bdef279689d630e
+
+Eight Hallmarks for Governing Artificial Intelligence in Medical Affairs: A Structured Pathway for Responsible AI Adoption.
+
+- [正式记录](https://doi.org/10.1007/s40290-026-00644-8)：Eight Hallmarks for Governing Artificial Intelligence in Medical Affairs: A Structured Pathway for Responsible AI Adoption；Pharmaceutical Medicine；own_registered_doi
+
+## p-189371b813dc53a1b7e1
+
+Debiasing skin lesion datasets and models? Not so fast
+
+- [正式记录](https://doi.org/10.1109/cvprw50498.2020.00378)：Debiasing Skin Lesion Datasets and Models? Not So Fast；；own_registered_doi
+
+## p-18c55d52c86dda3044c3
+
+Connecting risk prediction to intervention: evidence from a randomized trial testing patient navigation and education to improve postpartum outcomes.
+
+- [正式记录](https://doi.org/10.1016/j.ajogmf.2026.102108)：Connecting risk prediction to intervention: evidence from a randomized trial testing patient navigation and education to improve postpartum outcomes；American Journal of Obstetrics &amp; Gynecology MFM；own_registered_doi
+
+## p-18ce35d12bab00fa42b5
+
+Neurotechnology in Low-Resource Settings: Affordable Innovations in Diagnosis and Rehabilitation.
+
+- [正式记录](https://doi.org/10.2196/92978)：Neurotechnology in Low-Resource Settings: Affordable Innovations in Diagnosis and Rehabilitation；JMIR Neurotechnology；own_registered_doi
+
+## p-1a1fd9e1c9b840dc0638
+
+Re-imagining Algorithmic Fairness in India and Beyond
+
+- [正式记录](https://doi.org/10.1145/3442188.3445896)：Re-imagining Algorithmic Fairness in India and Beyond；；own_registered_doi
+
+## p-1ad3b23f83f9a206709a
+
+Connectivity-constrained progression of tau pathology in humans: A structured evidence synthesis of neuroimaging studies.
+
+- [正式记录](https://doi.org/10.1007/s00259-026-08338-8)：Connectivity-constrained progression of tau pathology in humans: A structured evidence synthesis of neuroimaging studies；European Journal of Nuclear Medicine and Molecular Imaging；own_registered_doi
+
+## p-1bc548328902f33c5221
+
+MRI-based dental maturity in newborns reflects prenatal exposures and predicts timing of primary tooth eruption.
+
+- [正式记录](https://doi.org/10.1073/pnas.2618120123)：MRI-based dental maturity in newborns reflects prenatal exposures and predicts timing of primary tooth eruption；Proceedings of the National Academy of Sciences；own_registered_doi
+
+## p-1beaf1891b7a6ca1fd20
+
+Tutorial: guidance on the use of large language models for medical research.
+
+- [正式记录](https://doi.org/10.1038/s41596-026-01408-z)：Tutorial: guidance on the use of large language models for medical research；Nature Protocols；own_registered_doi
+
+## p-1c1285d9426edfde24ba
+
+Telehome-Based Palliative Care in Nursing Practice: An Integrative Review of Care Delivery, Caregiver Involvement and Service Coordination.
+
+- [正式记录](https://doi.org/10.1111/jocn.70429)：Telehome‐Based Palliative Care in Nursing Practice: An Integrative Review of Care Delivery, Caregiver Involvement and Service Coordination；Journal of Clinical Nursing；own_registered_doi
+
+## p-1c33cfcefa0b476c4d43
+
+From mentoring to co-creation: research visions for trustworthy data \&amp; AI pipelines from the ADBIS 2025 doctoral consortium school
+
+- 待核实：Title-search counterpart is unconfirmed; verify primary publication identity before merging or applying its rank
+- [待核实的可能正式版本](https://doi.org/10.2298/csis260228058c)：From mentoring to co-creation: research visions for trustworthy data &amp; AI pipelines from the ADBIS 2025 doctoral consortium school；不自动合并
+
+## p-1c8e9394dd2219d89f6b
+
+Development and internal validation of a prognostic meta-model for overall survival after radical cystectomy for bladder cancer: An advance toward individualized postoperative risk stratification and clinical decision-making.
+
+- [正式记录](https://doi.org/10.1016/j.urolonc.2026.11.006)：Development and internal validation of a prognostic meta-model for overall survival after radical cystectomy for bladder cancer: An advance toward individualized postoperative risk stratification and clinical decision-making；Urologic Oncology: Seminars and Original Investigations；own_registered_doi
+
+## p-1cf7f8e7a97808d0cb3c
+
+Anatomic Classifications and Functional Outcomes in Preaxial Polydactyly of the Hand.
+
+- [正式记录](https://doi.org/10.1097/bpo.0000000000003445)：Anatomic Classifications and Functional Outcomes in Preaxial Polydactyly of the Hand；Journal of Pediatric Orthopaedics；own_registered_doi
+
 ## p-28764d10539b6fe0cf0c
 
 Rényi fair information bottleneck for image classification
 
 - 待核实：Title-search counterpart is unconfirmed; verify primary publication identity before merging or applying its rank
 - [待核实的可能正式版本](https://doi.org/10.1109/cwit55308.2022.9817669)：Rényi Fair Information Bottleneck for Image Classification；不自动合并
+
+## p-3e675685c1b829a4d21a
+
+Implementing AI in Psychiatric Clinical Services: A Risk-Stratified Path from Efficiency to Clinical Benefit
+
+- 待核实：Same title but no shared verified identifier; requires manual publication-identity reconciliation
 
 ## p-3efb42cffdfe3c8f1c57
 
@@ -438,6 +673,18 @@ FairMedFM: Fairness Benchmarking for Medical Imaging Foundation Models
 
 - 待核实：Title-search counterpart is unconfirmed; verify primary publication identity before merging or applying its rank
 - [待核实的可能正式版本](https://doi.org/10.52202/079017-3535)：FairMedFM: Fairness Benchmarking for Medical Imaging Foundation Models；不自动合并
+
+## p-7bd9e5d41f066de515c9
+
+Do Clinical Prediction Models Know What They Don’t Know? Calibration, Selective Prediction, and Subgroup Reliability for ICU Mortality
+
+- 待核实：Same title but no shared verified identifier; requires manual publication-identity reconciliation
+
+## p-7c93264159a8db732f22
+
+An Ontology Extension for Reproducible Workflow Energy and Carbon Accounting
+
+- [正式记录](https://doi.org/10.1145/3861040.3862571)：An Ontology Extension for Reproducible Workflow Energy and Carbon Accounting；；explicit_arxiv_doi_and_corroborated_metadata
 
 ## p-b143509919ce169e332c
 
