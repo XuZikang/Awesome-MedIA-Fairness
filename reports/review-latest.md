@@ -1,6 +1,6 @@
 # 文献人工审核单 · 2026-12-26
 
-共 26 篇。
+共 32 篇。
 初筛推荐且渠道符合条件的候选，方法学优先。预印本单独标注。
 可按编号回复通过／排除／暂缓，也可填写审核决定与备注并保留编号、证据版本。通过后进入全文精读。
 [排除抽查](screening-exclusions.md) · [证据、渠道与已通过的待办](screening-pending.md)
@@ -181,6 +181,22 @@
 
 [初筛证据](https://europepmc.org/article/MED/43241646)
 
+## p-6edcca7f896ef73b933f
+
+文章：[Is Latin American brain anatomy "normal"? Construction and evaluation of a Chilean brain template](https://www.medrxiv.org/content/10.64898/2026.11.15.26368168v1)
+
+审核决定：待审核
+审核备注：
+证据版本：1734a3d661edd243eca8076f8a36301d9533c88e58ecfbeed55849ebac7768d9
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：methodology · 证据：abstract
+
+该研究构建了智利人群脑MRI解剖模板CL76（76名健康志愿者，0.55T T1加权成像），并与加拿大、印度、中国、韩国模板比较尺寸与比例，发现测试人群配准到CL76的形变显著更低，表明模板具有人群特异性，可用于减少单一MNI模板对他国人群分析的偏倚。
+
+判断：摘要明确提出单一加拿大模板会对其他人群分析引入偏倚，并构建、实证评估了本地人群模板这一数据层面缓解手段；文中给出明确人群分组（智利对比加拿大、印度、中国、韩国）及形变统计比较（p等于0.010），五项证据均有依据，属人群代表性偏倚的原创方法学/资源工作。
+
+[初筛证据](https://www.medrxiv.org/content/10.64898/2026.11.15.26368168v1)
+
 ## p-69b61ef485d01d15abf2
 
 文章：[Quantifying fairness of polygenic risk scores: modelling and analysis for cardiovascular risk prediction](https://www.medrxiv.org/content/10.1101/2025.09.18.25336069v2)
@@ -325,6 +341,22 @@
 
 [初筛证据](https://www.medrxiv.org/content/10.64898/2026.12.15.26370578v1)
 
+## p-5d412620c5844799faea
+
+文章：[Cross-Institutional Validation of Type 2 Diabetes Risk Models: Evaluating Local Feature Attribution Stability and Demographic Subgroup Calibration Across Two Clinical Cohorts](https://www.medrxiv.org/content/10.64898/2026.12.18.26370920v1)
+
+审核决定：待审核
+审核备注：
+证据版本：c17375377ab44227a89095d1bd98ceb11f1530ff266223977bc4fb5ad7db23c2
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：evaluation · 证据：abstract
+
+在两个独立成人队列（N=2,768）中跨机构验证2型糖尿病风险预测模型，用RBO审计局部TreeSHAP解释稳定性，并按年龄与BMI分层开展最小支持门槛＋配对bootstrap的亚组校准评估；无监督CORAL将严重分布偏移下的亚组ECE降低68.4%–78.1%。
+
+判断：摘要明确给出医学任务（T2DM筛查预测模型）、被评估的多种树集成与逻辑回归算法、明确的亚组校准公平性问题、按年龄与WHO BMI分层的分组定义，以及跨机构外部验证与配对bootstrap统计检验的实证评估，五项标准均有直接证据，属原创多队列公平性/校准审计研究（含缓解干预）。
+
+[初筛证据](https://www.medrxiv.org/content/10.64898/2026.12.18.26370920v1)
+
 ## p-847a116b4d481bdee963
 
 文章：[Patient-Culpability Framing and Counterfactual Stability in Open-Weight LLM Neurotrauma Decisions: A Five-Model Audit](https://europepmc.org/article/PPR/PPR1383506)
@@ -404,6 +436,70 @@
 判断：摘要明确给出医疗机构决策任务、被评估的偏置AI建议、种族公平问题、黑白两组及随机实验的量化结果（OR=1.23，CI），满足五项标准；属任务特定的公平性实证评估，非综述或泛泛提及。
 
 [初筛证据](https://europepmc.org/article/PPR/PPR1385781)
+
+## p-a604b406485c915ee207
+
+文章：[Machine Learning to Assess Stimulant Therapy Risk for Stimulant Use Disorder.](https://europepmc.org/article/MED/43186166)
+
+审核决定：待审核
+审核备注：
+证据版本：15042b98774e3285732d8507a0e571e1660676e496b4b22853d1bb492531282d
+
+渠道：CAS 2 区 · 类型：evaluation · 证据：abstract
+
+利用TriNetX电子病历纳入361004名启动兴奋剂治疗的成人，用随机森林、神经网络、梯度提升和弹性网预测兴奋剂使用障碍风险，AUROC大于0.9，并按性别与种族/族裔分层评估性能偏倚。
+
+判断：摘要明确给出临床任务（兴奋剂治疗中StUD风险预测）、机器学习模型构建、按性别与种族/族裔的公平性分层分析及361004例的实测结果，五项证据标准均有直接依据。
+
+[初筛证据](https://europepmc.org/article/MED/43186166)
+
+## p-79ee704c380a3242315c
+
+文章：[Evaluating four consumer artificial intelligence chatbots on smartphone dermatology images: diagnostic accuracy, the contribution of clinical context, and skin-tone equity](https://europepmc.org/article/PPR/PPR1365867)
+
+审核决定：待审核
+审核备注：
+证据版本：3a30568071ea2474e94f206ac0d6ce2a81f17955f5184f0c27b11bf581bf4d4f
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：evaluation · 证据：abstract
+
+评估四款消费级AI聊天机器人（Grok、Gemini、GPT、Claude）对3005例SCIN智能手机皮肤科图像的诊断准确性，比较单图、多图、图文和纯文本输入条件，并分析Fitzpatrick肤色差异；发现模型准确性分层、临床背景增益有限，深色皮肤存在显著差异。
+
+判断：针对皮肤科诊断任务，实证评估四款AI聊天机器人的诊断准确性与Fitzpatrick肤色公平性，报告了肤色组间差异及统计检验，满足五项标准。
+
+[初筛证据](https://europepmc.org/article/PPR/PPR1365867)
+
+## p-12526c1b6245f09566df
+
+文章：[Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity](https://arxiv.org/abs/2612.34436)
+
+审核决定：待审核
+审核备注：
+证据版本：64b6564782da3c7efd039f289077d54a8331ae343373de28e74a3e9b7319e959
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：evaluation · 证据：abstract
+
+该研究评估GPT-4.1基于新西兰interRAI结构化老年照护评估生成临床摘要的质量、安全性与公平性，比较原始数据、Codebook富化及RAG三种数据准备方式，并检验摘要是否因毛利人与欧洲裔患者族裔而异，采用自动误差分析、PDQI-9、语义相似度与专家临床复核。
+
+判断：摘要明确报告了针对老年照护LLM摘要的族裔公平性评估，含族裔分层设计、自动与专家评测及实证结果，满足五项标准；虽未发现系统性族裔偏差，仍属原创任务特异性公平性审计。
+
+[初筛证据](https://arxiv.org/abs/2612.34436)
+
+## p-dfd76ee4553e36909d88
+
+文章：[Predicting PANSS symptoms in schizophrenia spectrum disorders using speech only: an international, multi-centre, computational secondary analysis across multiple languages.](https://pubmed.ncbi.nlm.nih.gov/42991136/)
+
+审核决定：待审核
+审核备注：
+证据版本：cebb4d02e52ddd901b1059e14a0ad5c7a35e891a381500232e14c7381e493121
+
+渠道：CAS 1 区 · 类型：evaluation · 证据：abstract
+
+该研究汇总10个国际中心453名精神分裂症谱系障碍患者的语音，比较16种算法预测8项PANSS症状，并对年龄、性别、教育程度和症状严重度进行偏倚检查，未发现年龄、性别或教育偏倚（男性N4准确率略低）。
+
+判断：基于多中心语音数据评估精神分裂症症状预测模型，并明确对年龄、性别、教育程度和症状严重度开展偏倚检查，符合医学算法公平性评估类研究的纳入条件。
+
+[初筛证据](https://pubmed.ncbi.nlm.nih.gov/42991136/)
 
 ## p-6c2d4e6ce2f485ff83ff
 

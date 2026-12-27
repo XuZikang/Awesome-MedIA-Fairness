@@ -156,6 +156,20 @@
 
 [初筛证据](https://europepmc.org/article/MED/43165999)
 
+## Cross-Institutional Validation of Type 2 Diabetes Risk Models: Evaluating Local Feature Attribution Stability and Demographic Subgroup Calibration Across Two Clinical Cohorts
+
+摘要明确给出医学任务（T2DM筛查预测模型）、被评估的多种树集成与逻辑回归算法、明确的亚组校准公平性问题、按年龄与WHO BMI分层的分组定义，以及跨机构外部验证与配对bootstrap统计检验的实证评估，五项标准均有直接证据，属原创多队列公平性/校准审计研究（含缓解干预）。
+
+证据层级：abstract
+
+- algorithm：we evaluated random forest, XGBoost, histogram-based gradient boosting, and class-weighted logistic regression
+- evaluation：unsupervised CORAL reduced subgroup ECE by 68.4% to 78.1% (p &lt; 0.001 via paired bootstrap)
+- fairness：exhibited severe subgroup probability miscalibration under distribution shift
+- groups：subgroup equity across age (&lt;30, 30-49, &gt;=50 years) and World Health Organization body mass index
+- medical：Clinical prediction models for type 2 diabetes mellitus (T2DM) screening
+
+[初筛证据](https://www.medrxiv.org/content/10.64898/2026.12.18.26370920v1)
+
 ## Patient-wise evaluation of sleep-disorder classifiers on the CAP Sleep Database: a benchmark, record-wise inflation, and recording-system and age confounds
 
 摘要同时给出睡眠障碍临床分类任务、被评估的分类器及四种再实现方法、记录系统与年龄混杂被编码的测量、以及患者级交叉验证的实证对比结果，五项标准均有直接证据；属基准与偏倚机制类评测，非纯综述。
@@ -365,3 +379,73 @@
 - medical：Breast cancer remains the most frequently diagnosed cancer among women worldwide
 
 [初筛证据](https://europepmc.org/article/PPR/PPR1361567)
+
+## Machine Learning to Assess Stimulant Therapy Risk for Stimulant Use Disorder.
+
+摘要明确给出临床任务（兴奋剂治疗中StUD风险预测）、机器学习模型构建、按性别与种族/族裔的公平性分层分析及361004例的实测结果，五项证据标准均有直接依据。
+
+证据层级：abstract
+
+- algorithm：Random forest (RF), neural networks (NN), gradient boosting, and elastic net regression were applied
+- evaluation：The study comprised 361,004 adults, including 15,373 (4.3%) diagnosed with subsequent StUD.
+- fairness：Stratified analyses by gender and race/ethnicity showed no evidence of performance bias, supporting model fairness.
+- groups：by gender and race/ethnicity showed no evidence of performance bias
+- medical：applied to predict StUD risk using 55 demographic, clinical, and health care utilization predictors
+
+[初筛证据](https://europepmc.org/article/MED/43186166)
+
+## Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity
+
+摘要明确报告了针对老年照护LLM摘要的族裔公平性评估，含族裔分层设计、自动与专家评测及实证结果，满足五项标准；虽未发现系统性族裔偏差，仍属原创任务特异性公平性审计。
+
+证据层级：abstract
+
+- algorithm：we generated 560 summaries across Home Care (HC) and Long-Term Care Facility (LTCF) settings
+- evaluation：Evaluation combined automated error analysis, a modified PDQI-9 instrument, semantic similarity, and expert clinical review.
+- fairness：whether summaries differ by patient ethnicity
+- groups：equal Māori and European representation
+- medical：interRAI assessments are mandated for all publicly funded home and residential aged care in New Zealand
+
+[初筛证据](https://arxiv.org/abs/2612.34436)
+
+## Is Latin American brain anatomy "normal"? Construction and evaluation of a Chilean brain template
+
+摘要明确提出单一加拿大模板会对其他人群分析引入偏倚，并构建、实证评估了本地人群模板这一数据层面缓解手段；文中给出明确人群分组（智利对比加拿大、印度、中国、韩国）及形变统计比较（p等于0.010），五项证据均有依据，属人群代表性偏倚的原创方法学/资源工作。
+
+证据层级：abstract
+
+- algorithm：Images were preprocessed and iteratively registered via rigid and non-linear steps to generate a Chilean template
+- evaluation：Deformation of a test population onto CL76 was significantly lower (p = 0.010)
+- fairness：the use of a unique Canadian template may introduce biases in analyses for other populations
+- groups：dimensional comparisons with Canadian, Indian, Chinese, and Korean templates
+- medical：construct a brain template that accurately represents our local population in Chile
+
+[初筛证据](https://www.medrxiv.org/content/10.64898/2026.11.15.26368168v1)
+
+## Evaluating four consumer artificial intelligence chatbots on smartphone dermatology images: diagnostic accuracy, the contribution of clinical context, and skin-tone equity
+
+针对皮肤科诊断任务，实证评估四款AI聊天机器人的诊断准确性与Fitzpatrick肤色公平性，报告了肤色组间差异及统计检验，满足五项标准。
+
+证据层级：abstract
+
+- algorithm：GPT-5.4-Pro, Claude-Opus-4.6, Gemini-3.1-Pro and Grok-4.20-Reasoning were evaluated
+- evaluation：evaluated on 3,005 cases from the crowdsourced Skin Condition Image Network (SCIN) dataset
+- fairness：For top-1 accuracy, Fitzpatrick skin tone disparity was significant only for Grok
+- groups：56.0% light versus 45.1% dark skin
+- medical：consumer artificial intelligence (AI) chatbots seeking dermatological diagnoses
+
+[初筛证据](https://europepmc.org/article/PPR/PPR1365867)
+
+## Predicting PANSS symptoms in schizophrenia spectrum disorders using speech only: an international, multi-centre, computational secondary analysis across multiple languages.
+
+基于多中心语音数据评估精神分裂症症状预测模型，并明确对年龄、性别、教育程度和症状严重度开展偏倚检查，符合医学算法公平性评估类研究的纳入条件。
+
+证据层级：abstract
+
+- algorithm：we compared 16 algorithms in separate item-specific models
+- evaluation：We found no bias by age, sex, or education, aside from reduced N4 accuracy in males
+- fairness：Best model per item underwent bias checks for age, sex, education, and symptom severity.
+- groups：bias checks for age, sex, education, and symptom severity
+- medical：compiled data from 453 patients with schizophrenia spectrum disorders
+
+[初筛证据](https://pubmed.ncbi.nlm.nih.gov/42991136/)

@@ -3,7 +3,7 @@
 身份关系与出版渠道检查不自动更改README、题名、日期或收录决定。
 仅凭同名或相同作者不会自动合并；有冲突的现存记录保留并送人工核实。
 
-本轮完成 16 次检查；失败 4 次；发现／确认正式身份 5 条；身份冲突 0 条。
+本轮完成 17 次检查；失败 3 次；发现／确认正式身份 11 条；身份冲突 0 条。
 
 ## p-0006ed13350f5dbf2d3e
 
@@ -664,6 +664,74 @@ Development and internal validation of a prognostic meta-model for overall survi
 Anatomic Classifications and Functional Outcomes in Preaxial Polydactyly of the Hand.
 
 - [正式记录](https://doi.org/10.1097/bpo.0000000000003445)：Anatomic Classifications and Functional Outcomes in Preaxial Polydactyly of the Hand；Journal of Pediatric Orthopaedics；own_registered_doi
+
+## p-1d71107a129cd2dec607
+
+Impact of radiotherapy on survival in patients with locally advanced hepatocellular carcinoma: a study based on the SEER Database.
+
+- [正式记录](https://doi.org/10.21037/tcr-2026-2285)：Impact of radiotherapy on survival in patients with locally advanced hepatocellular carcinoma: a study based on the SEER Database；Translational Cancer Research；own_registered_doi
+
+## p-1de4b4c47fd32c7cf15f
+
+Five-year risk of cardiovascular events in women with history of pregnancy complicated by fetal growth restriction.
+
+- [正式记录](https://doi.org/10.1002/uog.70387)：Five‐year risk of cardiovascular events in women with history of pregnancy complicated by fetal growth restriction；Ultrasound in Obstetrics &amp; Gynecology；own_registered_doi
+
+## p-1e7d50a645f4a3f54c29
+
+Amino acid-based formula and &lt;i&gt;Clostridioides difficile&lt;/i&gt;-associated disease in infants: concerns regarding causal interpretation.
+
+- [正式记录](https://doi.org/10.1080/19490976.2026.2761714)：Amino acid-based formula and
+                    <i>Clostridioides difficile</i>
+                    -associated disease in infants: concerns regarding causal interpretation；Gut Microbes；own_registered_doi
+
+## p-1f518fcb9c579e3639fe
+
+Age, tumor size, and therapy timing are associated with survival in primary spinal Ewing sarcoma: a nationwide analysis.
+
+- [正式记录](https://doi.org/10.1007/s00586-026-10329-0)：Age, tumor size, and therapy timing are associated with survival in primary spinal Ewing sarcoma: a nationwide analysis；European Spine Journal；own_registered_doi
+
+## p-1f618f05d69f648f9408
+
+Closing the AI Lifecycle Loop: Operational Infrastructure for Continuous Post-Market Monitoring of Clinical AI.
+
+- [正式记录](https://doi.org/10.1007/s10916-026-02496-w)：Closing the AI Lifecycle Loop: Operational Infrastructure for Continuous Post-Market Monitoring of Clinical AI；Journal of Medical Systems；own_registered_doi
+
+## p-1f719bc172ff6ac3b1d8
+
+Etiology and Anatomical Level of Lower-Limb Amputations in Two Iranian Referral Hospitals: A Retrospective Record-Based Study.
+
+- [正式记录](https://doi.org/10.3390/healthcare14203518)：Etiology and Anatomical Level of Lower-Limb Amputations in Two Iranian Referral Hospitals: A Retrospective Record-Based Study；Healthcare；own_registered_doi
+
+## p-20186b7c14eae290755e
+
+Modality-Dependent Instability of ITA in Dermatology AI Fairness Audits: Implications for Universal Skin Classification.
+
+- [正式记录](https://doi.org/10.5826/dpc.16s1a7740)：Modality-Dependent Instability of ITA in Dermatology AI Fairness Audits: Implications for Universal Skin Classification；Dermatology Practical &amp; Conceptual；own_registered_doi
+
+## p-2031306022f0d4c2dabd
+
+Under-treatment and survival in older women with breast cancer: a nationwide age-stratified cohort study.
+
+- [正式记录](https://doi.org/10.1007/s10549-026-08137-7)：Under-treatment and survival in older women with breast cancer: a nationwide age-stratified cohort study；Breast Cancer Research and Treatment；own_registered_doi
+
+## p-2076a6e307f6e08acb19
+
+A preregistered simulation study provided evidence on the appropriate use of data-driven variable selection in descriptive multivariable regression modeling.
+
+- [正式记录](https://doi.org/10.1016/j.jclinepi.2026.112423)：A preregistered simulation study provided evidence on the appropriate use of data-driven variable selection in descriptive multivariable regression modeling；Journal of Clinical Epidemiology；own_registered_doi
+
+## p-20c649edf76f8540d39d
+
+Somatic dysfunction characterization following acute cerebrovascular disease: the SOMADC-AC study.
+
+- [正式记录](https://doi.org/10.1515/jom-2025-0239)：Somatic dysfunction characterization following acute cerebrovascular disease: the SOMADC-AC study；Journal of Osteopathic Medicine；own_registered_doi
+
+## p-21164ed1e0ca1f42a460
+
+Knowledge, attitudes, and practices toward artificial intelligence in pharmacy education and practice among pharmacy students and faculty in Bangladesh: a cross-sectional study.
+
+- [正式记录](https://doi.org/10.1016/j.dialog.2026.100365)：Knowledge, attitudes, and practices toward artificial intelligence in pharmacy education and practice among pharmacy students and faculty in Bangladesh: a cross-sectional study；Dialogues in Health；own_registered_doi
 
 ## p-28764d10539b6fe0cf0c
 
