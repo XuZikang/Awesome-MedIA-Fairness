@@ -1,9 +1,9 @@
-# 预印本与正式版本追踪 · 2026-12-19
+# 预印本与正式版本追踪 · 2026-12-26
 
 身份关系与出版渠道检查不自动更改README、题名、日期或收录决定。
 仅凭同名或相同作者不会自动合并；有冲突的现存记录保留并送人工核实。
 
-本轮完成 20 次检查；失败 0 次；发现／确认正式身份 8 条；身份冲突 0 条。
+本轮完成 16 次检查；失败 4 次；发现／确认正式身份 5 条；身份冲突 0 条。
 
 ## p-0006ed13350f5dbf2d3e
 
@@ -77,6 +77,12 @@ Artificial Intelligence in Bioengineering: Innovations, Challenges, and Future D
 
 - [正式记录](https://doi.org/10.3390/bioengineering13101204)：Artificial Intelligence in Bioengineering: Innovations, Challenges, and Future Directions: A Narrative Review；Bioengineering；own_registered_doi
 
+## p-039a137941917a230f3d
+
+Bayesian generative models can flag performance loss and bias in medical imaging.
+
+- [正式记录](https://doi.org/10.1016/j.media.2026.104441)：Bayesian generative models can flag performance loss and bias in medical imaging；Medical Image Analysis；own_registered_doi
+
 ## p-03c4871fffd64213d701
 
 Role of Telemedicine in Congenital Heart Disease Care Models in Low- and Middle-Income Countries: A Scientific Statement From the American Heart Association.
@@ -113,6 +119,12 @@ Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current 
 
 - [正式记录](https://doi.org/10.1002/mco2.71225)：Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current State‐of‐the‐Art, Challenges, and Perspectives；MedComm；own_registered_doi
 
+## p-05b52312156cc6f07825
+
+Clinical accessibility of mental health factors and barriers to use of cardiovascular disease risk prediction models: A cross-sectional survey of primary care providers in Canada.
+
+- [正式记录](https://doi.org/10.1016/j.jpsychores.2026.113079)：Clinical accessibility of mental health factors and barriers to use of cardiovascular disease risk prediction models: A cross-sectional survey of primary care providers in Canada；Journal of Psychosomatic Research；own_registered_doi
+
 ## p-05c60193f5811117e901
 
 Hierarchical detection of neonatal brain pathologies using a two-stage deep learning framework from magnetic resonance imaging.
@@ -124,6 +136,12 @@ Hierarchical detection of neonatal brain pathologies using a two-stage deep lear
 Improving model fairness in image-based computer-aided diagnosis
 
 - [正式记录](https://doi.org/10.1038/s41467-023-41974-4)：Improving model fairness in image-based computer-aided diagnosis；Nature Communications；own_registered_doi
+
+## p-05e463bc2b6c0f0c9473
+
+Trends and Disparities in Telehealth Use for Mental Health Treatment Among US Adults From 2022 to 2024 Using Nationally Representative Data: Repeated Cross-Sectional Study.
+
+- [正式记录](https://doi.org/10.2196/107029)：Trends and Disparities in Telehealth Use for Mental Health Treatment Among US Adults From 2022 to 2024 Using Nationally Representative Data: Repeated Cross-Sectional Study；Journal of Medical Internet Research；own_registered_doi
 
 ## p-05e72ddbef6dd2eb2f0f
 
@@ -348,6 +366,12 @@ Algorithmic Bias from the Perspectives of Healthcare Professionals
 - 待核实：Title-search counterpart is unconfirmed; verify primary publication identity before merging or applying its rank
 - [待核实的可能正式版本](https://doi.org/10.5220/0013076500003911)：Algorithmic Bias from the Perspectives of Healthcare Professionals；不自动合并
 
+## p-0f173a63ab48ea187b3c
+
+Diversity, Equity, and Inclusion in Nursing AI Research: Importance of AI Research Lifecycle Application.
+
+- [正式记录](https://doi.org/10.1016/j.anr.2026.100700)：Diversity, Equity, and Inclusion in Nursing AI Research: Importance of AI Research Lifecycle Application；Asian Nursing Research；own_registered_doi
+
 ## p-0f29043f64118c8a4f09
 
 Fluorescence Encoding-Enabled Multiplexed Droplet Digital Recombinase Polymerase Amplification-CRISPR/Cas12a Assay for Rapid Screening of Lower Respiratory Tract Infection-Associated Bacterial Pathogens.
@@ -489,6 +513,12 @@ Cultivating "Everyone as a Caregiver": the five-education flower model for narra
 AI in clinical diagnostics in dermatology: applications, validation, and real-world use cases.
 
 - [正式记录](https://doi.org/10.1016/j.lpm.2026.104373)：AI in clinical diagnostics in dermatology: applications, validation, and real-world use cases；La Presse Médicale；own_registered_doi
+
+## p-156fd437df0eb40753a8
+
+Reassessing chronotherapy evidence in immuno-oncology: a systematic review and critical appraisal of time-of-day studies.
+
+- [正式记录](https://doi.org/10.1016/j.esmoop.2026.108957)：Reassessing chronotherapy evidence in immuno-oncology: a systematic review and critical appraisal of time-of-day studies；ESMO Open；own_registered_doi
 
 ## p-1582a8a2e3798f9bf7f2
 
@@ -689,6 +719,12 @@ An Ontology Extension for Reproducible Workflow Energy and Carbon Accounting
 ## p-b143509919ce169e332c
 
 Diagnosing source-nested label confounding in pooled biological data.
+
+- 待核实：Same title but no shared verified identifier; requires manual publication-identity reconciliation
+
+## p-c98e93da83055eb0a324
+
+Statistical and computational methods for youth mental health: protocol for a scoping review of validation, equity and racial safety
 
 - 待核实：Same title but no shared verified identifier; requires manual publication-identity reconciliation
 

@@ -4,13 +4,13 @@
 
 ## Stratified Fairness in Skilled Nursing Facility Risk Prediction
 
-摘要明确给出具体临床任务（SNF患者恶化风险预测）、被评估的已训练模型、明确公平性问题（平等机会/召回）、受保护属性（性别、种族、ADI）以及在部署数据与留出测试集上实施的经验性审计，五项标准均有直接证据；属于针对具体任务的原创公平性审计（含阴性结果），可纳入。
+摘要明确给出临床风险预测（SNF恶化预测）任务、被审计的AI模型、显式公平性问题（跨性别/种族/ADI的召回率机会均等认证）、定义的受保护属性亚组，以及在部署与留出数据上实施的实证审计测量，五项标准均有原文证据；属于任务特异性公平性审计（阴性结果），符合纳入范围。
 
 证据层级：abstract
 
-- algorithm：We develop a fairness audit that evaluates each trained model on its live deployment data
-- evaluation：we also test each model on held-out data available immediately after training
-- fairness：statistical fairness framework to certify equal opportunity (recall) across gender, race, and Area Deprivation Index (ADI)
+- algorithm：a fairness audit that evaluates each trained model on its live deployment data
+- evaluation：no subgroup is flagged unfair, and recall disparities cluster near zero
+- fairness：certify equal opportunity (recall) across gender, race, and Area Deprivation Index (ADI)
 - groups：across gender, race, and Area Deprivation Index (ADI)
 - medical：clinical risk prediction models that steer early clinical intervention
 
@@ -100,6 +100,34 @@
 
 [初筛证据](https://europepmc.org/article/MED/43171961)
 
+## Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning
+
+摘要明确涉及医学诊断任务（青光眼、心脏扩大检测）、被评估的算法（LoRA微调的视觉-语言模型）、显式算法公平性问题（子组准确率差距）、定义的敏感属性分组（族裔、种族）以及实证实验结果，五项标准均有直接证据。属于面向医学任务的原创性预处理/训练阶段公平性缓解方法贡献。
+
+证据层级：abstract
+
+- algorithm：incorporates multiple fairness objectives through Low-Rank Adaptation (LoRA)
+- evaluation：Experiments on glaucoma detection across ethnicity groups and cardiomegaly detection across race groups
+- fairness：Fair-LoRA reduces subgroup accuracy gaps while updating less than 0.5% of model parameters
+- groups：glaucoma detection across ethnicity groups and cardiomegaly detection across race groups
+- medical：glaucoma detection across ethnicity groups and cardiomegaly detection across race groups
+
+[初筛证据](https://arxiv.org/abs/2612.29898)
+
+## MedBiasBench: Medical Question Benchmark for LLM Bias Estimation
+
+摘要明确给出临床任务、LLM算法评估、社会人口偏置问题、六类受保护/社会属性以及专家标注与基准实验，五项标准均满足，故建议纳入；属于基准与评估类方法学贡献。
+
+证据层级：abstract
+
+- algorithm：We frame bias detection as three-way classification and benchmark automated detectors
+- evaluation：Two clinical experts labeled five responses per prompt from four LLMs as biased, unbiased or inconclusive
+- fairness：medical benchmark for automatically estimating demographic and social bias in LLMs
+- groups：six bias categories (including gender, age, race, disability, occupation, and other)
+- medical：comprising 261 clinical prompts written by experts across six bias categories
+
+[初筛证据](https://arxiv.org/abs/2612.32087)
+
 ## Classification of Parkinson's Disease Status From Sustained-Vowel Acoustic Features: A Participant-Level Machine Learning Benchmark
 
 摘要明确给出医学任务（语音帕金森病分类）、被评估的机器学习模型、性别混杂/偏倚的公平性测量问题、按性别分层的分组分析，以及实际执行的参与者级经验评估（bootstrap、重复划分、性别分层与特征归因稳定性），五项证据齐备，属任务特异的公平性审计基准。
@@ -144,13 +172,13 @@
 
 ## Concordance Between Self-Reported and Electronic Health Record-Documented Smoking History for Lung Cancer Screening Eligibility
 
-具备明确临床任务(肺癌筛查资格)、可识别为基于EHR文档的规则式资格分类、显式的种族公平性/不一致性问题、定义的亚组(年龄、性别、种族)以及已实施的实证测量(kappa、Bland-Altman、logistic回归aOR)，揭示数据来源不一致这一偏倚机制；但算法属性需在全文中确认。
+摘要明确评估肺癌筛查包年资格算法在不同数据源间的一致性，并按种族等亚组报告一致性和不一致资格风险，属于针对具体临床任务的算法公平性审计；五条标准均有摘要原文支持。
 
 证据层级：abstract
 
 - algorithm：Pack-year eligibility classification differed substantially by data source
-- evaluation：Concordance was assessed using Spearman correlation, Bland-Altman, Cohen's kappa, and McNemar's test at the 20 pack-year threshold.
-- fairness：Concordance varied by race, with kappa 0.28 among Black participants versus 0.63 among White participants
+- evaluation：Of 997 adults, 753 (75.5%) had self-reported and EHR pack-year data.
+- fairness：Concordance varied by race, with kappa 0.28 among Black participants versus 0.63 among White participants.
 - groups：Subgroups included age, gender, and race.
 - medical：adults assessed for lung cancer screening (LCS) eligibility
 
@@ -212,6 +240,20 @@
 
 [初筛证据](https://europepmc.org/article/MED/43165304)
 
+## Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models
+
+摘要明确给出医学影像（眼底照片、胸片）基础模型上的算法公平干预（擦除年龄/性别特征），提出新的公平性测量/评估检验，定义年龄与性别分组并报告实证AUC结果，五项标准均有直接证据。
+
+证据层级：abstract
+
+- algorithm：Across six foundation models on retinal photographs and chest radiographs
+- evaluation：after age and sex matching no cost exceeds the test's resolution of 0.005 AUC
+- fairness：Removing age and sex from a medical foundation model's features is a standard fairness intervention
+- groups：pairs diseased and healthy patients of the same age and sex
+- medical：as glaucoma and aging both change the optic disc
+
+[初筛证据](https://arxiv.org/abs/2612.41059)
+
 ## Patient-Culpability Framing and Counterfactual Stability in Open-Weight LLM Neurotrauma Decisions: A Five-Model Audit
 
 摘要明确以TBI手术建议为临床任务，审计5个开源LLM在患者过错框架下的反事实稳定性，并比较去偏与指南提示；含21,600次输出和翻转分析，满足五项标准。
@@ -225,6 +267,34 @@
 - medical：Twenty-four traumatic brain injury vignettes
 
 [初筛证据](https://europepmc.org/article/PPR/PPR1383506)
+
+## Skin Disease Prediction and Classification using Deep Learning: A Comparative Study of Four Convolutional Neural Networks and a Hybrid Image–Metadata Model on the HAM10000 Dataset
+
+摘要明确报告了皮肤镜分类任务中对70岁及以上患者亚组的准确率差异，构成具体的算法公平性测量，五项标准均有直接证据；但公平性分析较简略，需全文确认。
+
+证据层级：abstract
+
+- algorithm：I compare four convolutional neural network architectures
+- evaluation：Accuracy was lowest for patients aged 70 and over on both image-only models.
+- fairness：I also checked fairness and uncertainty.
+- groups：patients aged 70 and over
+- medical：classify dermatoscopic images into seven lesion types
+
+[初筛证据](https://europepmc.org/article/PPR/PPR1402581)
+
+## Bayesian generative models can flag performance loss and bias in medical imaging.
+
+摘要明确给出医学任务（皮肤科临床影像与皮肤病理）、被评估算法（VAE 不确定性评分）、公平性问题（标记代表性不足偏差与种族偏差）、受保护属性（种族、中心来源）及实证比较评估，五项标准均有直接证据；属于面向医学影像公平性的原创测量方法与评估设计。
+
+证据层级：abstract
+
+- algorithm：We propose SLUG: a new epistemic uncertainty score for VAEs
+- evaluation：We compare our method against five baselines spanning a range of posterior approximations
+- fairness：reliably flags underrepresentation bias, where the encoder variance and MC-dropout fail
+- groups：detection of racial bias in clinical skin image datasets and center bias in dermatopathological datasets
+- medical：its real-world utility for dermatological tasks by enabling the detection of racial bias
+
+[初筛证据](https://europepmc.org/article/MED/43241646)
 
 ## Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals
 
@@ -267,3 +337,31 @@
 - medical：Out-of-hospital cardiac arrest (OHCA) is a leading cause of death.
 
 [初筛证据](https://www.medrxiv.org/content/10.64898/2026.11.30.26369301v1)
+
+## The impact of induced emotions on AI-assisted decision making about mental health emergencies: a human-computer interactions experiment
+
+摘要明确给出医疗机构决策任务、被评估的偏置AI建议、种族公平问题、黑白两组及随机实验的量化结果（OR=1.23，CI），满足五项标准；属任务特定的公平性实证评估，非综述或泛泛提及。
+
+证据层级：abstract
+
+- algorithm：AI recommendations were biased against Black-depicted relative to White-depicted individuals
+- evaluation：participants were 23% more likely to deploy police for Black-depicted relative to White-depicted individuals (OR = 1.23, 95% CI \[1.06, 1.43\], p = .005)
+- fairness：biased AI recommendations produced inequitable outcomes regardless of emotional state
+- groups：Black-depicted relative to White-depicted individuals
+- medical：individuals experiencing mental health emergencies and decided between deploying police or medical assistance
+
+[初筛证据](https://europepmc.org/article/PPR/PPR1385781)
+
+## Advancing Equitable and Trustworthy AI in Breast Cancer Detection Through Interpretable Deep Learning
+
+摘要以乳腺X线摄影乳腺癌检测为具体任务，评估CNN/ViT深度学习模型，明确提出跨种族、年龄和乳腺密度的公平性问题，并以PRISMA系统综述50项研究作为综合证据；其“推理偏差”概念和IoU/熵/KS热图指标框架构成针对该任务的实质性公平性分析，符合综述的纳入条件。
+
+证据层级：abstract
+
+- algorithm：Deep learning (DL) methods — particularly Convolutional Neural Networks (CNNs) and Vision Transformers (ViTs)
+- evaluation：synthesize evidence from 50 peer-reviewed studies retrieved across seven databases
+- fairness：fairness and equity across demographically diverse patient populations
+- groups：Black women, elderly patients, and those with high breast density
+- medical：Breast cancer remains the most frequently diagnosed cancer among women worldwide
+
+[初筛证据](https://europepmc.org/article/PPR/PPR1361567)

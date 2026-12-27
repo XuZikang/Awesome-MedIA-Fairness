@@ -1,397 +1,358 @@
-# 文献候选七日汇总 · 2026-12-13—2026-12-19
+# 文献候选七日汇总 · 2026-12-20—2026-12-26
 
 主题为规则建议或机器分析结果；候选不等同于正式收录。
 
 ## Bias Mechanisms and Measurement
 
-- [Trade-Offs in Cardiovascular Risk Prediction Using Race and Social Determinants of Health in US Adults: Findings From CARDIA.](https://europepmc.org/article/MED/43146467) · 建议纳入，待审核 · `p-07d1e5c977ea240d982a`
-  基于CARDIA黑人/白人队列，比较含种族、以社会决定因素替代种族、二者均排除的三类心血管风险模型，评估区分度、校准、组间分类与错误率、7.5%阈值再分类及净获益；结果显示无种族模型总体公平性指标改善，但Black人群假阳性上升或漏诊增加。
 - [Stratified Fairness in Skilled Nursing Facility Risk Prediction](https://www.medrxiv.org/content/10.64898/2026.12.11.26369455v1) · 建议纳入，待审核 · `p-0abdc4d1cad06ce3734f`
-  该研究对养老护理机构（SNF）临床风险预测模型开展公平性审计，基于Cherian & Candes统计公平框架在实时部署数据与留出测试集上检验性别、种族和区域剥夺指数（ADI）分组的平等机会（召回率），并主张按住院类型分层审计。结果显示无亚组被判定为不公平，召回差异接近零，并提供源代码。
-- [CLARA-CF: Clinically Localised, Attention-Guided, and Representation Anchored Counterfactuals for Medical Imaging](https://arxiv.org/abs/2612.08418) · 建议纳入，待审核 · `p-2fe9f4db0fccfbd27809`
-  提出 CLARA-CF 反事实生成框架，结合 patch 级预测、空间引导与真实目标类样例的表征锚定，在胸片（CheXpert/Rad-DINO）与皮肤镜（ISIC2019/PanDerm）生成临床局部化的反事实；并通过性别、年龄等受保护属性干预与子群差异配对反事实响应，暴露单看子群指标难以发现的模型敏感性。
-- [Quantifying fairness of polygenic risk scores: modelling and analysis for cardiovascular risk prediction](https://www.medrxiv.org/content/10.1101/2025.09.18.25336069v2) · 建议纳入，待审核 · `p-69b61ef485d01d15abf2`
-  在UK Biobank（N=327,923）与All of Us（N=177,104）中评估将多基因风险评分（PRS）纳入心血管风险预测（QRISK3、PCE）的算法公平性，按年龄、性别、族裔与地区剥夺程度，用准确率平等、机会平等、条件使用准确率平等与治疗平等四项指标衡量单用与风险增强两种用法。结果显示极端阈值下族裔间存在一定差异，但PRS作为风险增强因子提升敏感性且对公平性指标影响极小。
-- [Do Clinical Prediction Models Know What They Don’t Know? Calibration, Selective Prediction, and Subgroup Reliability for ICU Mortality](https://europepmc.org/article/PPR/PPR1391583) · 建议纳入，待审核 · `p-7bd9e5d41f066de515c9`
-  在MIMIC-IV与eICU-CRD上评估ICU死亡预测模型的校准、事后重校准、选择性预测及亚组可靠性，发现亚裔/西班牙裔与老年患者存在校准误差与转诊偏差，并提出分组感知温度缩放以缓解差异扩大。
-- [Do Clinical Prediction Models Know What They Don’t Know? Calibration, Selective Prediction, and Subgroup Reliability for ICU Mortality](https://europepmc.org/article/PPR/PPR1389303) · 建议纳入，待审核 · `p-85950b995e18cbdbcd47`
-  该研究在MIMIC-IV ICU死亡率预测中系统评估逻辑回归、XGBoost和多层感知机的校准、事后重校准、选择性预测及亚组可靠性，发现族裔间校准误差显著不等，重校准未均匀缩小差距，且高不确定性转诊存在年龄与族裔偏差。
-- [Fairness of Deep Learning Models Across Breast Density Groups in Mammography](https://arxiv.org/abs/2612.26175) · 建议纳入，待审核 · `p-8ca378e6fa127d9b5077`
-  在CBIS-DDSM和TOMPEI-CMMD两个乳腺钼靶数据集上，系统评估五种主干网络（ResNet18/50、DenseNet121、EfficientNet-B0、Swin Transformer）在四种BI-RADS乳腺密度分组及二元（脂肪型vs致密型）分组下的表现，并用max-min差异度量量化亚组公平性。结果显示随密度升高性能持续下降，致密型退化最大；密度相关差异是架构无关的，但幅度随主干而异，DenseNet121在特异度差异上最窄。
-- [Analyzing fairness of an X-ray image classification model.](https://europepmc.org/article/MED/43171961) · 建议纳入，待审核 · `p-bf0e7d6f36fa6ca62f72`
-  对MIDRC的5999张胸部X光片（5095例患者）训练COVID-19与非COVID-19分类器进行公平性审计：未缓解模型按性别无差异，但族裔人口统计学均差达48.0个百分点（黑人敏感度83.6%，白人38.9%），模型放大患病率差异1.57倍；移除族裔输入使差异减半，图像特征仍可分族裔（探针AUC 0.69–0.74）；比较Fairlearn与AIF360的19种缓解配置及四种输入消融，多数缓解以“向下拉平”为代价，无一提升最差组敏感度，序贯缓解均不优于单一组件的组合，两库配置相同时预测一致。
-- [Explainable and Fair Deep Learning for TrustworthyIntelligent Systems: A Comprehensive Survey of Methods, Evaluation,and Responsible AI](https://europepmc.org/article/PPR/PPR1397420) · 机器建议排除，待抽查 · `p-f90bb742a5867749de8e`
-  该系统综述以PRISMA式筛选纳入50篇研究，围绕可解释性、公平性与责任治理三方面梳理可信深度学习，涵盖事后归因、内在可解释架构、Transformer机制可解释性，以及前/中/后处理阶段的偏见缓解与审计协议，并提出四层可信框架与六维评估矩阵。
-- [Fair Multi-Dimensional Classification](https://arxiv.org/abs/2612.06947) · 机器建议排除，待抽查 · `p-6d89652e27e08c40b404`
-  提出FARM，面向多维分类的类别级与维度级最坏情况公平性，利用结构语义知识原型和跨维度依赖，为代表性不足类别提供更稳定表示。
-- [Participant-aware nested benchmarking of the Istanbul Parkinson's speech-feature dataset: leakage, sex confounding and group weighting schemes.](https://pubmed.ncbi.nlm.nih.gov/43202418/) · 建议纳入，待审核 · `p-464815a7ac251042ddf3`
-  对Istanbul帕金森语音特征数据集进行参与者级嵌套交叉验证基准评测，量化记录级划分导致的泄漏与性别混杂，并比较组加权、PCA与筛选流程。结果显示严格参与者级下ROC-AUC约0.870，记录级划分虚高约0.103；性别单独AUC为0.582，男性特异性更低。
+  该研究对美国熟练护理机构（SNF）中用于早期干预的临床风险预测模型开展公平性审计，基于Cherian & Candès统计公平框架，在性别、种族和地区剥夺指数（ADI）分层上认证机会均等（召回率），并同时在实时部署数据与训练后留出数据上检验；还提出审计应按住院类型分层，报告未发现任何亚组被判定为不公平，并公开源代码。
+- [MedBiasBench: Medical Question Benchmark for LLM Bias Estimation](https://arxiv.org/abs/2612.32087) · 建议纳入，待审核 · `p-046ab497e0abe7909708`
+  提出MedBiasBench基准，包含261条专家撰写的临床提示，覆盖性别、年龄、种族、残障等六类偏置；两名临床专家对4个LLM的5,220条回答进行有偏/无偏/不确定标注，并将偏置检测构建为三分类任务，采用留一LLM协议评估自动检测器，最佳宏F1为0.74，并在GPT-5与Gemini 2.5 Flash上生成偏置画像。
+- [Assessing Bias in AI-Mediated Radiology Resident Selection: A Discrete Choice Experiment.](https://pubmed.ncbi.nlm.nih.gov/43241145/) · 机器建议排除，待抽查 · `p-2ced0f3e15b4503b456a`
+  利用1900对放射科住院医师申请者的离散选择实验，比较GPT-4与教师面试选择，并测试基础、群体引导与忽略种族/性别提示对属性权重及学业-种族权衡的影响。
+- [A coronary artery disease polygenic risk score modestly improves five-year risk prediction and clinical utility at guideline thresholds in an Australian cohort](https://www.medrxiv.org/content/10.64898/2026.12.18.26370936v1) · 待分析／证据不足 · `p-543a128fea8f7d851015`
+- [Cross-Institutional Validation of Type 2 Diabetes Risk Models: Evaluating Local Feature Attribution Stability and Demographic Subgroup Calibration Across Two Clinical Cohorts](https://www.medrxiv.org/content/10.64898/2026.12.18.26370920v1) · 待分析／证据不足 · `p-5d412620c5844799faea`
 - [Concordance Between Self-Reported and Electronic Health Record-Documented Smoking History for Lung Cancer Screening Eligibility](https://www.medrxiv.org/content/10.64898/2026.12.15.26370578v1) · 建议纳入，待审核 · `p-8489ba4f4ef26b228c2a`
-  在肺癌筛查资格评估中比较自报与电子健康记录(EHR)吸烟包年史的一致性，并按年龄、性别、种族亚组分析。997名成人中27.2%的资格分类不一致；黑人参与者一致性更低(kappa 0.28 vs 0.63)，不一致资格的调整OR为2.34。作者认为这是有别于资格标准差异的数据来源不一致性问题。
-- [FairVision: Fair Identity Scaling for Equitable Deep Learning in Eye Disease Screening.](https://europepmc.org/article/MED/43165304) · 建议纳入，待审核 · `p-5d12e7cc8199cad0dd54`
-  提出FairVision研究：系统评估2D与3D眼科影像模型在种族、性别、族裔等受保护属性上的公平性，发现显著偏差；提出公平身份缩放（FIS）方法以同时提升总体性能与公平性，并发布含3万受试者、2D/3D影像与六类人口属性的Harvard-FairVision数据集。
-- [Repair before you measure: deep-learning inpainting removes metallic fixation hardware and eliminates hardware-induced bias in quantitative callus assessment on plain radiographs](https://europepmc.org/article/PPR/PPR1392877) · 机器建议排除，待抽查 · `p-ce61d08c8d5d24f7385d`
-  该研究将骨折X线片上的金属内固定影像视为测量误差来源：金属像素落入骨痂感兴趣区会抬高骨痂-皮质比（CCR）。作者在37张X线片上人工叠加三档金属遮挡，量化CCR偏移，并比较LaMa、AOT-GAN、Stable Diffusion等修补模型对偏移的校正效果（LaMa的PSNR达32.5 dB，CCR MAE下降17.5至49倍，ICC恢复至0.995-1.000），同时给出可复现的CCR分割与阈值流程。
-- [Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping](https://arxiv.org/abs/2612.26318) · 机器建议排除，待抽查 · `p-4a4e5a5470bd06d7ee20`
-  提出概念不变微调（CIFT），在放射基础模型内部定位并惩罚模型对具名混淆概念（如把胸管当作气胸证据）的依赖；在222个自然混淆的胸片分类任务及两个临床报告生成模型中提升平衡诊断判别、保持总体性能并跨医院迁移。
-- [Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals](https://arxiv.org/abs/2612.16769) · 建议纳入，待审核 · `p-356d0a6231fa59601765`
-  该研究将配对反事实审计方法适配到年龄维度，用Transformer-VAE为MIMIC-IV中急诊分诊患者生成年龄+40岁的反事实对照，并保持病历文本仅年龄字段变化；微调的分诊 acuity 模型在自杀意念与精神病性激越两类条件下对年长对照者出现分诊不足，消融显示年龄标签提高紧急度，而年龄典型生命体征（主要是心率）降低紧急度。
-- [Estrogen receptor as an accessible prognostic marker for endometrial carcinoma in resource-limited settings: a Chinese multicenter study within the ESGO/ESTRO/ESP risk stratification.](https://europepmc.org/article/MED/43208969) · 待分析／证据不足 · `p-4fc746b664c063db0f57`
-- [Chest X-Ray Counterfactual Generation via Linear Editing and Inversion of Foundation Model Embeddings](https://arxiv.org/abs/2612.20607) · 待分析／证据不足 · `p-5d5a321520799497f1ba`
-- [Causal relationships between weather variables can hinder model-based inference of their effects on disease transmission.](https://www.medrxiv.org/content/10.64898/2026.12.14.26370434v1) · 待分析／证据不足 · `p-942d574600538733bf8d`
-- [Brain Cell-Type-Specific X-Chromosome Gene Regulation Reveals Sex-Biased Candidate Genes in Neurodegeneration](https://www.medrxiv.org/content/10.64898/2026.11.18.26368437v1) · 机器建议排除，待抽查 · `p-b9928ec714c8efb1b9d2`
-  该研究在423名老年人七种脑细胞类型中绘制X染色体表达数量性状位点，识别性别差异调控基因及女性偏倚表达基因，并整合X染色体全基因组关联分析，优先锁定阿尔茨海默病、帕金森病和多系统萎缩的候选基因。
-- [Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share](https://arxiv.org/abs/2612.28320) · 待分析／证据不足 · `p-c645c9f793e55fea188f`
-- [Endpoint hierarchy in cell- and gene-based regenerative therapies for knee osteoarthritis: a translational analysis of the DMOAD portfolio](https://europepmc.org/article/PPR/PPR1392188) · 待分析／证据不足 · `p-dea44fc65aa16bf7f301`
-- [Early Antibiotic Exposure in Necrotizing Pancreatitis Is Associated With Higher Mortality and Complication Rates.](https://europepmc.org/article/MED/43163999) · 待分析／证据不足 · `p-16d431d00ad64f002c34`
-- [MRI-based dental maturity in newborns reflects prenatal exposures and predicts timing of primary tooth eruption.](https://pubmed.ncbi.nlm.nih.gov/43153520/) · 待分析／证据不足 · `p-1bc548328902f33c5221`
-- [Subthalamic Deep Brain Stimulation Modulates Disparity-Driven but not Blur-Driven Vergence in Parkinsons Disease](https://www.medrxiv.org/content/10.64898/2026.12.10.26370184v1) · 待分析／证据不足 · `p-3fabd793c0818b4df6fd`
-- [Endovascular Thrombectomy vs Standard Medical Management for Acute Posterior Cerebral Artery Occlusion Stroke: A Multicenter Registry.](https://europepmc.org/article/MED/43191935) · 待分析／证据不足 · `p-d6f1b2f9fb7174237bc3`
-- [Analytical And Workflow Performance Of The Beckman Coulter Dxi 9000 With Lumi-Phos Pro: A 36-Assay Paired Comparison With The Dxi 800](https://www.medrxiv.org/content/10.64898/2026.12.17.26370721v1) · 待分析／证据不足 · `p-f5f27bb014539dd71a16`
-- [Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current State-of-the-Art, Challenges, and Perspectives.](https://europepmc.org/article/MED/43208129) · 待分析／证据不足 · `p-056cb592f7d4542ff473`
+  该研究在997名50-80岁初级保健成人中比较自报与电子健康记录（EHR）吸烟包年数对肺癌筛查资格判定的一致性，并按年龄、性别和种族分层。结果显示总体一致性中等（κ=0.46），27.2%被不同数据源分类不一致；黑人参与者κ=0.28、白人0.63，黑人资格判定不一致的校正比值比为2.34。
+- [Individualised evoked response detection based on the spectral noise colour](https://www.medrxiv.org/content/10.64898/2026.04.11.26350685v4) · 待分析／证据不足 · `p-86aea50caf402c08ed52`
+- [Endogenous negative controls resolve missing-control bias in human atlases](https://arxiv.org/abs/2612.40173) · 待分析／证据不足 · `p-8bbfc26cfdfcdb8f5b02`
+- [Impact of L3 landmark selection on CT-derived psoas muscle measurements and sarcopenia classification: a methodological variability analysis.](https://pubmed.ncbi.nlm.nih.gov/43216067/) · 待分析／证据不足 · `p-edf0e745ec818b141595`
+- [Obstructive sleep apnea in male infertility and hypogonadism: a large-scale study in the &lt;i&gt;All of Us&lt;/i&gt; Research Program.](https://europepmc.org/article/MED/43230417) · 待分析／证据不足 · `p-f48f2c001499065ea523`
+- [Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models](https://arxiv.org/abs/2612.41059) · 建议纳入，待审核 · `p-cad42c162485ecb5ebbf`
+  提出一种区分“捷径”与“生物学代价”的检验：在年龄、性别匹配的患病/健康配对样本上再次擦除人口学特征，并减去随机重分配人口学特征的擦除代价。在视网膜照片和胸片上评估六个医学视觉基础模型，显示匹配后擦除的AUC代价不超过0.005。
+- [Visual Dependence and Answer-Order Bias in Vision-Language Models for Echocardiographic Question Answering](https://arxiv.org/abs/2612.31439) · 机器建议排除，待抽查 · `p-2b300708732f88d364a5`
+  该研究在MIMICEchoQA上系统评估两个视觉-语言模型（Qwen2.5-VL-7B、LLaVA-OneVision-7B）对超声心动图问答的视觉依赖性与作答选项顺序偏差，通过文本基线、单帧、八帧、异体患者帧、空白帧和彩色多普勒阳性对照，发现图像帧并未提升准确率，且选项顺序可反转表面图像效应。
+- [Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping](https://arxiv.org/abs/2612.26318) · 相关，待核实是否纳入 · `p-4a4e5a5470bd06d7ee20`
+  提出概念不变微调（CIFT），在内部表征中定位混杂概念并惩罚预测对其的依赖，在222个自然混杂胸片分类任务上提升平衡诊断判别并保持总体性能，并用于临床报告生成器。
+- [Bayesian generative models can flag performance loss and bias in medical imaging.](https://europepmc.org/article/MED/43241646) · 建议纳入，待审核 · `p-039a137941917a230f3d`
+  提出 SLUG：一种面向 VAE 的认知不确定性评分，结合拉普拉斯近似与随机迹估计，可随图像维度扩展，用于标记分布偏移与代表性不足偏差。在皮肤科临床影像与皮肤病理数据集上验证其可检测种族偏差与中心偏差，并与 MC-dropout、深度集成等五种基线比较，存储需求低数个量级。
+- [Neighborhood Opportunity and Asthma-Related Acute Care Utilization Among Children in New York State.](https://pubmed.ncbi.nlm.nih.gov/43242746/) · 机器建议排除，待抽查 · `p-f0f6ad18f76b60e04fed`
+  该回顾性队列研究纳入纽约州57,100名2–17岁哮喘儿童，使用因果森林（doubly robust）估计社区机会指数（COI）总体及14个子域较高机会与哮喘相关急诊/住院利用的调整后差异，并按子域、种族民族亚组和县分析异质性。结果显示黑人/西班牙裔儿童及大城市县的估计降幅更大。
+- [The impact of induced emotions on AI-assisted decision making about mental health emergencies: a human-computer interactions experiment](https://europepmc.org/article/PPR/PPR1385781) · 建议纳入，待审核 · `p-072907431d51b9388a88`
+  随机对照实验（N=408）检验诱发愤怒、焦虑、厌恶或平静情绪后，受试者在8个心理健康紧急呼叫摘要中决定派遣警察还是医疗援助时，对带有种族偏置的AI建议的依赖。结果情绪未放大种族偏置，但偏置AI建议导致对黑人呈现者更倾向派警（OR=1.23）；对AI的信任与感知偏置影响依赖程度。
+- [Racial Composition and Single-Input Dominance in the First Hospice Special Focus Program Cohort.](https://pubmed.ncbi.nlm.nih.gov/42895138/) · 建议纳入，待审核 · `p-e2c8854d96deaa4b99ad`
+  横断面分析2024年全部7115家活跃临终关怀机构，检验SFP复合遴选算法与机构规模、患者种族构成及独立质量指标HVLDL的关联，并分解入选机构评分输入，发现遴选常由单一输入主导且不成比例地影响服务黑人患者的机构。
+- [Contribution of artificial intelligence research to the development of inclusive applications for people with disabilities: A scoping review (2015-2025).](https://europepmc.org/article/MED/42879324) · 机器建议排除，待抽查 · `p-5ff397bb1086a10ff761`
+  该范围综述（2015-2025）系统检索93项研究，评估AI在健康领域对残障人士的包容性与公平性，发现仅约12.9%研究采取具体公平措施、6.5%让残障人士参与共同设计。
+- [Advancing Equitable and Trustworthy AI in Breast Cancer Detection Through Interpretable Deep Learning](https://europepmc.org/article/PPR/PPR1361567) · 建议纳入，待审核 · `p-6c2d4e6ce2f485ff83ff`
+  该PRISMA系统综述综合50项研究，聚焦乳腺X线摄影（mammography）深度学习检测中的公平性问题，强调黑人女性、老年及高乳腺密度人群代表性不足，提出“推理偏差”概念及基于IoU、熵和KS统计的热图偏差评估框架，并列出五项研究空白。
 - [Trustworthy multilevel information fusion for glioma prognosis: A systematic survey and meta-analysis of data, architectures, evaluation, and clinical translation.](https://europepmc.org/article/MED/43204984) · 待分析／证据不足 · `p-f29510fa2cdf66c12a4f`
-- [Comparative Effects of Pilates, Cognitive Behavioral Therapy, and Their Combination on Serum Cortisol Levels among University Undergraduate Students: A Randomized Controlled Trial Protocol](https://www.medrxiv.org/content/10.64898/2026.12.07.26369890v1) · 待分析／证据不足 · `p-29a5781ba845434bf785`
 - [A healthy food prescription incentive program did not improve glycemia in adults with diabetes and food insecurity: A pragmatic randomized controlled trial](https://www.medrxiv.org/content/10.64898/2026.12.16.26370574v1) · 待分析／证据不足 · `p-37da09d1af98ebc68e36`
-- [Plasma Metabolomic Profiling of Canine Mammary Tumours: Diagnostic Biomarkers and Metabolic Signatures.](https://europepmc.org/article/MED/43187062) · 待分析／证据不足 · `p-47abb35e10c503254302`
-- [LATENT-RCT: Foundation-Model Representations of the Electronic Health Record and Electrocardiogram in Target Trial Emulation](https://europepmc.org/article/PPR/PPR1392506) · 待分析／证据不足 · `p-4a985118060bb2af120f`
-- [Characterization and Fast Simulation of Geometric Distortions in Low-Field MRI for Machine Learning Applications](https://arxiv.org/abs/2612.24881) · 待分析／证据不足 · `p-555c62ac47a1f715c985`
-- [An Ontology Extension for Reproducible Workflow Energy and Carbon Accounting](https://arxiv.org/abs/2612.20123) · 待分析／证据不足 · `p-7c93264159a8db732f22`
-- [Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study](https://www.medrxiv.org/content/10.64898/2026.12.09.26370017v1) · 待分析／证据不足 · `p-7dae8ee0d88fe364ba94`
+- [Natural history and prognostic factors in adults with telomere biology disorders](https://www.medrxiv.org/content/10.64898/2026.12.06.26369786v1) · 待分析／证据不足 · `p-5af9b0924eb552adafc3`
 - [Sleep staging from smartphone audio: the Sleep Cycle algorithm against at-home polysomnography in a community and clinical sample](https://www.medrxiv.org/content/10.64898/2026.12.17.26370749v1) · 待分析／证据不足 · `p-93a4107722dfc3ba4aaa`
-- [Continual learning in oncology AI: A framework for safe clinical translation.](https://pubmed.ncbi.nlm.nih.gov/43063946/) · 待分析／证据不足 · `p-28adaf06b29241ce8db3`
-- [Disability-related inequalities in oral healthcare affordability among working-age Australians: a longitudinal cohort study](https://www.medrxiv.org/content/10.64898/2026.07.21.26358621v2) · 待分析／证据不足 · `p-407abd4a127f54b49d52`
-- [Predictive Models for Early Detection of Adverse Health Outcomes in Primary Care Nursing: Scoping Review.](https://europepmc.org/article/MED/43165711) · 待分析／证据不足 · `p-78ec267ba659675e83fd`
+- [Long-term clinical and patient-reported outcomes after multicomponent interventions for type 2 diabetes: follow-up of the INDICA multiarm cluster randomized controlled trial](https://www.medrxiv.org/content/10.64898/2026.12.18.26370841v1) · 待分析／证据不足 · `p-ae8fb901cd0bb6a27b19`
+- [Health equity was not at the forefront: Characterizing the role of Health Equity in COVID-19 to support pandemic preparedness](https://www.medrxiv.org/content/10.64898/2026.12.22.26371148v1) · 待分析／证据不足 · `p-e86250c2cd6cc25f1193`
+- [Protocol for the development of sex specific population attributable risks for all-cause dementia](https://www.medrxiv.org/content/10.64898/2026.12.20.26371073v1) · 待分析／证据不足 · `p-ec22e81e1c65e49c6a9c`
+- [Reassessing chronotherapy evidence in immuno-oncology: a systematic review and critical appraisal of time-of-day studies.](https://europepmc.org/article/MED/43233927) · 待分析／证据不足 · `p-156fd437df0eb40753a8`
+- [Age-dependent APOE associations with recorded response to the UK Biobank Sleep Questionnaire](https://www.medrxiv.org/content/10.64898/2026.12.21.26371174v1) · 待分析／证据不足 · `p-16c32eea5bc9feae7941`
+- [The Effect of Combined Oral Contraception on Adolescent Mental Health: The Generation R Study](https://www.medrxiv.org/content/10.64898/2026.12.22.26371230v1) · 待分析／证据不足 · `p-184b854725456e1ccfc5`
+- [Whole-genome sequencing in mitral valve prolapse: an exploratory study on genes associated with mitral valve prolapse and cardiac arrhythmias](https://www.medrxiv.org/content/10.64898/2026.09.03.26362147v2) · 待分析／证据不足 · `p-1f781773b765b49669e1`
+- [Addressing Gendered Barriers to Immunization Uptake among Zero-Dose Children in Haruka Woreda, Afar Region, Ethiopia](https://www.medrxiv.org/content/10.64898/2026.12.22.26371113v1) · 待分析／证据不足 · `p-1fab656ead4b52360faf`
+- [Prioritized or Uniform? Strengthening Health Equity Considerations for Public Health Emergency Preparedness - An environmental scan](https://www.medrxiv.org/content/10.64898/2026.12.15.26370277v1) · 待分析／证据不足 · `p-81f89ee9086bb86ad940`
+- [Statistical and computational methods for youth mental health: protocol for a scoping review of validation, equity and racial safety](https://europepmc.org/article/PPR/PPR1400900) · 待分析／证据不足 · `p-8aa908fe89ee02dd737f`
 - [Self-rated health perception bias reveals biological and disease risk heterogeneity](https://www.medrxiv.org/content/10.64898/2026.12.16.26369929v1) · 待分析／证据不足 · `p-90a2cb190412486e4667`
-- [Global Liver Cancer Incidence and Mortality in 2024: National Rankings and Age-Specific Patterns](https://www.medrxiv.org/content/10.64898/2026.12.12.26370310v1) · 待分析／证据不足 · `p-a300e0c80ded9c268f04`
-- [Aperiodic neural activity predicts the effect of dopaminergic medication on Parkinson's disease symptom laterality](https://www.medrxiv.org/content/10.64898/2026.12.14.26370410v1) · 待分析／证据不足 · `p-c6a1a1fe63381f5258b7`
-- [Repeat instability in the male germline shapes human variation](https://www.medrxiv.org/content/10.64898/2026.12.13.26369955v1) · 待分析／证据不足 · `p-cb22817274b80ff7f95d`
+- [Evidence and Applications of Artificial Intelligence in Target Trial Emulation: Scoping Review.](https://europepmc.org/article/MED/43239770) · 待分析／证据不足 · `p-a3bf9c4f36a67b165328`
+- [Stroke risk in pregnancy and the postpartum period: a national population-based cohort study from the COVID-19 pandemic](https://www.medrxiv.org/content/10.64898/2026.12.21.26371097v1) · 待分析／证据不足 · `p-ae9b7359d2966fc4e90d`
+- [Abnormal Grey Matter Volumes Associated with Pelvic Pain and Endometriosis: A Cross-Sectional and Pre-Post Surgery Longitudinal Voxel-Based Morphometric Study](https://www.medrxiv.org/content/10.64898/2026.12.23.26369063v1) · 待分析／证据不足 · `p-b5cc62389b6b7f189488`
+- [Bridging Vaccination Barriers for Zero-Dose Children in Urban Slums: Experiences from Implementing Human-Centered Design with Continuous learning in Addis Ababa, Ethiopia](https://www.medrxiv.org/content/10.64898/2026.12.20.26370561v1) · 待分析／证据不足 · `p-bb6f3cde71c2110788c7`
+- [Statistical and computational methods for youth mental health: protocol for a scoping review of validation, equity and racial safety](https://europepmc.org/article/PPR/PPR1400901) · 待分析／证据不足 · `p-c98e93da83055eb0a324`
+- [Bioinformatics-driven biomarker discovery in colorectal cancer: from computational candidates to clinical evidence.](https://europepmc.org/article/MED/43217996) · 待分析／证据不足 · `p-db21158d6a746711ed2f`
 - [Practice heterogeneity accompanying the rising use of proton therapy for paediatric patients: a nationwide study in France, 2006-2021](https://www.medrxiv.org/content/10.64898/2026.12.15.26370119v1) · 待分析／证据不足 · `p-e6830a5547dabee69360`
-- [Clinical Genetic Testing in Parkinson's Disease: Update from 34,575 PD GENEration Participants](https://www.medrxiv.org/content/10.64898/2026.12.14.26370271v1) · 待分析／证据不足 · `p-f4bf1672bf5aa232ac8b`
 - [LLM-as-a-judge in healthcare: a scoping review and the MedJUDGE framework.](https://pubmed.ncbi.nlm.nih.gov/43192687/) · 待分析／证据不足 · `p-c3ec381e2e5076241081`
 - [Screening hospital discharge letters with scalable natural language processing flags potentially inappropriate discharge antibiotic prescriptions for review.](https://pubmed.ncbi.nlm.nih.gov/43206404/) · 待分析／证据不足 · `p-d90b6dde1219d51f66ea`
-- [Diabetic Retinopathy Screening in Primary Care: A Narrative Review of Current Evidence, Teleophthalmology, and Artificial Intelligence.](https://europepmc.org/article/MED/43180690) · 待分析／证据不足 · `p-95069967279e5a57536c`
+- [Towards Generalizable Artificial Intelligence in Ophthalmology.](https://europepmc.org/article/MED/43240627) · 待分析／证据不足 · `p-d9329be5b9228e07b354`
+- [Chatbots for Perinatal Depression and a Conceptual Framework for Clinical Implementation: Scoping Review.](https://pubmed.ncbi.nlm.nih.gov/43226762/) · 待分析／证据不足 · `p-9e4ece371b214840784f`
+- [Deep Learning for Treatment-Effect Estimation Using Electronic Health Records: A Narrative Review](https://europepmc.org/article/PPR/PPR1401855) · 待分析／证据不足 · `p-091a3ae4a14497d327ed`
+- [Revolutionizing colorectal cancer care: The impact of artificial intelligence on screening, diagnosis, and treatment.](https://pubmed.ncbi.nlm.nih.gov/43222489/) · 待分析／证据不足 · `p-3e6549c789c198391443`
 - [Oxidative stress, nutrition, nutrigenomics and neuroprotection in glaucoma: a critical narrative review centered on mitochondrial dysfunction.](https://pubmed.ncbi.nlm.nih.gov/43192657/) · 待分析／证据不足 · `p-77988a32189c3e5091e8`
 
 ## Clinical NLP and Foundation Models
 
-- [Evaluating Fairness and Generalizability of Large Language Models for Social Isolation Extraction From Electronic Health Records: Multisite Evaluation.](https://europepmc.org/article/MED/43186213) · 建议纳入，待审核 · `p-64689504d59ba916cd15`
-  在多中心电子健康记录临床文本中微调FLAN-T5-Large模型抽取“社会隔离”指标，并采用SPD、EOD及IPW审计样本评估跨人口学、社会脆弱性分层和笔记类型的公平性与泛化性，另以Gemma-2-2B作敏感性分析。
-- [Underreporting Bias in Medical Vision-Language Models When Reporting Intracranial Hemorrhage on Head CT](https://arxiv.org/abs/2612.26134) · 机器建议排除，待抽查 · `p-e9d802fe56ff8e827b8b`
-  评估头CT视觉语言模型（NeuroVFM-LLM、MedGemma 2 26B/E4B）在自由文本报告中漏报颅内出血的程度，并检验是/否回答概率评分能否在限定假阳性下找回漏报，同时考察概率校准与阈值设定。
+- [MedBiasBench: Medical Question Benchmark for LLM Bias Estimation](https://arxiv.org/abs/2612.32087) · 建议纳入，待审核 · `p-046ab497e0abe7909708`
+  提出MedBiasBench基准，包含261条专家撰写的临床提示，覆盖性别、年龄、种族、残障等六类偏置；两名临床专家对4个LLM的5,220条回答进行有偏/无偏/不确定标注，并将偏置检测构建为三分类任务，采用留一LLM协议评估自动检测器，最佳宏F1为0.74，并在GPT-5与Gemini 2.5 Flash上生成偏置画像。
 - [Preserving a decade of machine-learning validity across a ground-up: a five-tier automated validation of RCT-Reviewer, an independent modernization of RobotReviewer](https://www.medrxiv.org/content/10.64898/2026.09.08.26362546v2) · 机器建议排除，待抽查 · `p-f233c426953cc3b54158`
-  提出五层自动化验证框架，对现代化改造后的RobotReviewer（RCT-Reviewer v4.0）进行验证，覆盖风险偏倚评估组件的位级一致性、预测有效性、解析器稳健性及外部人评一致性，并与已发表结果对比。
-- [ELLME: Small language models for Portuguese medical reasoning with expanded benchmarks and alignment optimization.](https://europepmc.org/article/MED/43211447) · 机器建议排除，待抽查 · `p-166c065da3ef3c7b57fc`
-  提出面向巴西葡萄牙语医疗问答与临床推理的小型语言模型ELLME及DrBode-V2，构建扩展监督微调与偏好数据，并发布多个选与开放推理基准，评估准确率、运行一致性与校准等。
-- [Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping](https://arxiv.org/abs/2612.26318) · 机器建议排除，待抽查 · `p-4a4e5a5470bd06d7ee20`
-  提出概念不变微调（CIFT），在放射基础模型内部定位并惩罚模型对具名混淆概念（如把胸管当作气胸证据）的依赖；在222个自然混淆的胸片分类任务及两个临床报告生成模型中提升平衡诊断判别、保持总体性能并跨医院迁移。
-- [The Personalized Patient Large Language Model (PLLM): A framework for patient-level inference-layer adaptation in clinical AI.](https://europepmc.org/article/MED/43126393) · 机器建议排除，待抽查 · `p-90eb035877868262e3ff`
-  提出个性化患者大语言模型（PLLM）四层架构框架：患者知识图谱、分层记忆、联邦学习加差分隐私的每患者低秩适配器，以及含溯源追踪、临床护栏、公平性审计与医生监督的安全治理层；基于文献综述给出研究规范与评估框架，未开展实证实验。
-- [Large language models in healthcare: a systematic evaluation on medical Q/A datasets.](https://pubmed.ncbi.nlm.nih.gov/41281608/) · 机器建议排除，待抽查 · `p-d114297b9a30e75e514d`
-  该研究在PubMedQA、MedQA、MedMCQA等医学问答数据集上系统评测GPT-4、Med-PaLM-2、OpenBioLLM、BioMistral等大语言模型的答题准确率，分析模型规模与领域微调的影响，并讨论可解释性、数据安全、偏见缓解与幻觉等挑战。
-- [Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share](https://arxiv.org/abs/2612.28320) · 待分析／证据不足 · `p-c645c9f793e55fea188f`
-- [Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current State-of-the-Art, Challenges, and Perspectives.](https://europepmc.org/article/MED/43208129) · 待分析／证据不足 · `p-056cb592f7d4542ff473`
-- [BioJudge-Stress: Gold-Anchored Stress Tests of Small LLM Verifiers for Biomedical Question Answering](https://www.medrxiv.org/content/10.64898/2026.12.08.26369979v1) · 待分析／证据不足 · `p-7b2816f19508f673728c`
+  该文提出五层自动化验证框架，用于检验现代化重写的RCT-Reviewer（RobotReviewer续作）在风险偏倚评估上是否保持原版数学有效性，包括比特级一致性、集成组件消融与外部人标注一致性验证。
+- [A Method for Analyzing Public Centers for Medicare & Medicaid Services Deficiency Narratives with Natural Language Processing](https://www.medrxiv.org/content/10.64898/2026.12.15.26370580v1) · 待分析／证据不足 · `p-fa22ff2af9e2860792bd`
+- [Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity](https://arxiv.org/abs/2612.34436) · 待分析／证据不足 · `p-12526c1b6245f09566df`
+- [Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)](https://www.medrxiv.org/content/10.64898/2026.12.16.26370656v1) · 待分析／证据不足 · `p-3aeba84a9a35dca53b78`
+- [Statistical and computational methods for youth mental health: protocol for a scoping review of validation, equity and racial safety](https://europepmc.org/article/PPR/PPR1400900) · 待分析／证据不足 · `p-8aa908fe89ee02dd737f`
+- [Statistical and computational methods for youth mental health: protocol for a scoping review of validation, equity and racial safety](https://europepmc.org/article/PPR/PPR1400901) · 待分析／证据不足 · `p-c98e93da83055eb0a324`
+- [Synthetic clinical text generated by large language models: A scoping review.](https://pubmed.ncbi.nlm.nih.gov/43223294/) · 待分析／证据不足 · `p-6314de3af4c5961cb981`
 - [LLM-as-a-judge in healthcare: a scoping review and the MedJUDGE framework.](https://pubmed.ncbi.nlm.nih.gov/43192687/) · 待分析／证据不足 · `p-c3ec381e2e5076241081`
 - [Screening hospital discharge letters with scalable natural language processing flags potentially inappropriate discharge antibiotic prescriptions for review.](https://pubmed.ncbi.nlm.nih.gov/43206404/) · 待分析／证据不足 · `p-d90b6dde1219d51f66ea`
-- [AI and large language models for radiology reports in non-English and multilingual settings: a scoping review of patient-facing applications, enabling technologies, and the CLEAR-equity framework.](https://europepmc.org/article/MED/43190894) · 待分析／证据不足 · `p-fa19214d54f27a5d6bf3`
+- [Machine Learning and Natural Language Processing for Mental Health Detection in Clinical Text: Scoping Review.](https://europepmc.org/article/MED/43227355) · 待分析／证据不足 · `p-2beb5a2e1d0b9dfc03a2`
 
 ## EHR, Physiological Signals and Healthcare
 
-- [Evaluating Fairness and Generalizability of Large Language Models for Social Isolation Extraction From Electronic Health Records: Multisite Evaluation.](https://europepmc.org/article/MED/43186213) · 建议纳入，待审核 · `p-64689504d59ba916cd15`
-  在多中心电子健康记录临床文本中微调FLAN-T5-Large模型抽取“社会隔离”指标，并采用SPD、EOD及IPW审计样本评估跨人口学、社会脆弱性分层和笔记类型的公平性与泛化性，另以Gemma-2-2B作敏感性分析。
-- [Quantifying fairness of polygenic risk scores: modelling and analysis for cardiovascular risk prediction](https://www.medrxiv.org/content/10.1101/2025.09.18.25336069v2) · 建议纳入，待审核 · `p-69b61ef485d01d15abf2`
-  在UK Biobank（N=327,923）与All of Us（N=177,104）中评估将多基因风险评分（PRS）纳入心血管风险预测（QRISK3、PCE）的算法公平性，按年龄、性别、族裔与地区剥夺程度，用准确率平等、机会平等、条件使用准确率平等与治疗平等四项指标衡量单用与风险增强两种用法。结果显示极端阈值下族裔间存在一定差异，但PRS作为风险增强因子提升敏感性且对公平性指标影响极小。
-- [Concordance Between Self-Reported and Electronic Health Record-Documented Smoking History for Lung Cancer Screening Eligibility](https://www.medrxiv.org/content/10.64898/2026.12.15.26370578v1) · 建议纳入，待审核 · `p-8489ba4f4ef26b228c2a`
-  在肺癌筛查资格评估中比较自报与电子健康记录(EHR)吸烟包年史的一致性，并按年龄、性别、种族亚组分析。997名成人中27.2%的资格分类不一致；黑人参与者一致性更低(kappa 0.28 vs 0.63)，不一致资格的调整OR为2.34。作者认为这是有别于资格标准差异的数据来源不一致性问题。
-- [Beyond Leaderboard Utility: Auditing Copy Risk, Fairness and Validity in Synthetic Clinical Tabular Data with EHRGen](https://europepmc.org/article/PPR/PPR1388540) · 建议纳入，待审核 · `p-15aec226f97e19f1c64d`
-  提出EHRGen及差分隐私变体EHRGen-DP，用于混合型临床表格数据合成，并在MIMIC-IV/MIMIC-CXR数据上以统一审计协议评估保真度、效用、复制风险、公平性与有效性；报告亚组AUC和均衡赔率差距等公平性指标。
-- [Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials](https://arxiv.org/abs/2612.23428) · 机器建议排除，待抽查 · `p-99327eb521fc60054ae5`
-  提出一个agentic AI框架，将试验方案知识、真实世界可行性与治疗效应异质性（HTE）整合用于优化阿尔茨海默病临床试验入排标准；基于Mayo Clinic纵向用药数据定义多奈哌齐与卡巴拉汀换药队列，用倾向评分匹配和Cox模型评估25周不良事件，并由HTE优化智能体识别预测获益/预测风险的可解释亚组，亚组内风险比呈显著差异。
-- [Association of an AI-Assisted Previsit Platform with Outpatient Workflow Efficiency and Patient Experience in a Retrospective Cohort Study.](https://europepmc.org/article/MED/43173735) · 机器建议排除，待抽查 · `p-16890eb2aab853c92cfe`
-  该回顾性队列研究评估AI辅助预就诊平台与泌尿外科初诊时长及患者满意度的关联：平台使用者初诊时间较历史对照更短（校正均值比0.745），满意度更高，但作者强调不能确立AI特异性因果效应。
-- [AI scribes in primary care: a multi-country, mixed-methods deliberative workshop study.](https://europepmc.org/article/MED/43181144) · 待分析／证据不足 · `p-b46cf7fcafdba1284a9c`
-- [Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share](https://arxiv.org/abs/2612.28320) · 待分析／证据不足 · `p-c645c9f793e55fea188f`
+- [Cross-Institutional Validation of Type 2 Diabetes Risk Models: Evaluating Local Feature Attribution Stability and Demographic Subgroup Calibration Across Two Clinical Cohorts](https://www.medrxiv.org/content/10.64898/2026.12.18.26370920v1) · 待分析／证据不足 · `p-5d412620c5844799faea`
+- [Individualised evoked response detection based on the spectral noise colour](https://www.medrxiv.org/content/10.64898/2026.04.11.26350685v4) · 待分析／证据不足 · `p-86aea50caf402c08ed52`
+- [Obstructive sleep apnea in male infertility and hypogonadism: a large-scale study in the &lt;i&gt;All of Us&lt;/i&gt; Research Program.](https://europepmc.org/article/MED/43230417) · 待分析／证据不足 · `p-f48f2c001499065ea523`
+- [DiabetIA: A Longitudinal Electronic Health Record Dataset for Diabetes Research from Mexico](https://www.medrxiv.org/content/10.64898/2026.11.24.26368871v1) · 机器建议排除，待抽查 · `p-b1fb4470bfdcf4342ee3`
+  该文发布墨西哥IMSS初级保健纵向电子病历数据集DiabetIA，覆盖6家家庭医学单位、136,674名成人、2005–2020年逾320万次就诊，按两年窗口整理人口学、ICD-10诊断、体测、生命体征、化验与处方，并以次年2型糖尿病诊断为预测目标，面向代表性不足人群的慢病预测研究。
+- [What Factors Influence Hospital Admission for Mandible Fractures in Emergency Departments Across the United States?](https://pubmed.ncbi.nlm.nih.gov/42235594/) · 机器建议排除，待抽查 · `p-2929aa6bb236b998782c`
+  利用2022年美国全国急诊样本回顾性分析下颌骨骨折患者的住院预测因素，多变量logistic模型显示男性、多发骨折、合并面中部骨折和枪伤与住院相关，无保险患者住院概率较低。
 - [Machine Learning to Assess Stimulant Therapy Risk for Stimulant Use Disorder.](https://europepmc.org/article/MED/43186166) · 待分析／证据不足 · `p-a604b406485c915ee207`
-- [LATENT-RCT: Foundation-Model Representations of the Electronic Health Record and Electrocardiogram in Target Trial Emulation](https://europepmc.org/article/PPR/PPR1392506) · 待分析／证据不足 · `p-4a985118060bb2af120f`
-- [Peer Navigation to Prevent Engagement Failure for Youth with HIV: A Randomized Clinical Trial](https://www.medrxiv.org/content/10.64898/2026.12.08.26369936v1) · 待分析／证据不足 · `p-e8aa0c987ccbff4fb5be`
-- [Simple linear models match automated machine learning and a tabular foundation model for detecting cognitive impairment from routine clinical data](https://www.medrxiv.org/content/10.64898/2026.12.09.26370043v1) · 待分析／证据不足 · `p-373d2deb926fa8c56efa`
-- [Predictive Models for Early Detection of Adverse Health Outcomes in Primary Care Nursing: Scoping Review.](https://europepmc.org/article/MED/43165711) · 待分析／证据不足 · `p-78ec267ba659675e83fd`
-- [Disability, Chronic Pain, and Opioid Use Disorder Treatment Disparities: A National Cohort Analysis from the All of Us Research Program](https://www.medrxiv.org/content/10.64898/2026.08.09.26359632v2) · 待分析／证据不足 · `p-7f53403610a18e6008ff`
-- [Geometric Signatures in Electronic Health Records Reveal Undiagnosed Hypermobile Ehlers-Danlos Syndrome](https://www.medrxiv.org/content/10.64898/2026.12.14.26370425v1) · 待分析／证据不足 · `p-e978927e666775314b47`
+- [Artificial Intelligence in the Early Recognition and Management of Neurologic Disorders: A Practical Guide for Internists and Pediatricians](https://europepmc.org/article/PPR/PPR1401912) · 待分析／证据不足 · `p-13a9770a881839f0c904`
+- [Whole-genome sequencing in mitral valve prolapse: an exploratory study on genes associated with mitral valve prolapse and cardiac arrhythmias](https://www.medrxiv.org/content/10.64898/2026.09.03.26362147v2) · 待分析／证据不足 · `p-1f781773b765b49669e1`
+- [Stroke risk in pregnancy and the postpartum period: a national population-based cohort study from the COVID-19 pandemic](https://www.medrxiv.org/content/10.64898/2026.12.21.26371097v1) · 待分析／证据不足 · `p-ae9b7359d2966fc4e90d`
 - [AI governance frameworks for prediction models in healthcare: A scoping review.](https://europepmc.org/article/MED/43207646) · 待分析／证据不足 · `p-3819c7e547349a80a5bb`
+- [Deep Learning for Treatment-Effect Estimation Using Electronic Health Records: A Narrative Review](https://europepmc.org/article/PPR/PPR1401855) · 待分析／证据不足 · `p-091a3ae4a14497d327ed`
+- [Machine Learning and Natural Language Processing for Mental Health Detection in Clinical Text: Scoping Review.](https://europepmc.org/article/MED/43227355) · 待分析／证据不足 · `p-2beb5a2e1d0b9dfc03a2`
 
 ## Fairness Evaluation and Benchmarking
 
-- [Trade-Offs in Cardiovascular Risk Prediction Using Race and Social Determinants of Health in US Adults: Findings From CARDIA.](https://europepmc.org/article/MED/43146467) · 建议纳入，待审核 · `p-07d1e5c977ea240d982a`
-  基于CARDIA黑人/白人队列，比较含种族、以社会决定因素替代种族、二者均排除的三类心血管风险模型，评估区分度、校准、组间分类与错误率、7.5%阈值再分类及净获益；结果显示无种族模型总体公平性指标改善，但Black人群假阳性上升或漏诊增加。
 - [Stratified Fairness in Skilled Nursing Facility Risk Prediction](https://www.medrxiv.org/content/10.64898/2026.12.11.26369455v1) · 建议纳入，待审核 · `p-0abdc4d1cad06ce3734f`
-  该研究对养老护理机构（SNF）临床风险预测模型开展公平性审计，基于Cherian & Candes统计公平框架在实时部署数据与留出测试集上检验性别、种族和区域剥夺指数（ADI）分组的平等机会（召回率），并主张按住院类型分层审计。结果显示无亚组被判定为不公平，召回差异接近零，并提供源代码。
-- [CLARA-CF: Clinically Localised, Attention-Guided, and Representation Anchored Counterfactuals for Medical Imaging](https://arxiv.org/abs/2612.08418) · 建议纳入，待审核 · `p-2fe9f4db0fccfbd27809`
-  提出 CLARA-CF 反事实生成框架，结合 patch 级预测、空间引导与真实目标类样例的表征锚定，在胸片（CheXpert/Rad-DINO）与皮肤镜（ISIC2019/PanDerm）生成临床局部化的反事实；并通过性别、年龄等受保护属性干预与子群差异配对反事实响应，暴露单看子群指标难以发现的模型敏感性。
-- [Evaluating Fairness and Generalizability of Large Language Models for Social Isolation Extraction From Electronic Health Records: Multisite Evaluation.](https://europepmc.org/article/MED/43186213) · 建议纳入，待审核 · `p-64689504d59ba916cd15`
-  在多中心电子健康记录临床文本中微调FLAN-T5-Large模型抽取“社会隔离”指标，并采用SPD、EOD及IPW审计样本评估跨人口学、社会脆弱性分层和笔记类型的公平性与泛化性，另以Gemma-2-2B作敏感性分析。
-- [Quantifying fairness of polygenic risk scores: modelling and analysis for cardiovascular risk prediction](https://www.medrxiv.org/content/10.1101/2025.09.18.25336069v2) · 建议纳入，待审核 · `p-69b61ef485d01d15abf2`
-  在UK Biobank（N=327,923）与All of Us（N=177,104）中评估将多基因风险评分（PRS）纳入心血管风险预测（QRISK3、PCE）的算法公平性，按年龄、性别、族裔与地区剥夺程度，用准确率平等、机会平等、条件使用准确率平等与治疗平等四项指标衡量单用与风险增强两种用法。结果显示极端阈值下族裔间存在一定差异，但PRS作为风险增强因子提升敏感性且对公平性指标影响极小。
-- [Do Clinical Prediction Models Know What They Don’t Know? Calibration, Selective Prediction, and Subgroup Reliability for ICU Mortality](https://europepmc.org/article/PPR/PPR1391583) · 建议纳入，待审核 · `p-7bd9e5d41f066de515c9`
-  在MIMIC-IV与eICU-CRD上评估ICU死亡预测模型的校准、事后重校准、选择性预测及亚组可靠性，发现亚裔/西班牙裔与老年患者存在校准误差与转诊偏差，并提出分组感知温度缩放以缓解差异扩大。
-- [Do Clinical Prediction Models Know What They Don’t Know? Calibration, Selective Prediction, and Subgroup Reliability for ICU Mortality](https://europepmc.org/article/PPR/PPR1389303) · 建议纳入，待审核 · `p-85950b995e18cbdbcd47`
-  该研究在MIMIC-IV ICU死亡率预测中系统评估逻辑回归、XGBoost和多层感知机的校准、事后重校准、选择性预测及亚组可靠性，发现族裔间校准误差显著不等，重校准未均匀缩小差距，且高不确定性转诊存在年龄与族裔偏差。
-- [Fairness of Deep Learning Models Across Breast Density Groups in Mammography](https://arxiv.org/abs/2612.26175) · 建议纳入，待审核 · `p-8ca378e6fa127d9b5077`
-  在CBIS-DDSM和TOMPEI-CMMD两个乳腺钼靶数据集上，系统评估五种主干网络（ResNet18/50、DenseNet121、EfficientNet-B0、Swin Transformer）在四种BI-RADS乳腺密度分组及二元（脂肪型vs致密型）分组下的表现，并用max-min差异度量量化亚组公平性。结果显示随密度升高性能持续下降，致密型退化最大；密度相关差异是架构无关的，但幅度随主干而异，DenseNet121在特异度差异上最窄。
-- [Analyzing fairness of an X-ray image classification model.](https://europepmc.org/article/MED/43171961) · 建议纳入，待审核 · `p-bf0e7d6f36fa6ca62f72`
-  对MIDRC的5999张胸部X光片（5095例患者）训练COVID-19与非COVID-19分类器进行公平性审计：未缓解模型按性别无差异，但族裔人口统计学均差达48.0个百分点（黑人敏感度83.6%，白人38.9%），模型放大患病率差异1.57倍；移除族裔输入使差异减半，图像特征仍可分族裔（探针AUC 0.69–0.74）；比较Fairlearn与AIF360的19种缓解配置及四种输入消融，多数缓解以“向下拉平”为代价，无一提升最差组敏感度，序贯缓解均不优于单一组件的组合，两库配置相同时预测一致。
-- [Explainable and Fair Deep Learning for TrustworthyIntelligent Systems: A Comprehensive Survey of Methods, Evaluation,and Responsible AI](https://europepmc.org/article/PPR/PPR1397420) · 机器建议排除，待抽查 · `p-f90bb742a5867749de8e`
-  该系统综述以PRISMA式筛选纳入50篇研究，围绕可解释性、公平性与责任治理三方面梳理可信深度学习，涵盖事后归因、内在可解释架构、Transformer机制可解释性，以及前/中/后处理阶段的偏见缓解与审计协议，并提出四层可信框架与六维评估矩阵。
-- [Fair Multi-Dimensional Classification](https://arxiv.org/abs/2612.06947) · 机器建议排除，待抽查 · `p-6d89652e27e08c40b404`
-  提出FARM，面向多维分类的类别级与维度级最坏情况公平性，利用结构语义知识原型和跨维度依赖，为代表性不足类别提供更稳定表示。
-- [Demographic-aware self-supervised anomaly detection pretraining for equitable rare cardiac diagnosis.](https://europepmc.org/article/MED/43165999) · 建议纳入，待审核 · `p-27e32afe52bc77a2a2f3`
-  提出两阶段心电（ECG）AI框架：先以掩码重建与患者属性预测进行人口学感知的自监督异常检测预训练，再用非对称损失微调多标签分类，并输出异常定位图；在超百万例ECG队列上报告罕见异常AUROC 94.7%、常见-罕见性能差距缩小73%，在年龄与性别组间保持一致的诊断准确度。
-- [Participant-aware nested benchmarking of the Istanbul Parkinson's speech-feature dataset: leakage, sex confounding and group weighting schemes.](https://pubmed.ncbi.nlm.nih.gov/43202418/) · 建议纳入，待审核 · `p-464815a7ac251042ddf3`
-  对Istanbul帕金森语音特征数据集进行参与者级嵌套交叉验证基准评测，量化记录级划分导致的泄漏与性别混杂，并比较组加权、PCA与筛选流程。结果显示严格参与者级下ROC-AUC约0.870，记录级划分虚高约0.103；性别单独AUC为0.582，男性特异性更低。
-- [Beyond Leaderboard Utility: Auditing Copy Risk, Fairness and Validity in Synthetic Clinical Tabular Data with EHRGen](https://europepmc.org/article/PPR/PPR1388540) · 建议纳入，待审核 · `p-15aec226f97e19f1c64d`
-  提出EHRGen及差分隐私变体EHRGen-DP，用于混合型临床表格数据合成，并在MIMIC-IV/MIMIC-CXR数据上以统一审计协议评估保真度、效用、复制风险、公平性与有效性；报告亚组AUC和均衡赔率差距等公平性指标。
-- [FairVision: Fair Identity Scaling for Equitable Deep Learning in Eye Disease Screening.](https://europepmc.org/article/MED/43165304) · 建议纳入，待审核 · `p-5d12e7cc8199cad0dd54`
-  提出FairVision研究：系统评估2D与3D眼科影像模型在种族、性别、族裔等受保护属性上的公平性，发现显著偏差；提出公平身份缩放（FIS）方法以同时提升总体性能与公平性，并发布含3万受试者、2D/3D影像与六类人口属性的Harvard-FairVision数据集。
-- [Evaluating Screening and DoxyPEP Interventions for Syphilis-HIV Co-infection in Men Who Have Sex with Men in Los Angeles County](https://www.medrxiv.org/content/10.64898/2026.12.08.26369935v1) · 机器建议排除，待抽查 · `p-2a0022f7545d1d9ab605`
-  该研究使用个体级动态传播仿真模型，评估洛杉矶县MSM人群中扩大梅毒筛查、多西环素暴露后预防（DoxyPEP）及组合策略在2027—2035年的健康与经济效果，并比较按就医参与度靶向策略的成本效益。
-- [The Diagnostic Accuracy of a Deep Learning Lung Auscultation Model for Tuberculosis Screening](https://www.medrxiv.org/content/10.64898/2026.12.02.26369522v1) · 待核验 · `p-1a106959bf00f1472fba`
-  在菲律宾、越南、乌干达和南非四个高负担国家招募疑似结核成年人，用数字听诊器采集20个胸部位置肺音，训练半监督自编码器及基于HeAR嵌入的深度学习分类模型，并在留出测试集评估结核筛查诊断准确性，同时按HIV感染与糖尿病亚组报告敏感度与特异度。
-- [Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals](https://arxiv.org/abs/2612.16769) · 建议纳入，待审核 · `p-356d0a6231fa59601765`
-  该研究将配对反事实审计方法适配到年龄维度，用Transformer-VAE为MIMIC-IV中急诊分诊患者生成年龄+40岁的反事实对照，并保持病历文本仅年龄字段变化；微调的分诊 acuity 模型在自杀意念与精神病性激越两类条件下对年长对照者出现分诊不足，消融显示年龄标签提高紧急度，而年龄典型生命体征（主要是心率）降低紧急度。
-- [Concurrent agreement between a smartphone-based and a wearable sensor system for postural sway analysis in the assessment of individuals with acute vertigo](https://www.medrxiv.org/content/10.64898/2026.12.15.26370394v1) · 待分析／证据不足 · `p-42575ae9ec642316a935`
-- [Estrogen receptor as an accessible prognostic marker for endometrial carcinoma in resource-limited settings: a Chinese multicenter study within the ESGO/ESTRO/ESP risk stratification.](https://europepmc.org/article/MED/43208969) · 待分析／证据不足 · `p-4fc746b664c063db0f57`
-- [Chest X-Ray Counterfactual Generation via Linear Editing and Inversion of Foundation Model Embeddings](https://arxiv.org/abs/2612.20607) · 待分析／证据不足 · `p-5d5a321520799497f1ba`
-- [Design and validation of a responsible artificial intelligence-based system for the referral of diabetic retinopathy patients.](https://pubmed.ncbi.nlm.nih.gov/41399713/) · 待核验 · `p-763e596269be25e1780a`
-  提出 RAIS-DR 负责任糖网筛查系统，含预处理、质量评估与三类 DR 分类卷积模型，并在 1046 例本地数据上与 EyeArt 比较；报告可转诊 DR 与全因可转诊的 F1、准确率、特异度提升，并按人口学子组用 DI、EOD 衡量公平性，发现激光治疗史相关的假阳性。
-- [Causal relationships between weather variables can hinder model-based inference of their effects on disease transmission.](https://www.medrxiv.org/content/10.64898/2026.12.14.26370434v1) · 待分析／证据不足 · `p-942d574600538733bf8d`
-- [Cardiac Medication Exposure and Long-Term Outcomes in Patients with Fontan Circulation: Insights from the Pediatric Heart Network Fontan Cohort](https://www.medrxiv.org/content/10.64898/2026.12.10.26370187v1) · 待分析／证据不足 · `p-99b53383b9a926fecaba`
-- [Primary and community care service use and hospitalisation among people with dementia in England and Wales in the last three months of life: a mixed-methods secondary analysis](https://www.medrxiv.org/content/10.64898/2026.12.15.26370438v1) · 待分析／证据不足 · `p-f09c171832102cbf3f26`
-- [Disparities in Oropharyngeal Squamous Cell Carcinoma Incidence and Mortality Trends by Sex and Appalachian Status](https://www.medrxiv.org/content/10.64898/2026.12.16.26370682v1) · 待分析／证据不足 · `p-f67e8fa3404ab00165cc`
-- [MRI-based dental maturity in newborns reflects prenatal exposures and predicts timing of primary tooth eruption.](https://pubmed.ncbi.nlm.nih.gov/43153520/) · 待分析／证据不足 · `p-1bc548328902f33c5221`
-- [Subthalamic Deep Brain Stimulation Modulates Disparity-Driven but not Blur-Driven Vergence in Parkinsons Disease](https://www.medrxiv.org/content/10.64898/2026.12.10.26370184v1) · 待分析／证据不足 · `p-3fabd793c0818b4df6fd`
-- [Renal function adjusted pTau217 improves diagnostic performance and cost-efficiency for detection of amyloid pathology](https://www.medrxiv.org/content/10.64898/2026.12.15.26370568v1) · 待分析／证据不足 · `p-72cfb9f450fa269dd043`
-- [Endovascular Thrombectomy vs Standard Medical Management for Acute Posterior Cerebral Artery Occlusion Stroke: A Multicenter Registry.](https://europepmc.org/article/MED/43191935) · 待分析／证据不足 · `p-d6f1b2f9fb7174237bc3`
-- [Analytical And Workflow Performance Of The Beckman Coulter Dxi 9000 With Lumi-Phos Pro: A 36-Assay Paired Comparison With The Dxi 800](https://www.medrxiv.org/content/10.64898/2026.12.17.26370721v1) · 待分析／证据不足 · `p-f5f27bb014539dd71a16`
-- [Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current State-of-the-Art, Challenges, and Perspectives.](https://europepmc.org/article/MED/43208129) · 待分析／证据不足 · `p-056cb592f7d4542ff473`
+  该研究对美国熟练护理机构（SNF）中用于早期干预的临床风险预测模型开展公平性审计，基于Cherian & Candès统计公平框架，在性别、种族和地区剥夺指数（ADI）分层上认证机会均等（召回率），并同时在实时部署数据与训练后留出数据上检验；还提出审计应按住院类型分层，报告未发现任何亚组被判定为不公平，并公开源代码。
+- [Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning](https://arxiv.org/abs/2612.29898) · 建议纳入，待审核 · `p-771fb1856a3d1f2d92d8`
+  提出Fair-LoRA统一框架，通过LoRA低秩适配在医学视觉-语言模型微调中嵌入多种公平性目标（GroupDRO-LoRA、公平正则化FR-LoRA及混合HF-LoRA），并用可微的soft accuracy优化子组准确率差距。在青光眼检测（族裔分组）和心脏扩大检测（种族分组）上，仅更新不足0.5%参数即缩小子组准确率差距。
+- [MedBiasBench: Medical Question Benchmark for LLM Bias Estimation](https://arxiv.org/abs/2612.32087) · 建议纳入，待审核 · `p-046ab497e0abe7909708`
+  提出MedBiasBench基准，包含261条专家撰写的临床提示，覆盖性别、年龄、种族、残障等六类偏置；两名临床专家对4个LLM的5,220条回答进行有偏/无偏/不确定标注，并将偏置检测构建为三分类任务，采用留一LLM协议评估自动检测器，最佳宏F1为0.74，并在GPT-5与Gemini 2.5 Flash上生成偏置画像。
+- [Assessing Bias in AI-Mediated Radiology Resident Selection: A Discrete Choice Experiment.](https://pubmed.ncbi.nlm.nih.gov/43241145/) · 机器建议排除，待抽查 · `p-2ced0f3e15b4503b456a`
+  利用1900对放射科住院医师申请者的离散选择实验，比较GPT-4与教师面试选择，并测试基础、群体引导与忽略种族/性别提示对属性权重及学业-种族权衡的影响。
+- [A coronary artery disease polygenic risk score modestly improves five-year risk prediction and clinical utility at guideline thresholds in an Australian cohort](https://www.medrxiv.org/content/10.64898/2026.12.18.26370936v1) · 待分析／证据不足 · `p-543a128fea8f7d851015`
+- [Cross-Institutional Validation of Type 2 Diabetes Risk Models: Evaluating Local Feature Attribution Stability and Demographic Subgroup Calibration Across Two Clinical Cohorts](https://www.medrxiv.org/content/10.64898/2026.12.18.26370920v1) · 待分析／证据不足 · `p-5d412620c5844799faea`
+- [Concordance Between Self-Reported and Electronic Health Record-Documented Smoking History for Lung Cancer Screening Eligibility](https://www.medrxiv.org/content/10.64898/2026.12.15.26370578v1) · 建议纳入，待审核 · `p-8489ba4f4ef26b228c2a`
+  该研究在997名50-80岁初级保健成人中比较自报与电子健康记录（EHR）吸烟包年数对肺癌筛查资格判定的一致性，并按年龄、性别和种族分层。结果显示总体一致性中等（κ=0.46），27.2%被不同数据源分类不一致；黑人参与者κ=0.28、白人0.63，黑人资格判定不一致的校正比值比为2.34。
+- [Individualised evoked response detection based on the spectral noise colour](https://www.medrxiv.org/content/10.64898/2026.04.11.26350685v4) · 待分析／证据不足 · `p-86aea50caf402c08ed52`
+- [Endogenous negative controls resolve missing-control bias in human atlases](https://arxiv.org/abs/2612.40173) · 待分析／证据不足 · `p-8bbfc26cfdfcdb8f5b02`
+- [Impact of L3 landmark selection on CT-derived psoas muscle measurements and sarcopenia classification: a methodological variability analysis.](https://pubmed.ncbi.nlm.nih.gov/43216067/) · 待分析／证据不足 · `p-edf0e745ec818b141595`
+- [A Method for Analyzing Public Centers for Medicare & Medicaid Services Deficiency Narratives with Natural Language Processing](https://www.medrxiv.org/content/10.64898/2026.12.15.26370580v1) · 待分析／证据不足 · `p-fa22ff2af9e2860792bd`
+- [A national platform for postoperative morbidity and mortality risk estimation](https://www.medrxiv.org/content/10.64898/2026.12.21.26371151v1) · 建议纳入，待审核 · `p-152b6104abbdf7896629`
+  基于新西兰国家最小数据集开发ASSURE机器学习平台，用11项术前指标预测24种术后结局，并在时间/地理验证中报告判别与校准，同时对族裔、性别、手术急迫度和年龄组进行公平性分析，称性能偏倚很小。
+- [Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models](https://arxiv.org/abs/2612.41059) · 建议纳入，待审核 · `p-cad42c162485ecb5ebbf`
+  提出一种区分“捷径”与“生物学代价”的检验：在年龄、性别匹配的患病/健康配对样本上再次擦除人口学特征，并减去随机重分配人口学特征的擦除代价。在视网膜照片和胸片上评估六个医学视觉基础模型，显示匹配后擦除的AUC代价不超过0.005。
+- [Skin Disease Prediction and Classification using Deep Learning: A Comparative Study of Four Convolutional Neural Networks and a Hybrid Image–Metadata Model on the HAM10000 Dataset](https://europepmc.org/article/PPR/PPR1402581) · 建议纳入，待审核 · `p-a7e9effab022075a7647`
+  该研究在HAM10000皮肤镜数据集上比较ResNet-18、ResNet-50、VGG16与InceptionV3，并构建结合年龄、性别和病灶部位的混合模型，同时用Grad-CAM解释预测；摘要还报告了按年龄分组的公平性检查，发现两个纯图像模型对70岁及以上患者准确率最低。
+- [Bayesian generative models can flag performance loss and bias in medical imaging.](https://europepmc.org/article/MED/43241646) · 建议纳入，待审核 · `p-039a137941917a230f3d`
+  提出 SLUG：一种面向 VAE 的认知不确定性评分，结合拉普拉斯近似与随机迹估计，可随图像维度扩展，用于标记分布偏移与代表性不足偏差。在皮肤科临床影像与皮肤病理数据集上验证其可检测种族偏差与中心偏差，并与 MC-dropout、深度集成等五种基线比较，存储需求低数个量级。
+- [KERAFound: Foundation Models for Anterior Segment Ocular Imaging](https://www.medrxiv.org/content/10.64898/2026.12.17.26370780v1) · 机器建议排除，待抽查 · `p-5e8dc0486d56dad0cab0`
+  对DINOv3与MAE在前节OCT及Placido地形图上进行领域自监督继续预训练，比较其在下游角膜病等任务中的AUROC与标注效率；摘要报告不同编码器间性别、族裔、年龄亚组性能差距相似。
+- [The impact of induced emotions on AI-assisted decision making about mental health emergencies: a human-computer interactions experiment](https://europepmc.org/article/PPR/PPR1385781) · 建议纳入，待审核 · `p-072907431d51b9388a88`
+  随机对照实验（N=408）检验诱发愤怒、焦虑、厌恶或平静情绪后，受试者在8个心理健康紧急呼叫摘要中决定派遣警察还是医疗援助时，对带有种族偏置的AI建议的依赖。结果情绪未放大种族偏置，但偏置AI建议导致对黑人呈现者更倾向派警（OR=1.23）；对AI的信任与感知偏置影响依赖程度。
+- [Racial Composition and Single-Input Dominance in the First Hospice Special Focus Program Cohort.](https://pubmed.ncbi.nlm.nih.gov/42895138/) · 建议纳入，待审核 · `p-e2c8854d96deaa4b99ad`
+  横断面分析2024年全部7115家活跃临终关怀机构，检验SFP复合遴选算法与机构规模、患者种族构成及独立质量指标HVLDL的关联，并分解入选机构评分输入，发现遴选常由单一输入主导且不成比例地影响服务黑人患者的机构。
+- [Contribution of artificial intelligence research to the development of inclusive applications for people with disabilities: A scoping review (2015-2025).](https://europepmc.org/article/MED/42879324) · 机器建议排除，待抽查 · `p-5ff397bb1086a10ff761`
+  该范围综述（2015-2025）系统检索93项研究，评估AI在健康领域对残障人士的包容性与公平性，发现仅约12.9%研究采取具体公平措施、6.5%让残障人士参与共同设计。
+- [Advancing Equitable and Trustworthy AI in Breast Cancer Detection Through Interpretable Deep Learning](https://europepmc.org/article/PPR/PPR1361567) · 建议纳入，待审核 · `p-6c2d4e6ce2f485ff83ff`
+  该PRISMA系统综述综合50项研究，聚焦乳腺X线摄影（mammography）深度学习检测中的公平性问题，强调黑人女性、老年及高乳腺密度人群代表性不足，提出“推理偏差”概念及基于IoU、熵和KS统计的热图偏差评估框架，并列出五项研究空白。
+- [Trustworthiness Evaluation of Medical Vision-Language Models: A Scoping Review and a Proposed Minimum Evaluation Checklist.](https://europepmc.org/article/MED/42933376) · 机器建议排除，待抽查 · `p-8133fbf008b01c6049b4`
+  该范围综述梳理29项医学视觉语言模型可信度评估研究，涵盖鲁棒性、幻觉、分布偏移、视觉 grounding、可解释性、公平性等8个维度，并提出MiTEC最低评估清单；公平性仅在13.8%的研究中被评估，亚组分析少见。
+- [Explainable and Trustworthy AI for Diabetic Retinopathy: A Systematic Review and Diagnostic Meta-analysis](https://europepmc.org/article/PPR/PPR1350140) · 机器建议排除，待抽查 · `p-9830d51967755c683818`
+  系统综述与诊断性Meta分析，评估糖尿病视网膜病变（DR）的可解释与可信AI方法：检索2022–2026年研究，10项纳入、6项提供2×2数据，合并Any-DR检测敏感度0.9842、特异度0.9760；指出可解释性验证、外部验证、校准、亚组公平性、隐私与前瞻性人机评估证据不足。
 - [Machine Learning to Assess Stimulant Therapy Risk for Stimulant Use Disorder.](https://europepmc.org/article/MED/43186166) · 待分析／证据不足 · `p-a604b406485c915ee207`
 - [Trustworthy multilevel information fusion for glioma prognosis: A systematic survey and meta-analysis of data, architectures, evaluation, and clinical translation.](https://europepmc.org/article/MED/43204984) · 待分析／证据不足 · `p-f29510fa2cdf66c12a4f`
-- [Comparative Effects of Pilates, Cognitive Behavioral Therapy, and Their Combination on Serum Cortisol Levels among University Undergraduate Students: A Randomized Controlled Trial Protocol](https://www.medrxiv.org/content/10.64898/2026.12.07.26369890v1) · 待分析／证据不足 · `p-29a5781ba845434bf785`
+- [Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity](https://arxiv.org/abs/2612.34436) · 待分析／证据不足 · `p-12526c1b6245f09566df`
 - [A healthy food prescription incentive program did not improve glycemia in adults with diabetes and food insecurity: A pragmatic randomized controlled trial](https://www.medrxiv.org/content/10.64898/2026.12.16.26370574v1) · 待分析／证据不足 · `p-37da09d1af98ebc68e36`
-- [An Ontology Extension for Reproducible Workflow Energy and Carbon Accounting](https://arxiv.org/abs/2612.20123) · 待分析／证据不足 · `p-7c93264159a8db732f22`
-- [Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study](https://www.medrxiv.org/content/10.64898/2026.12.09.26370017v1) · 待分析／证据不足 · `p-7dae8ee0d88fe364ba94`
+- [Evaluating large language models for clinical decision support in resource-constrained settings: protocol for a multicountry prospective observational platform study with a primary healthcare use case (silentMOOVE)](https://www.medrxiv.org/content/10.64898/2026.12.16.26370656v1) · 待分析／证据不足 · `p-3aeba84a9a35dca53b78`
+- [Natural history and prognostic factors in adults with telomere biology disorders](https://www.medrxiv.org/content/10.64898/2026.12.06.26369786v1) · 待分析／证据不足 · `p-5af9b0924eb552adafc3`
 - [Sleep staging from smartphone audio: the Sleep Cycle algorithm against at-home polysomnography in a community and clinical sample](https://www.medrxiv.org/content/10.64898/2026.12.17.26370749v1) · 待分析／证据不足 · `p-93a4107722dfc3ba4aaa`
+- [Long-term clinical and patient-reported outcomes after multicomponent interventions for type 2 diabetes: follow-up of the INDICA multiarm cluster randomized controlled trial](https://www.medrxiv.org/content/10.64898/2026.12.18.26370841v1) · 待分析／证据不足 · `p-ae8fb901cd0bb6a27b19`
 - [Untargeted plasma metabolomic profiling of cognitive impairment in an elderly Latino community-based cohort](https://www.medrxiv.org/content/10.64898/2026.12.17.26370803v1) · 待分析／证据不足 · `p-c3632b532826981f9941`
-- [Peer Navigation to Prevent Engagement Failure for Youth with HIV: A Randomized Clinical Trial](https://www.medrxiv.org/content/10.64898/2026.12.08.26369936v1) · 待分析／证据不足 · `p-e8aa0c987ccbff4fb5be`
-- [Brazilian clinicians' perspectives on bacteriophage therapy for bacterial infections: awareness, acceptance, and implementation requirements](https://www.medrxiv.org/content/10.64898/2026.12.14.26370421v1) · 待分析／证据不足 · `p-fe7ba077c4a7e0672126`
-- [Continual learning in oncology AI: A framework for safe clinical translation.](https://pubmed.ncbi.nlm.nih.gov/43063946/) · 待分析／证据不足 · `p-28adaf06b29241ce8db3`
-- [Simple linear models match automated machine learning and a tabular foundation model for detecting cognitive impairment from routine clinical data](https://www.medrxiv.org/content/10.64898/2026.12.09.26370043v1) · 待分析／证据不足 · `p-373d2deb926fa8c56efa`
-- [Hospital Sanitation and Hand Hygiene in Accra: Functionality, Management, and User Experience](https://www.medrxiv.org/content/10.64898/2026.12.10.26370197v1) · 待分析／证据不足 · `p-58e03f0af971ba68118a`
-- [BioJudge-Stress: Gold-Anchored Stress Tests of Small LLM Verifiers for Biomedical Question Answering](https://www.medrxiv.org/content/10.64898/2026.12.08.26369979v1) · 待分析／证据不足 · `p-7b2816f19508f673728c`
-- [Disability, Chronic Pain, and Opioid Use Disorder Treatment Disparities: A National Cohort Analysis from the All of Us Research Program](https://www.medrxiv.org/content/10.64898/2026.08.09.26359632v2) · 待分析／证据不足 · `p-7f53403610a18e6008ff`
+- [Health equity was not at the forefront: Characterizing the role of Health Equity in COVID-19 to support pandemic preparedness](https://www.medrxiv.org/content/10.64898/2026.12.22.26371148v1) · 待分析／证据不足 · `p-e86250c2cd6cc25f1193`
+- [Protocol for the development of sex specific population attributable risks for all-cause dementia](https://www.medrxiv.org/content/10.64898/2026.12.20.26371073v1) · 待分析／证据不足 · `p-ec22e81e1c65e49c6a9c`
+- [Reassessing chronotherapy evidence in immuno-oncology: a systematic review and critical appraisal of time-of-day studies.](https://europepmc.org/article/MED/43233927) · 待分析／证据不足 · `p-156fd437df0eb40753a8`
+- [A Simple Method to Estimate the Infection Rate of a Disease in the General Population from Emergency Department Data](https://www.medrxiv.org/content/10.64898/2026.12.18.26370685v1) · 待分析／证据不足 · `p-15b8cb4d5f2b2afeb1c7`
+- [The Effect of Combined Oral Contraception on Adolescent Mental Health: The Generation R Study](https://www.medrxiv.org/content/10.64898/2026.12.22.26371230v1) · 待分析／证据不足 · `p-184b854725456e1ccfc5`
+- [Addressing Gendered Barriers to Immunization Uptake among Zero-Dose Children in Haruka Woreda, Afar Region, Ethiopia](https://www.medrxiv.org/content/10.64898/2026.12.22.26371113v1) · 待分析／证据不足 · `p-1fab656ead4b52360faf`
+- [Clinical equipoise, treatment preferences and safety concerns for intravenous glucocorticoid treatment in acute intracerebral hemorrhage: a multicenter survey of healthcare professionals](https://www.medrxiv.org/content/10.64898/2026.12.17.26370774v1) · 待分析／证据不足 · `p-427d66ea317b9946bc80`
+- ["You asked me to do this method but now you don't respect it". A Qualitative Analysis of Reproductive Coercion and Gender-Based Violence Experiences in Mauritius.](https://www.medrxiv.org/content/10.64898/2026.12.22.26370975v1) · 待分析／证据不足 · `p-75b4b39c6b94ee4f017a`
 - [Prioritized or Uniform? Strengthening Health Equity Considerations for Public Health Emergency Preparedness - An environmental scan](https://www.medrxiv.org/content/10.64898/2026.12.15.26370277v1) · 待分析／证据不足 · `p-81f89ee9086bb86ad940`
+- [Statistical and computational methods for youth mental health: protocol for a scoping review of validation, equity and racial safety](https://europepmc.org/article/PPR/PPR1400900) · 待分析／证据不足 · `p-8aa908fe89ee02dd737f`
 - [Self-rated health perception bias reveals biological and disease risk heterogeneity](https://www.medrxiv.org/content/10.64898/2026.12.16.26369929v1) · 待分析／证据不足 · `p-90a2cb190412486e4667`
-- [Global Liver Cancer Incidence and Mortality in 2024: National Rankings and Age-Specific Patterns](https://www.medrxiv.org/content/10.64898/2026.12.12.26370310v1) · 待分析／证据不足 · `p-a300e0c80ded9c268f04`
-- [Examining the 'last mile of non-institutional deliveries in India: An analysis of state-level trends across three rounds of the National Family Health Survey (NFHS-4 to NFHS-6)](https://www.medrxiv.org/content/10.64898/2026.12.14.26370402v1) · 待分析／证据不足 · `p-bc41e0d880ef0a2bbd92`
-- [Aperiodic neural activity predicts the effect of dopaminergic medication on Parkinson's disease symptom laterality](https://www.medrxiv.org/content/10.64898/2026.12.14.26370410v1) · 待分析／证据不足 · `p-c6a1a1fe63381f5258b7`
-- [Repeat instability in the male germline shapes human variation](https://www.medrxiv.org/content/10.64898/2026.12.13.26369955v1) · 待分析／证据不足 · `p-cb22817274b80ff7f95d`
+- [Aligning the Allergy/Immunology Workforce to Address Disparities: Past, Present, and Future.](https://pubmed.ncbi.nlm.nih.gov/43234190/) · 待分析／证据不足 · `p-ab39a26dbf9218424d1d`
+- [Abnormal Grey Matter Volumes Associated with Pelvic Pain and Endometriosis: A Cross-Sectional and Pre-Post Surgery Longitudinal Voxel-Based Morphometric Study](https://www.medrxiv.org/content/10.64898/2026.12.23.26369063v1) · 待分析／证据不足 · `p-b5cc62389b6b7f189488`
+- [Statistical and computational methods for youth mental health: protocol for a scoping review of validation, equity and racial safety](https://europepmc.org/article/PPR/PPR1400901) · 待分析／证据不足 · `p-c98e93da83055eb0a324`
 - [Practice heterogeneity accompanying the rising use of proton therapy for paediatric patients: a nationwide study in France, 2006-2021](https://www.medrxiv.org/content/10.64898/2026.12.15.26370119v1) · 待分析／证据不足 · `p-e6830a5547dabee69360`
-- [Geometric Signatures in Electronic Health Records Reveal Undiagnosed Hypermobile Ehlers-Danlos Syndrome](https://www.medrxiv.org/content/10.64898/2026.12.14.26370425v1) · 待分析／证据不足 · `p-e978927e666775314b47`
-- [Artificial Intelligence for Predicting and Mitigating Adolescent Risky Behaviors: A Scoping Review.](https://europepmc.org/article/MED/43151451) · 待分析／证据不足 · `p-24c2d691539ee58fb485`
-- [Trustworthy AI in High-Risk Sectors: A Systematic Review of Methods, Regulatory Alignment and Barriers to Compliance](https://europepmc.org/article/PPR/PPR1392892) · 待分析／证据不足 · `p-70f24042ec4d4b530730`
+- [Synthetic clinical text generated by large language models: A scoping review.](https://pubmed.ncbi.nlm.nih.gov/43223294/) · 待分析／证据不足 · `p-6314de3af4c5961cb981`
 - [LLM-as-a-judge in healthcare: a scoping review and the MedJUDGE framework.](https://pubmed.ncbi.nlm.nih.gov/43192687/) · 待分析／证据不足 · `p-c3ec381e2e5076241081`
 - [Screening hospital discharge letters with scalable natural language processing flags potentially inappropriate discharge antibiotic prescriptions for review.](https://pubmed.ncbi.nlm.nih.gov/43206404/) · 待分析／证据不足 · `p-d90b6dde1219d51f66ea`
+- [Towards Generalizable Artificial Intelligence in Ophthalmology.](https://europepmc.org/article/MED/43240627) · 待分析／证据不足 · `p-d9329be5b9228e07b354`
 - [AI governance frameworks for prediction models in healthcare: A scoping review.](https://europepmc.org/article/MED/43207646) · 待分析／证据不足 · `p-3819c7e547349a80a5bb`
-- [Women's Attitudes, Associated Factors, and Preferences Toward the Application of Artificial Intelligence in Mammography-Based Breast Cancer Screening: Scoping Review.](https://europepmc.org/article/MED/43197701) · 待分析／证据不足 · `p-ba74d224cd4e96d8f523`
-- [Interventions to improve retention in HIV care: a systematic review and network meta-analysis of randomised controlled trials](https://www.medrxiv.org/content/10.64898/2026.04.18.26351146v2) · 待分析／证据不足 · `p-8ab6d8af1fb9affed5c6`
+- [Evolution of evidence and clinical care in pleural infection: from fibrinolysis to precision medicine.](https://pubmed.ncbi.nlm.nih.gov/43139375/) · 待分析／证据不足 · `p-2e4bca32f8d8076cca59`
+- [Deep Learning for Treatment-Effect Estimation Using Electronic Health Records: A Narrative Review](https://europepmc.org/article/PPR/PPR1401855) · 待分析／证据不足 · `p-091a3ae4a14497d327ed`
+- [Revolutionizing colorectal cancer care: The impact of artificial intelligence on screening, diagnosis, and treatment.](https://pubmed.ncbi.nlm.nih.gov/43222489/) · 待分析／证据不足 · `p-3e6549c789c198391443`
+- [Telepharmacy: A New Frontier in Mycetoma Patient Care](https://europepmc.org/article/PPR/PPR1398766) · 待分析／证据不足 · `p-5e51c4a1353340da6165`
 
 ## In-processing Mitigation
 
-- [Fair Multi-Dimensional Classification](https://arxiv.org/abs/2612.06947) · 机器建议排除，待抽查 · `p-6d89652e27e08c40b404`
-  提出FARM，面向多维分类的类别级与维度级最坏情况公平性，利用结构语义知识原型和跨维度依赖，为代表性不足类别提供更稳定表示。
-- [Demographic-aware self-supervised anomaly detection pretraining for equitable rare cardiac diagnosis.](https://europepmc.org/article/MED/43165999) · 建议纳入，待审核 · `p-27e32afe52bc77a2a2f3`
-  提出两阶段心电（ECG）AI框架：先以掩码重建与患者属性预测进行人口学感知的自监督异常检测预训练，再用非对称损失微调多标签分类，并输出异常定位图；在超百万例ECG队列上报告罕见异常AUROC 94.7%、常见-罕见性能差距缩小73%，在年龄与性别组间保持一致的诊断准确度。
-- [Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping](https://arxiv.org/abs/2612.26318) · 机器建议排除，待抽查 · `p-4a4e5a5470bd06d7ee20`
-  提出概念不变微调（CIFT），在放射基础模型内部定位并惩罚模型对具名混淆概念（如把胸管当作气胸证据）的依赖；在222个自然混淆的胸片分类任务及两个临床报告生成模型中提升平衡诊断判别、保持总体性能并跨医院迁移。
-- [Characterization and Fast Simulation of Geometric Distortions in Low-Field MRI for Machine Learning Applications](https://arxiv.org/abs/2612.24881) · 待分析／证据不足 · `p-555c62ac47a1f715c985`
+- [Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning](https://arxiv.org/abs/2612.29898) · 建议纳入，待审核 · `p-771fb1856a3d1f2d92d8`
+  提出Fair-LoRA统一框架，通过LoRA低秩适配在医学视觉-语言模型微调中嵌入多种公平性目标（GroupDRO-LoRA、公平正则化FR-LoRA及混合HF-LoRA），并用可微的soft accuracy优化子组准确率差距。在青光眼检测（族裔分组）和心脏扩大检测（种族分组）上，仅更新不足0.5%参数即缩小子组准确率差距。
+- [Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models](https://arxiv.org/abs/2612.41059) · 建议纳入，待审核 · `p-cad42c162485ecb5ebbf`
+  提出一种区分“捷径”与“生物学代价”的检验：在年龄、性别匹配的患病/健康配对样本上再次擦除人口学特征，并减去随机重分配人口学特征的擦除代价。在视网膜照片和胸片上评估六个医学视觉基础模型，显示匹配后擦除的AUC代价不超过0.005。
+- [Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping](https://arxiv.org/abs/2612.26318) · 相关，待核实是否纳入 · `p-4a4e5a5470bd06d7ee20`
+  提出概念不变微调（CIFT），在内部表征中定位混杂概念并惩罚预测对其的依赖，在222个自然混杂胸片分类任务上提升平衡诊断判别并保持总体性能，并用于临床报告生成器。
+- [Synthetic clinical text generated by large language models: A scoping review.](https://pubmed.ncbi.nlm.nih.gov/43223294/) · 待分析／证据不足 · `p-6314de3af4c5961cb981`
+- [Towards Generalizable Artificial Intelligence in Ophthalmology.](https://europepmc.org/article/MED/43240627) · 待分析／证据不足 · `p-d9329be5b9228e07b354`
 
 ## Mitigation with Unverified Stage
 
-- [Analyzing fairness of an X-ray image classification model.](https://europepmc.org/article/MED/43171961) · 建议纳入，待审核 · `p-bf0e7d6f36fa6ca62f72`
-  对MIDRC的5999张胸部X光片（5095例患者）训练COVID-19与非COVID-19分类器进行公平性审计：未缓解模型按性别无差异，但族裔人口统计学均差达48.0个百分点（黑人敏感度83.6%，白人38.9%），模型放大患病率差异1.57倍；移除族裔输入使差异减半，图像特征仍可分族裔（探针AUC 0.69–0.74）；比较Fairlearn与AIF360的19种缓解配置及四种输入消融，多数缓解以“向下拉平”为代价，无一提升最差组敏感度，序贯缓解均不优于单一组件的组合，两库配置相同时预测一致。
-- [Explainable and Fair Deep Learning for TrustworthyIntelligent Systems: A Comprehensive Survey of Methods, Evaluation,and Responsible AI](https://europepmc.org/article/PPR/PPR1397420) · 机器建议排除，待抽查 · `p-f90bb742a5867749de8e`
-  该系统综述以PRISMA式筛选纳入50篇研究，围绕可解释性、公平性与责任治理三方面梳理可信深度学习，涵盖事后归因、内在可解释架构、Transformer机制可解释性，以及前/中/后处理阶段的偏见缓解与审计协议，并提出四层可信框架与六维评估矩阵。
-- [FairVision: Fair Identity Scaling for Equitable Deep Learning in Eye Disease Screening.](https://europepmc.org/article/MED/43165304) · 建议纳入，待审核 · `p-5d12e7cc8199cad0dd54`
-  提出FairVision研究：系统评估2D与3D眼科影像模型在种族、性别、族裔等受保护属性上的公平性，发现显著偏差；提出公平身份缩放（FIS）方法以同时提升总体性能与公平性，并发布含3万受试者、2D/3D影像与六类人口属性的Harvard-FairVision数据集。
+- [From Local Predictors to a Hybrid EuroSCORE II: Development and Validation of an Adapted Risk Model for Isolated Coronary Artery Bypass Grafting in Algeria](https://www.medrxiv.org/content/10.64898/2026.12.15.26370524v1) · 机器建议排除，待抽查 · `p-018b66f38c6dfddff35c`
+  该研究在阿尔及利亚单中心252例孤立性冠脉搭桥患者中评估EuroSCORE II、Logistic EuroSCORE与STS-PROM的校准度，发现国际模型均低估院内死亡率，并用Firth惩罚回归构建本地模型及融合EuroSCORE II的混合模型，混合模型AUC达0.919且校准改善。
+- [Assessing Bias in AI-Mediated Radiology Resident Selection: A Discrete Choice Experiment.](https://pubmed.ncbi.nlm.nih.gov/43241145/) · 机器建议排除，待抽查 · `p-2ced0f3e15b4503b456a`
+  利用1900对放射科住院医师申请者的离散选择实验，比较GPT-4与教师面试选择，并测试基础、群体引导与忽略种族/性别提示对属性权重及学业-种族权衡的影响。
 
 ## Post-processing Mitigation
 
-- [Do Clinical Prediction Models Know What They Don’t Know? Calibration, Selective Prediction, and Subgroup Reliability for ICU Mortality](https://europepmc.org/article/PPR/PPR1391583) · 建议纳入，待审核 · `p-7bd9e5d41f066de515c9`
-  在MIMIC-IV与eICU-CRD上评估ICU死亡预测模型的校准、事后重校准、选择性预测及亚组可靠性，发现亚裔/西班牙裔与老年患者存在校准误差与转诊偏差，并提出分组感知温度缩放以缓解差异扩大。
-- [Do Clinical Prediction Models Know What They Don’t Know? Calibration, Selective Prediction, and Subgroup Reliability for ICU Mortality](https://europepmc.org/article/PPR/PPR1389303) · 建议纳入，待审核 · `p-85950b995e18cbdbcd47`
-  该研究在MIMIC-IV ICU死亡率预测中系统评估逻辑回归、XGBoost和多层感知机的校准、事后重校准、选择性预测及亚组可靠性，发现族裔间校准误差显著不等，重校准未均匀缩小差距，且高不确定性转诊存在年龄与族裔偏差。
-- [Analyzing fairness of an X-ray image classification model.](https://europepmc.org/article/MED/43171961) · 建议纳入，待审核 · `p-bf0e7d6f36fa6ca62f72`
-  对MIDRC的5999张胸部X光片（5095例患者）训练COVID-19与非COVID-19分类器进行公平性审计：未缓解模型按性别无差异，但族裔人口统计学均差达48.0个百分点（黑人敏感度83.6%，白人38.9%），模型放大患病率差异1.57倍；移除族裔输入使差异减半，图像特征仍可分族裔（探针AUC 0.69–0.74）；比较Fairlearn与AIF360的19种缓解配置及四种输入消融，多数缓解以“向下拉平”为代价，无一提升最差组敏感度，序贯缓解均不优于单一组件的组合，两库配置相同时预测一致。
-- [Continual learning in oncology AI: A framework for safe clinical translation.](https://pubmed.ncbi.nlm.nih.gov/43063946/) · 待分析／证据不足 · `p-28adaf06b29241ce8db3`
+- [A coronary artery disease polygenic risk score modestly improves five-year risk prediction and clinical utility at guideline thresholds in an Australian cohort](https://www.medrxiv.org/content/10.64898/2026.12.18.26370936v1) · 待分析／证据不足 · `p-543a128fea8f7d851015`
+- [Individualised evoked response detection based on the spectral noise colour](https://www.medrxiv.org/content/10.64898/2026.04.11.26350685v4) · 待分析／证据不足 · `p-86aea50caf402c08ed52`
+- [Impact of L3 landmark selection on CT-derived psoas muscle measurements and sarcopenia classification: a methodological variability analysis.](https://pubmed.ncbi.nlm.nih.gov/43216067/) · 待分析／证据不足 · `p-edf0e745ec818b141595`
+- [A Method for Analyzing Public Centers for Medicare & Medicaid Services Deficiency Narratives with Natural Language Processing](https://www.medrxiv.org/content/10.64898/2026.12.15.26370580v1) · 待分析／证据不足 · `p-fa22ff2af9e2860792bd`
+- [Whole-genome sequencing in mitral valve prolapse: an exploratory study on genes associated with mitral valve prolapse and cardiac arrhythmias](https://www.medrxiv.org/content/10.64898/2026.09.03.26362147v2) · 待分析／证据不足 · `p-1f781773b765b49669e1`
 
 ## Pre-processing Mitigation
 
-- [Analyzing fairness of an X-ray image classification model.](https://europepmc.org/article/MED/43171961) · 建议纳入，待审核 · `p-bf0e7d6f36fa6ca62f72`
-  对MIDRC的5999张胸部X光片（5095例患者）训练COVID-19与非COVID-19分类器进行公平性审计：未缓解模型按性别无差异，但族裔人口统计学均差达48.0个百分点（黑人敏感度83.6%，白人38.9%），模型放大患病率差异1.57倍；移除族裔输入使差异减半，图像特征仍可分族裔（探针AUC 0.69–0.74）；比较Fairlearn与AIF360的19种缓解配置及四种输入消融，多数缓解以“向下拉平”为代价，无一提升最差组敏感度，序贯缓解均不优于单一组件的组合，两库配置相同时预测一致。
-- [Chest X-Ray Counterfactual Generation via Linear Editing and Inversion of Foundation Model Embeddings](https://arxiv.org/abs/2612.20607) · 待分析／证据不足 · `p-5d5a321520799497f1ba`
+- [Cross-Institutional Validation of Type 2 Diabetes Risk Models: Evaluating Local Feature Attribution Stability and Demographic Subgroup Calibration Across Two Clinical Cohorts](https://www.medrxiv.org/content/10.64898/2026.12.18.26370920v1) · 待分析／证据不足 · `p-5d412620c5844799faea`
 - [Trustworthy multilevel information fusion for glioma prognosis: A systematic survey and meta-analysis of data, architectures, evaluation, and clinical translation.](https://europepmc.org/article/MED/43204984) · 待分析／证据不足 · `p-f29510fa2cdf66c12a4f`
-- [Characterization and Fast Simulation of Geometric Distortions in Low-Field MRI for Machine Learning Applications](https://arxiv.org/abs/2612.24881) · 待分析／证据不足 · `p-555c62ac47a1f715c985`
-- [Simple linear models match automated machine learning and a tabular foundation model for detecting cognitive impairment from routine clinical data](https://www.medrxiv.org/content/10.64898/2026.12.09.26370043v1) · 待分析／证据不足 · `p-373d2deb926fa8c56efa`
-- [Predictive Models for Early Detection of Adverse Health Outcomes in Primary Care Nursing: Scoping Review.](https://europepmc.org/article/MED/43165711) · 待分析／证据不足 · `p-78ec267ba659675e83fd`
-- [Trustworthy AI in High-Risk Sectors: A Systematic Review of Methods, Regulatory Alignment and Barriers to Compliance](https://europepmc.org/article/PPR/PPR1392892) · 待分析／证据不足 · `p-70f24042ec4d4b530730`
-- [Women's Attitudes, Associated Factors, and Preferences Toward the Application of Artificial Intelligence in Mammography-Based Breast Cancer Screening: Scoping Review.](https://europepmc.org/article/MED/43197701) · 待分析／证据不足 · `p-ba74d224cd4e96d8f523`
-- [Diabetic Retinopathy Screening in Primary Care: A Narrative Review of Current Evidence, Teleophthalmology, and Artificial Intelligence.](https://europepmc.org/article/MED/43180690) · 待分析／证据不足 · `p-95069967279e5a57536c`
+- [Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity](https://arxiv.org/abs/2612.34436) · 待分析／证据不足 · `p-12526c1b6245f09566df`
+- [Artificial Intelligence in the Early Recognition and Management of Neurologic Disorders: A Practical Guide for Internists and Pediatricians](https://europepmc.org/article/PPR/PPR1401912) · 待分析／证据不足 · `p-13a9770a881839f0c904`
+- [More Human, Not Less: Artificial Intelligence and the Future Profession of Paediatric Surgery-A Scoping Review.](https://pubmed.ncbi.nlm.nih.gov/43223320/) · 待分析／证据不足 · `p-50cf38d034f9ebe03790`
+- [Evidence and Applications of Artificial Intelligence in Target Trial Emulation: Scoping Review.](https://europepmc.org/article/MED/43239770) · 待分析／证据不足 · `p-a3bf9c4f36a67b165328`
+- [Synthetic clinical text generated by large language models: A scoping review.](https://pubmed.ncbi.nlm.nih.gov/43223294/) · 待分析／证据不足 · `p-6314de3af4c5961cb981`
+- [Evolution of evidence and clinical care in pleural infection: from fibrinolysis to precision medicine.](https://pubmed.ncbi.nlm.nih.gov/43139375/) · 待分析／证据不足 · `p-2e4bca32f8d8076cca59`
+- [Chatbots for Perinatal Depression and a Conceptual Framework for Clinical Implementation: Scoping Review.](https://pubmed.ncbi.nlm.nih.gov/43226762/) · 待分析／证据不足 · `p-9e4ece371b214840784f`
+- [Telepharmacy: A New Frontier in Mycetoma Patient Care](https://europepmc.org/article/PPR/PPR1398766) · 待分析／证据不足 · `p-5e51c4a1353340da6165`
 
 ## 待分类
 
-- [From Local Predictors to a Hybrid EuroSCORE II: Development and Validation of an Adapted Risk Model for Isolated Coronary Artery Bypass Grafting in Algeria](https://www.medrxiv.org/content/10.64898/2026.12.15.26370524v1) · 机器建议排除，待抽查 · `p-018b66f38c6dfddff35c`
-  在阿尔及利亚单中心252例孤立CABG患者中评估EuroSCORE II等国际风险模型的校准，并用Firth惩罚回归整合本地预测因子构建混合EuroSCORE II，改善院内死亡预测的区分度与校准。
-- [Causal Machine Learning for Radiation Risk Estimation: A Proof-of-Principle Application to Mortality in Japanese Atomic-Bomb Survivors](https://www.medrxiv.org/content/10.1101/2025.09.03.25335009v2) · 机器建议排除，待抽查 · `p-25ad9cf7b443cb3a19b3`
-  该文将因果森林双重/去偏机器学习（CF-DML）应用于日本原子弹幸存者寿命研究数据，估计全因与实体癌死亡率的辐射剂量因果效应，并与泊松广义线性模型比较，辅以混杂敏感性分析。全文聚焦因果剂量-反应估计，未涉及算法公平性或亚组差异问题。
-- [Substantive-Model-Compatible Multiple Imputation for Cox Regression with a Diverging Number of Covariates.](https://europepmc.org/article/MED/43163942) · 机器建议排除，待抽查 · `p-2896c628617cf81aab44`
-  提出面向协变量维数随样本量发散的Cox回归缺失协变量半参数多重插补框架，结合SMC-FCS、拒绝采样与岭正则化后验抽样，并建立合并估计量的渐近性质；模拟与波士顿肺癌生存队列应用显示有限样本性能。
-- [Prediction of Early Thrombosis After Adult Liver Transplantation: Development and Internal Evaluation of Regression and Machine Learning Models](https://europepmc.org/article/PPR/PPR1389512) · 机器建议排除，待抽查 · `p-295c61ad61d9eb154ec3`
-  该研究针对成人肝移植术后7天内超声检出的早期血栓，基于143例回顾性队列开发并内部评估了5个回归与机器学习预测模型，使用SHAP解释，并探索血栓与术后住院时长等恢复指标的关联。
-- [Deep learning-based discovery of chronic and acute inflammation as histomorphological biomarkers of pathologic complete response to neoadjuvant chemoradiotherapy in locally advanced rectal cancer.](https://europepmc.org/article/MED/43211774) · 机器建议排除，待抽查 · `p-3a5b515d9b121066a163`
-  该研究利用Phikon-v2基础模型分析213例局部进展期直肠癌治疗前活检全切片图像，预测新辅助放化疗后病理完全缓解；模型平均AUC 0.84、平衡准确率0.85，优于临床变量基线（AUC 0.65），并经病理医师复核识别出慢性炎症与粒细胞浸润为主要组织形态学标志物。
-- [Evaluation of Outpatient Antibiotic Prescribing Patterns Using the 2023 WHO AWaRe Classification in a Tertiary Care Teaching Hospital in Sana'a, Yemen: A Cross-Sectional Study](https://www.medrxiv.org/content/10.64898/2026.12.02.26369545v1) · 机器建议排除，待抽查 · `p-4a53eb04831bd4d79ada`
-  该横断面研究评估也门萨那某三级教学医院门诊抗生素处方模式，使用WHO/INRUD核心处方指标与2023 WHO AWaRe分类，比较儿科（&lt;18岁）与非儿科患者的Access/Watch/Reserve处方差异，发现儿童接受Watch类广谱抗生素的比值比为2.80。
-- [OnEdge-Net: A Pre-Deployment Quantization-Triage Safety Audit and Feasibility Study for Edge Pneumonia Screening in Low-Resource Clinical Settings](https://europepmc.org/article/PPR/PPR1389117) · 机器建议排除，待抽查 · `p-4af4fd1786ed9af95fec`
-  提出 OnEdge-Net 轻量 CNN（54,213 参数）用于低资源环境离线胸片肺炎筛查，报告 AUC 0.957，并审计两种边缘部署失效：int8 量化使近边界病例向低级别下移；在尼日利亚本地数据集零样本特异性降至 0.203，Grad-CAM 溯源为边框/标记捷径学习；提出零重训升级人工复核带。
-- [Cross-site major depressive disorder identification from resting-state fMRI via Invariant Hypergraph Neural Diffusion.](https://pubmed.ncbi.nlm.nih.gov/43160565/) · 机器建议排除，待抽查 · `p-6983bbca348a061883df`
-  提出不变超图神经扩散（IHND）框架，用于静息态fMRI跨站点重性抑郁障碍识别：以时间导数乘积构建含二阶与三区域交互的超图，通过超边分解与跨站点捷径干预分离站点相关模式。在3001名被试上，跨站点与受控偏移比较优于对比方法，探针显示站点可预测性降低、诊断可预测性提高，并给出可解释的脑区与超边基元。
+- [An Interpretable Machine-Learning Framework for Prioritizing Management-Reviewed Outpatient Feedback: Development and Temporal Validation](https://europepmc.org/article/PPR/PPR1402876) · 机器建议排除，待抽查 · `p-e730f648d625ab682f04`
+  该研究基于结构化门诊满意度问卷（开发集18,056份、时间验证集23,451份），比较逻辑回归、LASSO、Elastic Net、随机森林、XGBoost、LightGBM与CatBoost在固定复核容量下优先识别需质量管理复核的负性事件的能力。XGBoost开发集AP最高（0.797），时间验证AP 0.626、AUC 0.870；5%容量下捕获48.9%事件，优于简单规则，但优势随容量变化。
+- [Clinical trajectories in acute decompensation of cirrhosis: Applicability of the early decompensation phenotypic classification in an Indian cohort.](https://pubmed.ncbi.nlm.nih.gov/43230010/) · 机器建议排除，待抽查 · `p-28dfc26e037f2d1559cc`
+  该前瞻性观察研究在105例印度急性失代偿期肝硬化患者中验证PREDICT表型分类（SDC/UDC/pre-ACLF）的适用性，并评估基线炎症标志物（如hs-CRP）与ACLF发生及6个月死亡的关联。
+- [Pre-pregnancy human papillomavirus-related diagnoses, vaccination, and postpartum cardiovascular risk: a retrospective cohort study](https://europepmc.org/article/PPR/PPR1401328) · 机器建议排除，待抽查 · `p-30a25802663be0a00a36`
+  基于IQVIA PharMetrics Plus行政索赔数据的回顾性队列研究，纳入约245万名活产女性，分析孕前HPV相关诊断（低危或高危HPV、宫颈不典型增生）及HPV疫苗接种与产后80周内复合心血管事件的关联。多因素logistic回归显示HPV相关诊断与风险无显著升高，HPV疫苗接种与风险轻度降低相关（aOR 0.931）。文中仅提及使用Microsoft Copilot进行语言编辑。
+- [Offline, explainable chest radiograph decision support for resource-limited clinics: development and benchmark evaluation of SYPA](https://www.medrxiv.org/content/10.64898/2026.12.14.26370489v1) · 机器建议排除，待抽查 · `p-4f738d50e616520b42df`
+  开发离线可解释胸片决策支持系统SYPA，评估儿童肺炎及CheXpert多标签分类性能，报告阈值敏感性与年龄相关域偏移。
 - [Deep Learning of SEEG High-Frequency Oscillations Predicts Postsurgical Seizure Outcomes Best in Lesional Epilepsy](https://www.medrxiv.org/content/10.64898/2026.12.16.26370483v1) · 机器建议排除，待抽查 · `p-6c86e749f2dc7b1a0f85`
-  该研究基于121例药物难治性局灶性癫痫患者的立体定向脑电图（SEEG）高频振荡/棘波特征，构建双分支卷积神经网络预测术后癫痫持续发作，并在中美两个中心外部验证，同时按MRI可见病灶及病理病因进行亚组性能比较。
-- [UPFinder-beta, a large language model to automatically classify food processing levels and identify ultra-processed foods in NHANES according to the Nova framework: a cross-sectional validation study](https://www.medrxiv.org/content/10.64898/2026.12.07.26369905v1) · 机器建议排除，待抽查 · `p-73c577b3ed088e600b3e`
-  该研究开发并评估了UPFinder-beta（基于Llama-3.2-1B微调）大语言模型，用于按Nova框架自动判定NHANES 24小时膳食回顾中食物的加工等级并识别超加工食品及其18个亚组，报告了94.4%至97.9%的分类准确率，并分析超加工食品能量占比与五种心血管代谢疾病的关联。
-- [Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams](https://arxiv.org/abs/2612.17509) · 机器建议排除，待抽查 · `p-79fe2dc2ee30714bd35a`
-  本文针对证书透明度（CT）流中的钓鱼域名检测，提出“测量-去除”的混杂感知评估协议，用信息论指标量化语料构建造成的伪信号（如字符串长度、熵、TLD 混合），并评估字符级词法模型与五信号多模态融合；结果显示约三分之二的朴素准确率来自语料构造，注册年龄匹配后基础设施特征的增益大幅缩小。
-- [Pre-Infection Brain Structure Carries Little Information About Post-COVID Condition Whereas Depression and Anxiety Predict It: A Population-Based Cohort Study in the German National Cohort (NAKO)](https://www.medrxiv.org/content/10.64898/2026.09.09.26362611v3) · 机器建议排除，待抽查 · `p-8ebea4e5ce0d4c6d28bd`
-  在德国国家队列（NAKO）8462名感染者中，用感染前十种模态（九个脑MRI结构区块、基线精神健康、人口学及生物医学与社会经济域）构建堆叠集成模型预测新冠后状态（PCC）。基线精神健康是最强预测因子（特征重要性37.0%，单独ROC-AUC 0.640），脑MRI各区块接近随机（ROC-AUC 0.497-0.524），多模态模型ROC-AUC 0.664，非影像四模态版本可迁移。
-- [CHARMS and PROBAST+AI: an updated template for Data Extraction and Risk of Bias Assessment in systematic reviews of prediction models](https://www.medrxiv.org/content/10.64898/2026.08.26.26361189v2) · 机器建议排除，待抽查 · `p-924cebecd0e2a9924572`
-  该文介绍更新版CHARMS与PROBAST+AI Excel模板，用于系统评价中临床预测模型（含AI/ML方法）的数据提取与偏倚风险评估，新增模型开发质量与评价偏倚分离、预处理、类别不平衡与校准、数据泄漏等评估项，并自动生成汇总表和汇总图。
-- [Developing accurate risk prediction models using biased electronic health record data](https://arxiv.org/abs/2612.08273) · 机器建议排除，待抽查 · `p-959267aaebedc60e3728`
-  提出一种半参数风险预测方法：利用基模型风险估计约束似然最大化以保证校准，并通过匹配外部源数据子集使其更接近目标人群，从而在存在 EHR 数据偏倚时更准确评估外部预测因子；以模拟和 Penn Mammography Cohort 乳腺癌研究验证。
-- [Large-scale evaluation of \[&lt;sup&gt;18&lt;/sup&gt;F\]FET PET radiomics for the characterization of IDH mutation status in newly diagnosed gliomas.](https://europepmc.org/article/MED/43199688) · 机器建议排除，待抽查 · `p-a4cef9899f67de4921db`
-  该研究在702例新诊断胶质瘤患者中构建\[18F\]FET PET放射组学流程预测IDH突变状态，评估ComBat特征级与GAN图像级数据协调、纳入无摄取病灶及患者年龄对跨扫描仪鲁棒性的影响，AUC可达0.80-0.83。
-- [Fast α-synuclein seeding kinetics and amyloid-β co-pathology predict accelerated cognitive decline in Parkinson's Disease: A Cross-Sectional and Longitudinal Analysis](https://www.medrxiv.org/content/10.64898/2026.12.07.26369817v1) · 机器建议排除，待抽查 · `p-e056b2f58879ef642111`
-  该研究基于PPMI队列，分析帕金森病患者脑脊液α-突触核蛋白种子扩增试验动力学（TTT）与AD生物标志物的横断面及纵向关联，发现快速TTT与Aβ阳性并存亚型认知下降更快，用于生物标志物分型。
-- [Age estimation using thoracic bone attenuation on multidetector computed tomography: A multivariable regression study in an Egyptian sample.](https://pubmed.ncbi.nlm.nih.gov/43205081/) · 机器建议排除，待抽查 · `p-e0f2a02a6316c48fa3a8`
-  该研究基于240例胸部MDCT测量7个骨性部位的CT衰减值，建立性别合并及性别特异性多变量年龄估计模型，并采用留一交叉验证评估预测误差与年龄相关偏差。
-- [Early dynamic arterial blood gas trajectories to identify clinical phenotypes and predict outcomes in acute hypoxemic respiratory failure: A retrospective cohort study.](https://pubmed.ncbi.nlm.nih.gov/42636614/) · 机器建议排除，待抽查 · `p-e8d8cb125334865da863`
-  该单中心回顾性队列纳入2793例急性低氧性呼吸衰竭患者，基于入ICU 24小时内动脉血气动态轨迹用K-means聚类识别三种临床表型，并以Kaplan-Meier、Cox回归和C-index评估其与28天死亡率的关联及增量预测价值。
-- [Multimodal integration reveals complementary imaging and genetic predictors of coronary artery disease risk](https://www.medrxiv.org/content/10.1101/2025.10.09.25337677v2) · 机器建议排除，待抽查 · `p-0db6894e83f72116ce4f`
-  该研究开发多模态AI框架，整合多器官MRI、遗传风险评分、代谢生物标志物、心电图及人口学数据，用于预测UK Biobank队列5年新发冠心病风险；发现心脏MRI与遗传信息具有互补预测价值，但未开展算法公平性分析。
-- [Defining data-driven synovial pathotypes in psoriatic arthritis through multi-modal histology and machine learning (The PSYNOVIUM Study)](https://www.medrxiv.org/content/10.64898/2026.11.06.26367442v2) · 机器建议排除，待抽查 · `p-6bbdf44a4aebb2ffa33c`
-  该研究对61例关节炎患者（含PsA）的超声引导滑膜活检进行多模态染色与数字病理定量，用无监督层次聚类定义出PsA特异的三种滑膜病理型（致密髓系、纤维基质、血管淋巴），并关联临床活动度与治疗反应。
-- [Android-Based Explainable AI for Coexisting Anemia and Platelet Disorder Diagnosis Using CBC Data](https://www.medrxiv.org/content/10.64898/2026.12.05.26369631v1) · 机器建议排除，待抽查 · `p-8f1efcb6c5f1e8ca8aff`
-  该研究基于4000例血常规（CBC）数据构建三任务多输出机器学习框架，同时预测贫血类型、贫血严重程度和血小板异常，比较KNN、SVM、逻辑回归与随机森林，并用SHAP解释特征，最终部署为离线安卓应用（推理141ms）。
-- [Therapeutic uncertainty across EMA indications for elexacaftor-tezacaftor-ivacaftor and vanzacaftor-tezacaftor-deutivacaftor: an Italian Cystic Fibrosis Registry cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43140991/) · 机器建议排除，待抽查 · `p-9504d3c520c416f95778`
-  基于意大利囊性纤维化登记库2023年数据，用自动化R流程整合EMA/FDA标签、真实世界证据和体外功能数据，对ETI与VTD的基因型层面治疗反应性进行分层，发现少数基因型仍存在治疗不确定性，并提出可逐步补充证据的策略。
-- [Epilepsy Mutations Database: A Clinically Phenotyped, Mechanistically Annotated, and Precision-Therapeutic Resource for Monogenic Epilepsies](https://www.medrxiv.org/content/10.64898/2026.12.07.26369874v1) · 机器建议排除，待抽查 · `p-bade700e483127fb7538`
-  该文介绍一个开放获取的单基因癫痫突变数据库，整合了300个致病变异、213个基因、362篇文献和2398例临床病例，并进行了机制分类、表型富集、药物安全警示及精准治疗可及性分析。
-- [Quantifying bias in exposure–outcome association estimates induced by percentile-binning anonymization: a simulation and cross- database study using the INSPIRE perioperative dataset](https://europepmc.org/article/PPR/PPR1387361) · 机器建议排除，待抽查 · `p-bcd70b3818c986dac79b`
-  该研究在MIMIC-IV围术期ICU数据上复现INSPIRE的百分位分箱匿名化方案，用logistic回归与Cox模型评估六个暴露—结局关联，量化截断与量化对效应估计的偏倚，并以INSPIRE外部数据核对。
-- [Perspectives on designing and evaluating trustworthy AI for consumer health: insights from interactive workshops.](https://europepmc.org/article/MED/43148504) · 机器建议排除，待抽查 · `p-d90181dcfb89cb3c4731`
-  该文基于互动工作坊，以假设的直接面向消费者的心理健康聊天机器人为例，结合FUTURE-AI等治理框架讨论超个性化与算法公平、隐私、透明度及人类监督之间的张力，认为现有临床AI框架需大幅调整方能适用于消费级健康AI。
-- [From mentoring to co-creation: research visions for trustworthy data \&amp; AI pipelines from the ADBIS 2025 doctoral consortium school](https://arxiv.org/abs/2612.24091) · 机器建议排除，待抽查 · `p-1c33cfcefa0b476c4d43`
-  本文报告ADBIS 2025博士生联合会学校（DCS）的协作式研究方法，介绍参与者共同构建的研究愿景，包括TEMPUS多源语义处理、偏差感知的临床数据错误检测智能体，以及联邦学习的策略感知治理层。文章强调可信数据与AI系统应作为可审计的社会技术流程，整合数据质量、公平性、隐私与治理。
-- [Ethical governance of AI in medical imaging and diagnostics: A comprehensive framework for regulatory compliance in Australia.](https://europepmc.org/article/MED/43171407) · 机器建议排除，待抽查 · `p-3f263df6fec951b0e1b6`
-  提出澳大利亚医学影像与诊断AI伦理治理框架，将伦理原则、监管义务（APP、My Health Record、TGA SaMD）与国际规范（WHO、EU AI Act、OECD）整合为三层治理结构，含生命周期关卡、RACI责任与合规对照表。
-- [Big data in healthcare and medicine revisited design and managerial challenges in the age of artificial intelligence.](https://pubmed.ncbi.nlm.nih.gov/41659839/) · 机器建议排除，待抽查 · `p-958deb45af790eca8d77`
-  该文为观点/评述性文章，回顾医疗大数据十年演变：从Hadoop架构转向云计算与GPU加速AI（含大语言模型与智能体AI），列举生物样本库、AlphaFold及FDA批准的AI医疗器械增长，并将原“4Vs”框架扩展为加入可解释性、公平性与可持续性。全文仅在挑战清单中提及算法偏倚。
-- [Beyond Bias: The Ethical Fault Lines AI Is Opening in Healthcare.](https://europepmc.org/article/MED/43153602) · 机器建议排除，待抽查 · `p-b4e0dff22e73ee9da2e8`
-  这是一篇关于医疗AI治理的评论文章，主张除算法偏见与患者隐私外，还应关注临床判断被侵蚀、责任分散和替代焦虑三条伦理断层，并提出治理义务与部署前的六个问题。
-- [QCG: Calibrated Directed Geometry for Planning with Visual World Models](https://arxiv.org/abs/2612.09709) · 机器建议排除，待抽查 · `p-12a7634989eb0f8d3dc2`
-  提出QCG（准度量代价-to-go），从记录的轨迹与预测状态学习有向的剩余步数估计，用于视觉世界模型中的目标图像规划；在五个像素控制任务上取得93.20%平均成功率，并在长目标TwoRoom任务上取得公平比较下的增益。
-- [Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis.](https://europepmc.org/article/MED/43180389) · 待核验 · `p-15a334f18c388567da43`
-  对结构性脑MRI深度无监督异常检测开展大规模多中心基准，比较重建法、特征法、监督UNet及微调基础模型，评估对未见病灶类型的泛化，并提出亚组评估等临床转化优先事项。
-- [Causal effect of injury mechanism on clinical features and hospitalization costs: A double/debiased machine learning study of road traffic injuries versus falls.](https://europepmc.org/article/MED/43211211) · 机器建议排除，待抽查 · `p-162dd03fb98c83e40172`
-  该研究使用双重/去偏机器学习（DML）在徐州13家医院23,040例交通伤与跌倒患者中估计损伤机制对住院费用的因果效应，发现交通伤总体费用略低，但重度损伤（ISS≥25）时费用更高。
-- [From Field Experience to Causal Machine Learning: Modeling Neurorehabilitation Outcomes in Patients with Brain and Spinal Cord Injury.](https://europepmc.org/article/MED/43173773) · 机器建议排除，待抽查 · `p-24efc858047523c81a93`
-  该单中心回顾性研究利用775例脑与脊髓损伤住院患者的电子病历，构建概率因果图模型（EM估计参数，do算子模拟干预），探讨运动康复强度、言语/心理治疗及抗抑郁抗癫痫药物与功能结局的关联。
-- [Functional outcomes in STXBP1-related disorder correlate with EEG spectral features](https://www.medrxiv.org/content/10.64898/2026.12.02.26369426v1) · 机器建议排除，待抽查 · `p-2687320643d382fd6e16`
-  研究利用随机森林模型从定量脑电谱特征（尤其是alpha:theta功率比）区分STXBP1相关疾病与对照及广泛儿童癫痫队列，并分析与发育结局的相关性及纵向稳定性，提出其作为疾病严重度生物标志物。
-- [Implementing AI in Psychiatric Clinical Services: A Risk-Stratified Path from Efficiency to Clinical Benefit](https://europepmc.org/article/PPR/PPR1393797) · 机器建议排除，待抽查 · `p-3e675685c1b829a4d21a`
-  提出精神科AI四类实施层级（文档、评估分诊、治疗决策、自主交互），主张按风险递增验证、监督与前瞻监测，并呼吁测量亚组表现、治疗关系与公平性；属实施治理评论。
-- [Implementing AI in Psychiatric Clinical Services: A Risk-Stratified Path from Efficiency to Clinical Benefit](https://europepmc.org/article/PPR/PPR1393798) · 机器建议排除，待抽查 · `p-66f592ea93ed41cc3357`
-  本文提出在精神科临床服务中落地AI的风险分层实施框架，将应用分为文档支持、评估与分诊支持、临床决策与治疗支持、自主患者交互四类，主张按风险递增提高验证、知情同意、监测与人工监督要求，并强调时间节省不等于临床获益，应在真实人群中前瞻评估亚组表现、不良事件与治疗关系影响。
-- [Efficacy and Safety of Low-Dose Oral Modafinil (100 mg Daily) for Cancer-Related Fatigue in Patients Undergoing Curative Radiotherapy: A Stratified, Single-Blind, Randomized Placebo-Controlled Trial](https://www.medrxiv.org/content/10.64898/2026.12.06.26369142v1) · 机器建议排除，待抽查 · `p-73d7b669e46cf30bf2c3`
-  一项单盲随机安慰剂对照试验，评估低剂量莫达非尼（100 mg/日）在根治性放疗期间改善癌症相关疲劳的疗效与安全性，主要结局为BFI/FSI疲劳评分、生活质量与体能状态。
-- [Authored skills improve accuracy in agentic pharmacogenomics but do not establish end-to-end clinical validation.](https://pubmed.ncbi.nlm.nih.gov/43166489/) · 机器建议排除，待抽查 · `p-764ca9537c9d10a32d16`
-  本文以药物基因组学为场景，比较五种配置在8个语言模型、110个文本基准案例上的表现（13,200次评估），发现作者编写的技能可将推荐一致率从63.0%提升至97.1%，以代码形式实现时达97.2%且具确定性和可审计性，但未完成端到端临床验证。
+  该研究构建并外部验证三支卷积神经网络，利用立体定向脑电图（SEEG）非快速眼动睡眠期高频振荡与棘波特征预测难治性局灶性癫痫术后持续发作，并按MRI病灶可见性、病理类型等临床亚组比较AUROC、AUPRC、F1等表现。
+- [BridgeJEV: Decoupling Causal Bias and Bridging Pathology Vision for Unified Histopathology Classification](https://arxiv.org/abs/2612.34670) · 机器建议排除，待抽查 · `p-4e78072e6a91dd7b9a84`
+  提出BridgeJEV：将冻结的Virchow2病理特征经零初始化残差分支注入MedGemma-4B，并用共享位置起点与等变集合头对候选选项独立打分，解决统一多器官组织病理分类中细粒度形态缺失与选项顺序偏置问题。在6个基准、4个器官、37类上达67.93%平均平衡准确率，选项反转下预测翻转降至0.21%。
+- [Cardiovascular Outcomes After Transition From Tamsulosin to 5-Alpha-Reductase Inhibitor Therapy Following a Cardiovascular Event in Men With Benign Prostatic Hyperplasia: A Propensity-Matched TriNetX Study.](https://europepmc.org/article/MED/43223436) · 机器建议排除，待抽查 · `p-77754725a043150d74f1`
+  该研究利用TriNetX美国协作网络，对良性前列腺增生合并心血管事件后继续使用坦索罗辛或换用非那雄胺/度他雄胺的男性进行1:1倾向性评分匹配，比较90-730天内心肌梗死、心衰、心脏骤停、脑梗死的复合结局及死亡。
+- [Assessing the analytic readiness of routinely collected disease registries for prognostic research: a tiered framework illustrated in a national interstitial lung disease registry.](https://pubmed.ncbi.nlm.nih.gov/43223493/) · 机器建议排除，待抽查 · `p-e4fda328dfd33bf3968a`
+  提出分层“分析就绪度”框架（队列定义与描述、基线预测因子、结局模块），并在英国国家间质性肺病登记库中示例应用，报告各分析可用的分母（如70.2%具备关键基线变量，仅6.4%有9–15个月随访FVC），并指出HRCT完成率随登记年代变化。未拟合任何模型。
+- [Sensitivity Analysis for Treatment Effect Varieties with Application to Difference-in-Differences](https://arxiv.org/abs/2612.31299) · 机器建议排除，待抽查 · `p-03120bc928e5bb4d08df`
+  本文提出因果推断中治疗效应变体（ATE/ATT/ATU）的敏感性分析方法，给出准高斯校准、堆叠构造与Neyman正交得分，用于交错采纳双重差分设计下的平行趋势违背界定，并应用于住院对自付医疗支出影响的实证分析。
+- [When a Tertiary-Center EHR Cannot Support Its Own Protocol: Methodologic Lessons for Making Real-World Data Usable for Causal Inference](https://www.medrxiv.org/content/10.64898/2026.12.21.26371123v1) · 机器建议排除，待抽查 · `p-1bebdfb1abe1956b0819`
+  该研究在单中心电子病历数据仓库上检验预注册因果推断协议（TMLE、超级学习器、阴性对照校准）的可行性，针对炎症性肠病相关女性特异性癌症累积发病率风险差。结果主估计量无法估计，约束从事件稀缺转为正性违背、再到连续协变量退化；作者提出暴露泄漏协变量审计、可行性门槛、失败模式分类与双约束诊断等方法学工具。
+- [Translating Whole-Blood Bulk Transcriptomics into a Monocyte Single-Cell-Type Transcript Abundance Assay (Direct LS-TA Bioassay) for Active Tuberculosis](https://www.medrxiv.org/content/10.64898/2026.12.21.26371190v1) · 机器建议排除，待抽查 · `p-1ea25db07c99703e5c8d`
+  该研究提出直接白细胞单细胞类型转录本丰度（Direct LS-TA）检测方法，通过比值型标志物（RBB）在不清分选的情况下从全血中定量单核细胞特异性基因表达，用于活动性肺结核诊断，并在六个转录组数据集上以ROC和机器学习与其他基因集比较。
+- [From Awareness to Mitigation: A Needs Assessment of Cross-Cultural Competency and Implicit Bias Education Across Medical Training](https://www.medrxiv.org/content/10.64898/2026.12.15.26370602v1) · 机器建议排除，待抽查 · `p-344b581254ecc7fdb2c9`
+  单中心横断面问卷调查（216名预科生、医学生及住院医师）评估其跨文化能力与隐性偏见教育培训现状与需求，发现培训满意度中等、自感准备不足，偏好短时课程并愿参与IAT。
+- [Clinician-Induced Diagnostic Anchoring in Large Language Models: A Pre-Registered Pilot Study](https://www.medrxiv.org/content/10.64898/2026.12.23.26371350v1) · 机器建议排除，待抽查 · `p-50c7814095b1a15b60f0`
+  一项预注册试点研究：用22个足病临床病例、三种大语言模型和四种提示框架（中性、锚定、强偏倚、魔鬼代言人），检验临床医生的诊断印象是否会影响模型识别危险替代诊断，并评估魔鬼代言人提示能否缓解该效应，主要指标为危险诊断捕获率（DDCR）与锚定指数。
 - [Endovascular Thrombectomy vs Medical Management for Acute Vertebrobasilar Tandem Artery Lesions.](https://europepmc.org/article/MED/43204811) · 机器建议排除，待抽查 · `p-817d76d257ea41babdce`
-  该前瞻性多中心注册研究纳入639例急性椎基底动脉串联病变患者，比较血管内取栓与单纯药物治疗的90天功能预后，采用多变量logistic回归、IPTW及倾向评分匹配分析，结果显示取栓组mRS 0-3比例更高但症状性颅内出血更多。
-- [Beyond Output Quality: Introducing Transactional Evaluation of eHealth Literate AI (TEHL-AI) as a Bidirectional Framework for Generative AI in Health.](https://pubmed.ncbi.nlm.nih.gov/43186227/) · 机器建议排除，待抽查 · `p-8668dc2746c05011379d`
-  提出TEHL-AI双向评价框架，用于评估生成式AI与用户在电子健康素养交易中的互动行为，强调目标一致性、素养对齐及互动层面的风险识别，属于观点性概念框架而非针对具体临床任务的算法公平性实证研究。
-- [Real-world genetic prevalence estimates of Factor V deficiency using large-scale genomic data](https://www.medrxiv.org/content/10.64898/2026.12.16.26370124v1) · 机器建议排除，待抽查 · `p-89d044815ef24416b161`
-  利用gnomAD v4.1.0与RGC百万外显子组数据，构建F5变异筛选流程（文献整理出血相关变异、排除促血栓等位基因、外显子13定制过滤、错义集基准比对），估计FV缺乏症遗传患病率约19/百万，并按血统分层揭示p.Pro1816Ser驱动的阿什肯纳兹人群差异。
-- [Equivalence Testing of Regional Conditional Average Treatment Effects in Multi-Regional Clinical Trials](https://arxiv.org/abs/2612.14323) · 机器建议排除，待抽查 · `p-9b2f9005db747249f2a9`
-  针对多区域临床试验，提出比较两地区条件平均处理效应（CATE）曲线的等价性检验：以均方根差度量曲线距离，用去偏机器学习构造伪结局、对基函数回归得到经验距离估计，并给出渐近正态性与小样本自助法。模拟显示在等价边界处拒绝率接近名义水平，并可将最小显著边界作为区域可交换性敏感性分析。
-- [Automated assessment of outcome reporting bias and safety signals across clinical trials using a domain-adapted language model](https://arxiv.org/abs/2612.08747) · 机器建议排除，待抽查 · `p-acd53c4d805934b92cd7`
-  该研究开发了领域适配的推理语言模型CTLlama，基于ClinicalTrials.gov注册信息与关联文献进行持续预训练、监督微调和强化学习，用于检测临床试验结局报告偏倚与安全性信号（结局变更、严重不良事件差异预测），并与GPT-4o、Llama-3.1-8B-Instruct及XGBoost对比，报告微F1及置信区间。
-- [Variant-dependent fecal shedding improves wastewater informed estimation of infectious disease prevalence](https://www.medrxiv.org/content/10.64898/2026.12.04.26369711v1) · 机器建议排除，待抽查 · `p-b568c0cf92a5eea93a10`
-  该研究利用苏格兰公开数据，将废水推算的COVID-19患病率与大规模家庭社区感染调查数据对比，基于准稳态近似实现零样本、无参数的一致性，并用不同病毒变异株排毒率差异解释两类信号的偏差，提出废水、家庭调查与基因组监测整合的流行病学估计思路。
-- [Using fragmented data to characterize community healthcare utilization](https://www.medrxiv.org/content/10.64898/2026.07.13.26357976v2) · 机器建议排除，待抽查 · `p-bedc8ab034bac92e5fcd`
-  该文提出一个描述性分析框架，将多源碎片化数据视为目标人群理想观测的不完美实现，系统处理选择偏倚、缺失与测量误差，并以布鲁克林45-75岁成人结直肠癌筛查未依从率（加权后43.7%，未加权41.1%）为例说明。
+  该研究为多中心前瞻性登记研究，比较急性椎基底动脉串联病变患者接受血管内取栓与单纯药物治疗的90天功能结局，采用logistic回归、IPTW和倾向性评分匹配分析，并报告死亡率与症状性颅内出血差异。
+- [Post-Deployment Causal Monitoring of Healthcare AI](https://arxiv.org/abs/2612.32890) · 机器建议排除，待抽查 · `p-bea826ce7fde3d5a38ca`
+  提出用于医疗AI部署后监测的近端因果推断框架，为每位使用AI的临床医生构建合成控制以估计无AI时的反事实结果，处理渐进推广、使用强度差异和未测量混杂；在密歇根医学中心的环境AI记录员数据上估计每次就诊EHR时间减少51秒。
 - [Biological foundation model variant-effect predictions add to genetic support for drug targets](https://www.medrxiv.org/content/10.64898/2026.12.17.26370801v1) · 机器建议排除，待抽查 · `p-c0a65b4db1906dcf90a1`
-  该研究扩展基因基础检验和孟德尔随机化框架，整合生物基础模型对基因组变异的效应预测，用于识别药物靶点；在UK Biobank的19个多基因性状中分析组织特异性关联、MR关联及药物靶点富集，并评估临床试验成功率。
-- [Designing Against Disparities: Equity Considerations for Pediatric Hospital at Home.](https://pubmed.ncbi.nlm.nih.gov/43181373/) · 机器建议排除，待抽查 · `p-dc7b1afc70ba86491395`
-  该文为儿科居家医院（Pediatric Hospital at Home）的健康公平圆桌评论，以肺炎合并哮喘急性发作患儿为例，指出照护者工作限制、语言与数字可及性、住房与家庭状况、信任与隐私等因素会影响家庭参与。文章提出以公平为导向的实施框架与共创原则，并列举标准化准入流程、照护者支持、无障碍技术与语言服务、公平导向评价等设计机会。
-- [Agentic artificial intelligence in clinical and translational research: A human-governed framework for workflow orchestration, validation and traceability.](https://europepmc.org/article/MED/43179543) · 机器建议排除，待抽查 · `p-f7226da30bfcf6c21a00`
-  文章提出一个概念性框架，用于在骨科等临床与转化研究工作流中为AI智能体划定有限权限：区分固定操作任务与自适应选择已批准工具，规定协议级许可与个案例外的分离，要求保留审计记录与人工修订，并提出回顾性对比、前瞻性静默评估和小规模试点等评价路径。
-- [seropredictor: an open-source tool for the joint estimation of antibody kinetics and time-since-infection from serological data](https://www.medrxiv.org/content/10.64898/2026.12.07.26369621v1) · 机器建议排除，待抽查 · `p-0edad1f5169129f35893`
-  该文发布开源R包seropredictor，基于Stan实现分层贝叶斯框架与机制性双相衰减模型，联合估计抗体动力学与感染后时间（TSI），并在恶性疟原虫与伤寒沙门菌血清样本及模拟数据上验证了TSI恢复的可靠性，同时讨论采样时序、采样间隔与先验选择等估计偏差来源。
-- [Genetic diversity of Multiple Sclerosis patients in the French national OFSEP-HD cohort](https://www.medrxiv.org/content/10.1101/2025.04.28.25326562v5) · 机器建议排除，待抽查 · `p-0facbe9c21ef7b8aebfd`
-  分析法国OFSEP-HD多发性硬化队列的遗传多样性，描述七个遗传祖先簇、祖源混合、HLA单倍型、多基因风险评分的纬度梯度，并生成符合GDPR的合成数据集。
-- [Cultural engagement and hospital-treated cardiovascular diseases: A 20-year prospective cohort analysis of the English Longitudinal Study of Ageing](https://www.medrxiv.org/content/10.64898/2026.12.10.26370058v1) · 机器建议排除，待抽查 · `p-1f1dec3e343983417026`
-  基于ELSA的前瞻性队列研究，分析文化参与与心血管疾病发病及心血管死亡风险的关系，采用Cox回归并做阴性对照及多种敏感性分析；未涉及算法或算法公平性。
-- [Toward a national framework for AI literacy in healthcare: multi-stakeholder insights, maturity-model gaps, and a proposed readiness survey.](https://europepmc.org/article/MED/43138643) · 机器建议排除，待抽查 · `p-22bcd847649bcc7af3a7`
-  一篇关于美国医疗AI素养国家路线图的观点文章，基于多阶段共识研讨与文献回顾，提出角色化能力框架与配套基线调查，并提到现有成熟度模型在能力定义与实施指导上的不足。
-- [&lt;span data-teams="true"&gt;Sequencing Depth Flips Apparent Genetic and Therapy Interactions, and Analytic Inversion Rescues Legacy Single-Cell Data](https://europepmc.org/article/PPR/PPR1391563) · 机器建议排除，待抽查 · `p-2f25a2f1f2e67dd5d503`
-  该文分析单细胞CRISPR筛选与纵向肿瘤活检中，log1p标准化计数会因测序深度和UMI噪声导致表观遗传交互作用符号发生非单调翻转；提出计数尺度负二项回归(ULP-ID)与解析反演算子(F-1)，可从已发表的log1p均值和测序深度恢复计数速率，纠正嵌套偏倚并降低扰动预测误差。
-- [Value Proposition of AI for Social Care Integration in Health Care and Human Services: Qualitative Insights From Social Care Providers in the Safety Net in Michigan, USA.](https://europepmc.org/article/MED/43202361) · 机器建议排除，待抽查 · `p-325792b2787372d3f418`
-  该研究通过半结构化访谈19名密歇根州安全网医疗与人类服务机构的社工与社区卫生工作者，并借助基于ChatGPT-4o的模拟社会风险筛查聊天机器人收集反馈，探讨AI聊天机器人用于社会风险筛查的价值主张；结果显示提供者认为其价值有限，更看重减少文书负担与提升转诊准确性的AI应用。
-- [Beyond Visual Assessment: Cone Beam Computed Tomography Radiomics Reveals Condylar Alterations in Type 2 Diabetes Mellitus.](https://europepmc.org/article/MED/43161583) · 机器建议排除，待抽查 · `p-47203595a1fb2eec2b7d`
-  该回顾性横断面研究从99名受试者（50例2型糖尿病，49例对照）的181个下颌髁突CBCT图像中提取107个放射组学特征，采用嵌套交叉验证、Elastic Net特征选择与GEE模型，发现10个稳定纹理特征与T2DM相关，但区分度与仅用年龄和性别的模型相当（AUC约0.77）。
-- [Artificial intelligence-assisted pharmacoepidemiology in pregnancy: a privacy-preserving workflow for bias control in a national primary-care database](https://europepmc.org/article/PPR/PPR1385030) · 机器建议排除，待抽查 · `p-5cad673395593a7e65c7`
-  ADVANCE项目在意大利THIN初级保健妊娠队列中，由研究者提出问题与分析计划，AI编码代理在本地编写并修订代码，以Python与Stata双实现一致性校验，经五版共同设计修正选择偏倚、永生时间偏倚等11处缺陷，完成14条研究问题。
-- [Bridging the Gap Between Evidence-Informed and Practice-Informed Knowledge: A Qualitative Study of Information Sources for Navigating Clinical Uncertainty in Trauma Care](https://www.medrxiv.org/content/10.64898/2026.12.03.26369577v1) · 机器建议排除，待抽查 · `p-6741bb81a0ae79bc6b14`
-  一项质性焦点小组研究，探讨创伤与急诊外科医生如何结合证据知情知识与实践知情知识应对临床不确定性，并提及人工智能可用于检索和总结信息，但参与者对准确性、偏倚、信任及临床责任存在顾虑。
-- [Genome Sequencing and Functional Validation Resolve Detection and Interpretation Gaps in Undiagnosed Ectodermal Dysplasia](https://www.medrxiv.org/content/10.64898/2026.12.10.26370074v1) · 机器建议排除，待抽查 · `p-6977c1d8b858f0d3c60e`
-  该研究对48个未确诊外胚层发育不良家系进行外显子组、短/长读长基因组测序并结合功能验证，诊断率提升至67%，并指出标准检测易漏检的变异类型。
-- [Relationship of Colchicine Treatment, C-Reactive Protein, and Recurrence After Stroke: A Secondary Analysis of the CONVINCE Randomized Trial.](https://pubmed.ncbi.nlm.nih.gov/43138537/) · 机器建议排除，待抽查 · `p-6d3fa36044a9958f375c`
-  该文为CONVINCE随机试验的预设观察性二次分析，评估卒中/TIA患者使用秋水仙碱后28天CRP水平与主要不良心脑血管事件复发的关系，按CRP高低分组比较事件率并行多因素Cox回归。
-- [Testing Human Oversight of Clinical AI Through Empirical Oversight Verification.](https://pubmed.ncbi.nlm.nih.gov/43159713/) · 机器建议排除，待抽查 · `p-80ac7d7f23115f1b6867`
-  该文为观点文章，提出经验性监督验证（EOV）框架，主张只有监督安排满足针对特定临床任务及下游行动的预设证据要求时，才可在部署授权中给予风险缓解信用，并给出六项功能、控制包络与证据层级建议，属尚未验证的治理提案。
-- [The prevalence and determinants of silicosis among current and ex-gemstone miners in Mererani, northern Tanzania: a cross-sectional study](https://www.medrxiv.org/content/10.64898/2026.12.08.26369506v1) · 机器建议排除，待抽查 · `p-818558c291f278687499`
-  该横断面研究调查坦桑尼亚Mererani地区1121名现任矿工、93名前矿工及127名社区居民（含77名尾矿淘洗者）的矽肺患病率与暴露反应关系，采用逆概率加权校正选择偏倚，发现现任矿工患病率13.4%、前矿工36.0%、尾矿淘洗者8.0%。
-- [Can an LLM Write a Medical Classifier's Weights? A Controlled Test of Weight-Space Programming on Pediatric Chest X-rays](https://arxiv.org/abs/2612.08165) · 机器建议排除，待抽查 · `p-9e6db72bc8450e5568cd`
-  在儿童胸片肺炎检测中，测试LLM直接写出小型CNN全部权重（五种信息条件、多次重复），与随机搜索、梯度训练及固定边缘滤波器库比较；LLM权重法AUROC约0.85，优于同数据梯度训练但不及全量训练和边缘滤波器库，属可行性与可复现性评估。
-- [Artificial Intelligence in the Operating Room: The Potential of Artificial Intelligence in Redefining Surgical Training and Boosting Intraoperative Performance: Proceedings of a Multidisciplinary Expert Panel at the 2026 Academic Surgical Congress.](https://europepmc.org/article/MED/43166448) · 机器建议排除，待抽查 · `p-9fecfa93db01261e6175`
-  2026年学术外科大会多学科专家小组综述手术AI在治理、术中计算机视觉、可穿戴传感培训、模拟数据、围术期数据及手术室安全六个领域的现状，强调多样化数据集、治理与公平数据共享，但无具体算法公平性评估。
-- [Baseline Prognosis and Treatment Benefit From First-Line Immunotherapy Strategies: Target Trial Emulations Across Advanced Solid Tumors](https://www.medrxiv.org/content/10.64898/2026.11.20.26368610v1) · 机器建议排除，待抽查 · `p-aa1497b8fb9028ca713e`
-  利用Flatiron电子病历数据对12,656例晚期实体瘤一线免疫治疗进行目标试验模拟，用机器学习模型预测6个月生存以刻画基线预后，并用重叠加权伪观测回归检验2年RMST获益是否随预测生存变化；发现HNSCC和尿路上皮癌中低预后患者化疗联合方案获益更大。
-- [Association Between Early In-Patient Laxative Use and Poststroke Mortality: A Real-World Nationwide Cohort Study From Taiwan.](https://europepmc.org/article/MED/43131460) · 机器建议排除，待抽查 · `p-d23c407f6e517d3d6e3f`
-  该研究利用台湾全民健保数据库回顾性分析急性缺血性卒中患者入院2天内启动泻药与短期死亡率的关联，采用IPW-ATT和双稳健Cox模型，并按性别、年龄、城乡等亚组分析异质性。
-- [Reported gastrointestinal medication use and incident depressive symptoms among middle-aged and older adults: a multicohort prospective study](https://www.medrxiv.org/content/10.64898/2026.10.26.26366451v2) · 机器建议排除，待抽查 · `p-d948afd406d238ce9d60`
-  该研究基于CHARLS、HRS与SHARE三个前瞻性老龄队列，分析50岁以上人群基线与两波次胃肠道药物使用模式与新发抑郁症状的关联，采用Cox模型与随机效应元分析，并设置阴阳性对照药物及竞争风险模型。
-- [Humanistic assessment in the age of artificial intelligence.](https://pubmed.ncbi.nlm.nih.gov/43146814/) · 机器建议排除，待抽查 · `p-d9a0b7287af8e3728f6d`
-  本文为评论文章，主张将AI纳入医学教育评估时应以人本主义教育哲学为指导，采用项目式评估，并强调有意义的教师监督、机构审查、分阶段实施与持续监测，关注受训者自主性与患者福祉。
-- [Prioritizing Implementation Strategies to Improve TB Demand, Access, and Care-seeking in High-Burden Settings: A Multi-Phase Approach Combining AI-Simulated Consultation with Global Stakeholder Engagement](https://europepmc.org/article/PPR/PPR1389090) · 机器建议排除，待抽查 · `p-dccff7aff155e42e6de7`
-  该研究采用四阶段利益相关方参与流程（含AI模拟的10个结核病利益相关方角色、社区咨询委员会、印度与肯尼亚区域研讨会及全球政策利益相关方），从84项候选策略中筛选并 refined 出12项结核病实施策略（含DASH-4-TB），以改善高负担地区的结核病服务需求、可及性与就医行为。
-- [Epicardial Adipose Tissue and Long-Term Outcomes in CMR-Confirmed MINOCA.](https://pubmed.ncbi.nlm.nih.gov/42663365/) · 机器建议排除，待抽查 · `p-eb2c7ed3686c56eea33b`
-  单中心回顾性研究，纳入117例CMR确诊MINOCA患者，评估心外膜脂肪组织体积指数（EATVi）对长期MACE的预测价值，多变量Firth回归显示EATVi升高与MACE风险增加相关，C指数由0.728升至0.751。
-- [X chromosome-wide association studies of autoimmune diseases highlight immune pathways and a potential role for X inactivation escape](https://www.medrxiv.org/content/10.64898/2026.12.09.26370040v1) · 机器建议排除，待抽查 · `p-fbdc04449053a2ad7de6`
-  该研究对13种自身免疫病在FinnGen与UK Biobank共919,562人中开展X染色体全关联分析，识别12个位点及多变量分析新增位点，发现10个位于X失活逃逸基因附近，并提出PRKX位点可能与女性偏向的自身免疫风险相关。
-- [TACO: Leveraging Trans-Ancestry Gene Co-Regulation for Transcriptome-Wide Association Studies](https://www.medrxiv.org/content/10.64898/2026.12.14.26370481v1) · 待分析／证据不足 · `p-0fc1469952654bb46523`
-- [AI governance for West African health systems in transition.](https://pubmed.ncbi.nlm.nih.gov/43187652/) · 待分析／证据不足 · `p-256825a9868fe520e82a`
-- [Artificial intelligence knowledge, readiness, and clinical use among lung transplant clinicians: A pre–post educational intervention study](https://europepmc.org/article/PPR/PPR1392502) · 待分析／证据不足 · `p-f04f2688003c65d57486`
-- [Developing confidence and competence using self-directed clinical skills reiterative practice in undergraduate medical education.](https://www.medrxiv.org/content/10.64898/2026.12.09.26369956v1) · 待分析／证据不足 · `p-5cce6356d213e31812a1`
-- [Reply to "Beyond Procurement: Equity Considerations in Radiology Artificial Intelligence Adoption".](https://europepmc.org/article/MED/42201719) · 待分析／证据不足 · `p-6587c502d5947f8ae918`
-- [Beyond Procurement: Equity Considerations in Radiology Artificial Intelligence Adoption.](https://europepmc.org/article/MED/42201718) · 待分析／证据不足 · `p-983857d4e63c144b8545`
+  提出将生物基础模型变异效应预测整合进基因聚合检验与孟德尔随机化框架，并在UK Biobank多基因性状中评估药物靶点富集与临床试验成功率。
+- [State-Level Hypertension Burden and Undiagnosed Fraction in the United States: Racial Disparities and Geographic Variation, 1999-2023](https://www.medrxiv.org/content/10.64898/2026.12.22.26371205v1) · 机器建议排除，待抽查 · `p-cebb04ba1464f76e0d23`
+  该研究结合NHANES实测血压与BRFSS自报诊断数据，用校准和贝叶斯时空模型估计1999-2023年美国州级高血压总患病率及未诊断比例，并报告黑人与白人及地区差异。
+- [Progressing From Association to Causation: Examining Prior Antibiotic Exposure and Antimicrobial Resistance Across Three US Health Systems Using Causal Machine Learning.](https://europepmc.org/article/MED/42878671) · 机器建议排除，待抽查 · `p-ef01908a70510b22bc66`
+  该研究利用双机器学习因果推断框架，分析三个美国医疗系统逾116万例培养记录，估计既往90天抗生素暴露与同类耐药性的因果关系，并比较经验性治疗无效比例。
+- [Expert Evaluation of Agentic Artificial Intelligence for the Design of Target Trial Emulations](https://www.medrxiv.org/content/10.64898/2026.12.18.26370884v1) · 机器建议排除，待抽查 · `p-f8600b2a9cf7a71a46aa`
+  该横断面多机构评估研究让基于GPT-5的多智能体系统生成25份目标试验模拟方案，由两名盲法评审者按改编TARGET清单与APPRAISE工具评分，并与6份人工撰写方案比较，发现AI方案多数要素规范但识别假设与统计分析常不完整，且全部存在至少一项潜在偏倚标记。
+- [Multi-Ancestry Cis-Mendelian Randomisation and 83-Subpopulation GenomeIndia Audit of Clinical Biochemistry Biomarkers, One-Carbon/Vitamin B12 Pathways, and Erythrocytic HbA1c Diagnostic Bias](https://www.medrxiv.org/content/10.64898/2026.12.19.26371029v1) · 机器建议排除，待抽查 · `p-f97fe1b8849e59d1d2de`
+  该研究对胆红素、维生素B12/叶酸及HbA1c相关的遗传位点开展多祖先cis-MR与共定位分析，并在GenomeIndia 83个亚群中做可迁移性与等位基因数加权Wahlund审计，发现红细胞相关位点强烈影响HbA1c而与血糖关联不明确，提示非血糖因素导致HbA1c判读偏倚。
+- [Trends and Disparities in Telehealth Use for Mental Health Treatment Among US Adults From 2022 to 2024 Using Nationally Representative Data: Repeated Cross-Sectional Study.](https://pubmed.ncbi.nlm.nih.gov/43227359/) · 机器建议排除，待抽查 · `p-05e463bc2b6c0f0c9473`
+  基于2022—2024年NSDUH全国代表性数据，分析美国成年人远程医疗心理健康与物质使用治疗的使用趋势及差异；发现总体使用率稳定，但非都市、无保险及老年人群使用率显著更低。
+- [Concurrent agreement between a smartphone-based and a wearable sensor system for postural sway analysis in the assessment of individuals with acute vertigo](https://www.medrxiv.org/content/10.64898/2026.12.15.26370394v1) · 机器建议排除，待抽查 · `p-42575ae9ec642316a935`
+  该研究比较了基于智能手机与可穿戴传感器系统在54名健康者和28名急性前庭综合征患者中评估姿势摇摆的一致性，使用ICC与Bland-Altman分析，结果显示两类系统的摇摆幅度、速度与加速度一致性良好至优秀。
+- [Estrogen receptor as an accessible prognostic marker for endometrial carcinoma in resource-limited settings: a Chinese multicenter study within the ESGO/ESTRO/ESP risk stratification.](https://europepmc.org/article/MED/43208969) · 机器建议排除，待抽查 · `p-4fc746b664c063db0f57`
+  研究在中国22家中心4,891例子宫内膜癌队列中评估ER状态与DFS/OS的关联，并按ESGO/ESTRO/ESP风险组分层及倾向评分匹配分析。
+- [Chest X-Ray Counterfactual Generation via Linear Editing and Inversion of Foundation Model Embeddings](https://arxiv.org/abs/2612.20607) · 机器建议排除，待抽查 · `p-5d5a321520799497f1ba`
+  提出基于MedSigLIP嵌入联合岭回归的胸片反事实生成方法，通过冻结解码器的嵌入反演实现发现增删编辑，在MIMIC-CXR上编辑强度高且混淆信息泄漏少于RadEdit，并零样本迁移至CheXpert。
+- [Psychiatric comorbidity in dissociative identity disorder: A meta-analysis](https://www.medrxiv.org/content/10.64898/2026.10.06.26364737v2) · 机器建议排除，待抽查 · `p-5ffe163dfa512f8e9e1e`
+  该文是一项系统综述与随机效应荟萃分析，估计成人解离性身份障碍（DID）患者23种精神科共病的合并患病率（如PTSD 87.44%、抑郁62.64%、边缘型人格障碍47.05%），并考察异质性与调节因素。
+- [Reliability and responsiveness of digital mobility outcomes derived from remote augmented-reality rehabilitation in Parkinson's disease](https://www.medrxiv.org/content/10.64898/2026.12.21.26371182v1) · 机器建议排除，待抽查 · `p-73c5e5bfa7c29fe6136e`
+  该研究基于78名帕金森病患者6周居家增强现实（AR）眼镜康复数据，提取下蹲、转移、转身与直线行走等数字移动结局（DMO），评估其组内可靠性、最小可检测变化（MDC）及纵向变化，结果显示可靠性中等至优良且个体反应异质。全篇未涉及算法公平性或亚组差异分析。
+- [Real-World Pharmacovigilance Analysis of Nerandomilast-Related Adverse Event Reports Using FAERS and VigiAccess: A Cross-Database Comparison](https://europepmc.org/article/PPR/PPR1402458) · 机器建议排除，待抽查 · `p-80ef071f2fea69332679`
+  该研究基于FAERS与VigiAccess数据库，对纳朗多米司特相关不良事件报告进行比例失衡分析（ROR、PRR、BCPNN、MGPS），识别29个候选信号并比较两库报告一致性（Jaccard 0.825，Spearman ρ=0.990）。
+- [Genome-wide association study of blood pressure-independent aortic stiffness identifies loci linked with cell-matrix structure](https://europepmc.org/article/PPR/PPR1400033) · 机器建议排除，待抽查 · `p-89b9aea6f62ea8c37b60`
+  该研究利用深度学习分割心脏磁共振图像，在45,789名UK Biobank参与者中构建不依赖血压的主动脉僵硬度指标β，并进行全基因组关联分析，鉴定出17个位点（14个经血压与主动脉面积校正后仍显著），并用孟德尔随机化分析血压与β的因果方向。
+- [Polygenic Risk Scores for Chronic Widespread Pain Predict Pain Severity and Clinical Subtypes in a Population-Based Depression Cohort](https://www.medrxiv.org/content/10.64898/2026.12.09.26370024v1) · 机器建议排除，待抽查 · `p-90a9247fce4f79307f91`
+  研究利用澳大利亚抑郁症遗传队列，构建慢性广泛性疼痛多基因评分，并与疼痛严重程度、性别交互及潜类别疼痛亚型关联，属于遗传风险分层而非算法公平性研究。
+- [Causal relationships between weather variables can hinder model-based inference of their effects on disease transmission.](https://www.medrxiv.org/content/10.64898/2026.12.14.26370434v1) · 机器建议排除，待抽查 · `p-942d574600538733bf8d`
+  该研究通过模拟不同气候下的呼吸道病毒病例数据，回拟传播模型，考察天气变量间因果关系对天气效应估计的影响，发现温度、露点与相对湿度之间的关联会导致系统性偏倚和可识别性问题。
+- [Estimating the hospital burden of respiratory viruses after adjustment for partial virological testing](https://www.medrxiv.org/content/10.64898/2026.12.22.26370830v1) · 机器建议排除，待抽查 · `p-94b45a9bdd42d62e39da`
+  该研究利用多中心大学医院2016–2025年常规临床、实验室与行政数据，建立动态病毒清除与分类模型，对急诊就诊、住院和死亡等指标进行校正，以估计因检测不充分而被低估的呼吸道病毒住院负担。
+- [Cardiac Medication Exposure and Long-Term Outcomes in Patients with Fontan Circulation: Insights from the Pediatric Heart Network Fontan Cohort](https://www.medrxiv.org/content/10.64898/2026.12.10.26370187v1) · 机器建议排除，待抽查 · `p-99b53383b9a926fecaba`
+  该研究基于Pediatric Heart Network Fontan队列（F1 N=546，F3 N=373），用Cox回归评估Fontan循环患者心脏药物暴露（利尿剂、盐皮质激素受体拮抗剂等）与死亡/移植、心室功能及峰值摄氧量的长期关联，随访中位15.5年。
+- [AI scribes in primary care: a multi-country, mixed-methods deliberative workshop study.](https://europepmc.org/article/MED/43181144) · 机器建议排除，待抽查 · `p-b46cf7fcafdba1284a9c`
+  该研究通过多国混合方法研讨工作坊，调查54名基层医疗人员对AI环境语音技术（AVT）用于临床文书的可接受性、互操作性与实施障碍，发现其被视为可提升效率与患者中心性，但受EHR整合、语言口音多样性、安全与治理等因素影响。
+- [Early postoperative arthrogenic muscle inhibition is associated with worse patient-reported outcomes two years after total knee arthroplasty.](https://europepmc.org/article/MED/43216147) · 机器建议排除，待抽查 · `p-be070b89bcff5cb45c6c`
+  该观察性队列研究评估全膝关节置换术后15天关节源性肌肉抑制（AMI）与2年后患者报告结局（SKV、WOMAC、KSS）的关联，纳入180例患者，未涉及人工智能或公平性分析。
+- [Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share](https://arxiv.org/abs/2612.28320) · 机器建议排除，待抽查 · `p-c645c9f793e55fea188f`
+  该研究检验语言模型（Pythia、Gemma-3）与阅读时词语级EEG（ZuCo 2.0）预测对齐的来源，使用稀疏自编码器分解，并加入混淆控制、置换检验与无语义基线PWR。结果显示最强相关性主要来自词位置与结构特征，而非语义处理。
+- [Culturally Tailored Interventions for Latino Youth With Type 1 Diabetes: Insights From a Multisite Approach to Bridge Gaps in Care.](https://pubmed.ncbi.nlm.nih.gov/43225054/) · 机器建议排除，待抽查 · `p-d915e60dc428688692f9`
+  该研究评估了面向拉丁裔1型糖尿病青少年的文化适配、家庭为中心共享医疗预约模式（LP）的可行性与可接受性，并考察A1C、住院、DKA、严重低血糖等临床结局变化。方法为多中心前后对照的描述性统计、t检验与回归分析，非算法研究。
+- [Endpoint hierarchy in cell- and gene-based regenerative therapies for knee osteoarthritis: a translational analysis of the DMOAD portfolio](https://europepmc.org/article/PPR/PPR1392188) · 机器建议排除，待抽查 · `p-dea44fc65aa16bf7f301`
+  该研究分析2006–2025年ClinicalTrials.gov注册的152项膝骨关节炎DMOAD试验、1308个结局指标，考察结构性与生物学候选终点在全部结局与主要结局中的保留率差异，并比较再生疗法与其它疗法的终点层级分布。
+- [Primary and community care service use and hospitalisation among people with dementia in England and Wales in the last three months of life: a mixed-methods secondary analysis](https://www.medrxiv.org/content/10.64898/2026.12.15.26370438v1) · 机器建议排除，待抽查 · `p-f09c171832102cbf3f26`
+  一项混合方法二次分析，基于英格兰和威尔士全国代表性死亡回溯调查，考察339名痴呆逝者生命最后三个月的社区照护服务使用与住院关系，并按居住场所（居家/养老院）做亚组分析，结合自由文本访谈主题整合结果。
+- [Disparities in Oropharyngeal Squamous Cell Carcinoma Incidence and Mortality Trends by Sex and Appalachian Status](https://www.medrxiv.org/content/10.64898/2026.12.16.26370682v1) · 机器建议排除，待抽查 · `p-f67e8fa3404ab00165cc`
+  基于美国癌症统计与SEER数据（2005–2022），分析HPV相关口咽鳞癌发病与发病率基础死亡率在阿巴拉契亚与非阿巴拉契亚地区、性别、年龄及分期上的差异，使用率比与Joinpoint回归评估趋势。
+- [Investigating the associations between renin-angiotensin system drugs and COVID-19 outcomes in over 6 million antihypertensive users from England and Wales](https://www.medrxiv.org/content/10.64898/2026.12.03.26369562v1) · 机器建议排除，待抽查 · `p-02499f584e02d1494140`
+  该研究基于英格兰与威尔士逾600万高血压患者的电子健康档案，采用观察性队列与固定效应Meta分析，评估肾素-血管紧张素系统药物（ACEi/ARB）与COVID-19诊断、住院、ICU、通气及死亡结局的关联，并按新用户及族裔分组进行亚组分析。
+- [TACO: Leveraging Trans-Ancestry Gene Co-Regulation for Transcriptome-Wide Association Studies](https://www.medrxiv.org/content/10.64898/2026.12.14.26370481v1) · 机器建议排除，待抽查 · `p-0fc1469952654bb46523`
+  TACO是一个基于汇总统计的跨祖先基因共调控框架，用于转录组关联研究（TWAS），在分离遗传调控表达效应与多效性的同时提升代表性不足人群的检验功效，并报告了I类错误控制与基因发现结果。
+- [Early Antibiotic Exposure in Necrotizing Pancreatitis Is Associated With Higher Mortality and Complication Rates.](https://europepmc.org/article/MED/43163999) · 机器建议排除，待抽查 · `p-16d431d00ad64f002c34`
+  该研究基于TriNetX多中心回顾性队列（7413对倾向评分匹配患者），评估急性坏死性胰腺炎患者早期抗生素暴露与30天死亡率及并发症的关联，发现抗生素组死亡率和各类并发症发生率更高，提示抗菌药物管理的重要性。
+- [MRI-based dental maturity in newborns reflects prenatal exposures and predicts timing of primary tooth eruption.](https://pubmed.ncbi.nlm.nih.gov/43153520/) · 机器建议排除，待抽查 · `p-1bc548328902f33c5221`
+  本研究利用新生儿脑MRI训练3D U-Net分割牙列，提取牙齿体积、矿化及牙弓几何特征，预测出生后月经龄并构建校正后的牙龄差（TAG），在1,644例扫描中评估其与产前暴露及乳牙萌出时间的关系。
+- [Finance and fertility forty years after Warnock.](https://pubmed.ncbi.nlm.nih.gov/41395971/) · 机器建议排除，待抽查 · `p-21d7c3a938e20a6b8d8d`
+  该文为观点/评论性文章，讨论出版Warnock报告四十年后私募股权与风险资本进入辅助生殖领域，重塑IVF的组织、实践与定价、劳动力、临床研究与培训，并提及AI胚胎选择、DIY生育应用等技术创新如何被金融逻辑框定，呼吁更新监管框架。
+- [AI governance for West African health systems in transition.](https://pubmed.ncbi.nlm.nih.gov/43187652/) · 机器建议排除，待抽查 · `p-256825a9868fe520e82a`
+  该文提出面向西非卫生系统的“转型适配型”AI治理框架，主张按序部署AI干预并建设监管能力，以心血管照护为例列出情境化验证、部署后监测和区域数据与采购协调三项优先事项。
+- [Substance Use, Mental Health, and Health care Disparities in Transgender Adolescents.](https://europepmc.org/article/MED/43102452) · 机器建议排除，待抽查 · `p-280b09970b4acd990ff4`
+  基于TriNetX数据库的回顾性配对队列研究，比较跨性别与性别多元青少年与顺性别同龄人在物质使用障碍、精神健康障碍及医疗服务利用上的差异，采用倾向性评分匹配与比值比分析；发现跨性别组患病率与就诊率更高，抑郁介导了大部分差异（大麻与致幻剂除外）。
+- [Clinical and molecular characteristics associated with megakaryocytic dysplasia in patients with myelodysplastic syndromes.](https://pubmed.ncbi.nlm.nih.gov/43043920/) · 机器建议排除，待抽查 · `p-35e6e11c24cb884c5eeb`
+  研究回顾性分析169例骨髓增生异常综合征患者的骨髓形态学，比较巨核细胞发育异常阳性与阴性组的血液学、细胞遗传学及突变特征，发现EZH2突变是唯一独立相关的分子因素。
+- [Subthalamic Deep Brain Stimulation Modulates Disparity-Driven but not Blur-Driven Vergence in Parkinsons Disease](https://www.medrxiv.org/content/10.64898/2026.12.10.26370184v1) · 机器建议排除，待抽查 · `p-3fabd793c0818b4df6fd`
+  该摘要研究丘脑底核脑深部电刺激（STN DBS）对帕金森病患者双眼视差-模糊与单纯模糊聚散运动的影响，并做探索性预测分析（留一患者交叉验证），发现DBS偏向调节视差驱动聚散。
+- [Multidimensional health disparities by insurance status among adults in post-conflict Liberia: a cross-sectional study across four counties](https://www.medrxiv.org/content/10.64898/2026.12.04.26369656v1) · 机器建议排除，待抽查 · `p-6ed52f2089f8a2f8cd3c`
+  该文为利比里亚四县横断面调查，比较参保与未参保成年人在疼痛、功能障碍、社会参与及幸福感等PROMIS/WHODAS/WHO-5指标上的差异，并呼吁全民医保设计纳入非正规部门与心理健康福利。
+- [Renal function adjusted pTau217 improves diagnostic performance and cost-efficiency for detection of amyloid pathology](https://www.medrxiv.org/content/10.64898/2026.12.15.26370568v1) · 机器建议排除，待抽查 · `p-72cfb9f450fa269dd043`
+  研究在五个队列（HABS-HD、WRAP、ADNI、CAM、MCSA，共2780人）中评估用eGFR对血浆pTau217做残差校正以检出Aβ PET阳性淀粉样病理的效果。低eGFR与pTau217升高相关而与Aβ PET无关；校正后总体AUC提升0.8%，需确认性PET减少4.4%，成本效益提高，CKD亚组改善最明显（AUC+2.1%，假阳性减少63.2%）。
+- [Approximating full sample likelihoods from case-control rare variant summary statistics](https://www.medrxiv.org/content/10.64898/2026.12.08.26369872v1) · 机器建议排除，待抽查 · `p-74c367f4a56bcae1a419`
+  该文提出渐近轮廓对数似然（APLL）方法，仅利用病例-对照罕见变异负荷检验的汇总统计量来近似全样本轮廓似然，用于跨队列荟萃分析、基因集富集分析和经验贝叶斯效应估计，并发布开源包rvlrs。
+- [FAIR assessment of a published biomedical dataset: evaluating the impact of metadata enrichment and repository migration.](https://europepmc.org/article/MED/43148414) · 机器建议排除，待抽查 · `p-8e5f85f42e21adebafb3`
+  该文为一篇案例研究，评估已有药物数据集在元数据丰富与仓库迁移（Harvard Dataverse→Zenodo）后FAIR评分的变化，使用FAIR-Checker、F-UJI及人工评估比较三阶段得分。
+- [Speech Heterogeneity and Functional Connectivity in Individuals at Clinical High Risk of Psychosis.](https://pubmed.ncbi.nlm.nih.gov/43117736/) · 机器建议排除，待抽查 · `p-97256bd34bbdbfbc7fa3`
+  利用AMP精神分裂症项目24个站点425名参与者（343名临床高风险者与82名对照）的开放式访谈语言特征进行共识聚类，识别出语言复杂度较低与较高的两个亚组，并关联阴性症状、认知表现与静息态fMRI功能连接改变。
+- [What did we learn from the first prospective, randomized, double-blind, placebo-controlled study of epalrestat therapy in pediatric participants with Phosphomannomutase 2 Deficiency (PMM2-CDG)?](https://www.medrxiv.org/content/10.64898/2026.12.22.26371242v1) · 机器建议排除，待抽查 · `p-9ba92ea59c108ffa298f`
+  一项针对PMM2-CDG儿童的随机双盲安慰剂对照试验，评估依帕司他对尿山梨醇、抗凝血酶III活性和ICARS复合终点的作用；主要终点组间无显著差异，事后基因型分层提示可能的应答亚组，并报告了肝纤维化。
+- [Subjective wellbeing and mortality in adults from 25 high-income, middle-income, and low-income countries: a prospective cohort study.](https://pubmed.ncbi.nlm.nih.gov/43139054/) · 机器建议排除，待抽查 · `p-a614a7862e1fe1074621`
+  PURE前瞻性队列研究，纳入25个国家86454名成人，用Cantril梯形量表评估主观幸福感（SWB）与全因死亡率的关系。校正混杂后SWB每升高1分死亡风险降低13%，关联随国家收入、地区和年龄而异。
+- [The C-reactive protein to lymphocyte ratio and 28-day mortality in critically ill patients with sepsis: a retrospective propensity score-matched cohort study.](https://pubmed.ncbi.nlm.nih.gov/43011466/) · 机器建议排除，待抽查 · `p-a8215224fac5c572c2b3`
+  基于MIMIC-IV数据库的回顾性队列研究，分析脓毒症患者C反应蛋白与淋巴细胞比值（CLR）与28天及长期全因死亡率的关联，采用倾向评分匹配、Cox回归和限制性立方样条。
+- [A Foundational Exome Resource for Jordan: Regional Ancestry, Novel Variants, and Implications for Clinical Variant Interpretation](https://www.medrxiv.org/content/10.64898/2026.05.23.26353895v2) · 机器建议排除，待抽查 · `p-aafd1a9d60dd6ff1469a`
+  该研究对90名约旦健康个体进行全外显子测序，分析66名无关个体的地区祖先成分与新颖变异，并比对七个群体数据库及ClinVar，讨论其对临床变异解读和VUS的影响。
+- [Early Postoperative NLR Change and Breast Cancer Recurrence: A Retrospective Day-30 Landmark Cohort Study.](https://europepmc.org/article/MED/43068077) · 机器建议排除，待抽查 · `p-afc8f01de52bcdee3f90`
+  单中心回顾性队列（518例乳腺癌术后女性），评估术后第21-30天NLR相对术前变化与复发/转移的关联，Cox模型显示每标准差log NLR变化HR 2.04（95%CI 1.66-2.50），并探索性比较加入T0测量后的C统计量提升。
+- [Development and validation of a cuff size prediction model for pediatric blood pressure measurement outside the office.](https://pubmed.ncbi.nlm.nih.gov/42207271/) · 机器建议排除，待抽查 · `p-ba6fa6408cc8bbe26dd7`
+  该研究利用NHANES数据开发并验证了基于电子健康记录（年龄、性别、身高、体重）预测儿童中臂围度及血压袖带尺寸的回归模型，推导队列34,517人，外部验证107人，袖带尺寸总体一致率83.2%。
+- [Testing the explainers: simulation-validated attribution maps of brain age in normal aging and Alzheimer's disease](https://www.medrxiv.org/content/10.64898/2026.12.22.26371258v1) · 机器建议排除，待抽查 · `p-c1f709378ba4f885bd31`
+  该研究在结构MRI上训练3D EfficientNet-B1预测脑年龄，并用半合成仿真验证七种XAI归因图的可靠性；随后比较认知正常与MCI/AD参与者的体素级归因差异。
+- [Artificial Intelligence Applications in General Surgery in the United States of America: A Bibliometric Analysis.](https://pubmed.ncbi.nlm.nih.gov/42104780/) · 机器建议排除，待抽查 · `p-d329a221375326aba663`
+  对美国普通外科领域近五年人工智能研究进行文献计量分析，纳入59篇文献，统计作者、期刊、主题分布与资助模式，发现研究集中于手术流程识别与临床决策支持，资助偏向临床可应用方向。
+- [Endovascular Thrombectomy vs Standard Medical Management for Acute Posterior Cerebral Artery Occlusion Stroke: A Multicenter Registry.](https://europepmc.org/article/MED/43191935) · 机器建议排除，待抽查 · `p-d6f1b2f9fb7174237bc3`
+  该研究为多中心回顾性注册研究，比较急性大脑后动脉闭塞患者血管内取栓与标准药物治疗的90天功能结局，采用倾向评分加权分析。
+- [Mortality and In-Hospital Costs After Surgical Treatment of Periprosthetic Femoral Fractures Following Hip Arthroplasty: A Retrospective Single-Centre Cohort Study.](https://europepmc.org/article/MED/43091652) · 机器建议排除，待抽查 · `p-dae01bfbcd68295e55a8`
+  该研究为单中心回顾性队列，分析74例髋关节置换术后假体周围股骨骨折患者，用Cox回归评估年龄、ASA分级、Vancouver分型及手术方式与死亡率的关联，用Gamma回归分析住院费用。
+- [Transcriptomic and Genomic Sequencing of South African Colorectal Cancer Patients Reveal Population-Specific Insights and Variants](https://www.medrxiv.org/content/10.64898/2026.11.19.26368287v1) · 机器建议排除，待抽查 · `p-e6b93890dd296d0551c1`
+  对32例南非结直肠癌样本行转录组测序、12例行全基因组测序，鉴定肿瘤与正常组织差异基因、CMS亚型分布差异及新突变，强调非洲人群在CRC基因组研究中代表性不足，服务群体特异性精准肿瘤学。全篇未涉及算法模型或算法公平性分析。
+- [Analytical And Workflow Performance Of The Beckman Coulter Dxi 9000 With Lumi-Phos Pro: A 36-Assay Paired Comparison With The Dxi 800](https://www.medrxiv.org/content/10.64898/2026.12.17.26370721v1) · 机器建议排除，待抽查 · `p-f5f27bb014539dd71a16`
+  该研究在临床实验室中比较 Beckman Coulter DxI 800 与 DxI 9000（Lumi-Phos PRO 底物）两种免疫分析平台，纳入36个项目、757对配对样本，采用Bland-Altman与Passing-Bablok回归评估方法学一致性，属分析性能与工作流评估。
+- [Good Enough to Sequence: Fluorometry-Guided Salvage of Low-Volume and Compromised Paediatric DNA in Custom Amplicon Next-Generation Sequencing.](https://pubmed.ncbi.nlm.nih.gov/43028320/) · 机器建议排除，待抽查 · `p-f773c3a00472650dfad3`
+  该研究回顾性分析314例儿科样本在16个自定义扩增子面板上的测序质控数据，比较Qubit与Nanoquant定量差异，按输入量与A260/280分组评估文库产出、测序深度及覆盖质控指标，并构建文库失败的ROC预测阈值。
+- [Age moderates resting-state functional connectivity alterations in chronic low back pain](https://www.medrxiv.org/content/10.64898/2026.11.26.26369098v1) · 机器建议排除，待抽查 · `p-fe0d60e55e16e2b3fbd0`
+  研究比较45例慢性下腰痛患者与34名年龄性别匹配健康对照的静息态功能连接与灰质体积，发现年龄与队列在注意、视觉及感觉运动网络连接上存在交互作用，提示年龄应作为效应修饰变量而非单纯混杂因素。
+- [Density Peak Clustering: A Systematic Survey of Methods, Applications, Challenges, and Future Research Directions](https://europepmc.org/article/PPR/PPR1352750) · 机器建议排除，待抽查 · `p-21c05110656354a438ee`
+  系统综述密度峰值聚类（DPC）2014—2026年的方法演进、八大方法族、应用领域与挑战，仅在未来方向中顺带提及公平性，未涉及医学任务或算法公平性评估。
+- [Promoting Just Culture: Implementing a Medication Error Reporting Process in Nursing Education.](https://pubmed.ncbi.nlm.nih.gov/42089774/) · 机器建议排除，待抽查 · `p-442a05aaacc8e4189c99`
+  一项护理教育质量改进项目：通过标准化用药错误报告流程（含事件上报系统、复盘工具、学生行为分类算法及第二受害者支持）提升教师处理用药错误的信心，并营造公正文化。
+- [Toward Clinically Trustworthy Deep Learning in Cardiology: A Unified Mathematical Synthesis of Representation, Optimization, and Reliability.](https://europepmc.org/article/MED/43028492) · 机器建议排除，待抽查 · `p-4ba526797d8b268917d7`
+  系统综述79篇心脏病学深度学习文献，指出预测精度与临床可靠性存在落差，并提出统合表示学习、优化与可信性（含公平性）的纯理论数学审计框架。
+- [The clinical AI safety gap between diagnostic task performance and safe care.](https://pubmed.ncbi.nlm.nih.gov/43224409/) · 待分析／证据不足 · `p-b33d89df817d9faa885f`
 - [Neuroimaging within an Evolving Stroke Care Paradigm: A Year in Review-State of Practice Updates from the March 2026 Brain Attack Coalition Meeting.](https://europepmc.org/article/MED/42288334) · 待分析／证据不足 · `p-ee4663997fe27a6b4ebc`

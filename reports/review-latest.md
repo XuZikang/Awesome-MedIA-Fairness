@@ -1,6 +1,6 @@
-# 文献人工审核单 · 2026-12-19
+# 文献人工审核单 · 2026-12-26
 
-共 19 篇。
+共 26 篇。
 初筛推荐且渠道符合条件的候选，方法学优先。预印本单独标注。
 可按编号回复通过／排除／暂缓，也可填写审核决定与备注并保留编号、证据版本。通过后进入全文精读。
 [排除抽查](screening-exclusions.md) · [证据、渠道与已通过的待办](screening-pending.md)
@@ -21,21 +21,21 @@
 
 [初筛证据](https://arxiv.org/abs/2612.08418)
 
-## p-0abdc4d1cad06ce3734f
+## p-771fb1856a3d1f2d92d8
 
-文章：[Stratified Fairness in Skilled Nursing Facility Risk Prediction](https://www.medrxiv.org/content/10.64898/2026.12.11.26369455v1)
+文章：[Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning](https://arxiv.org/abs/2612.29898)
 
 审核决定：待审核
 审核备注：
-证据版本：a1ba962078b7b56e910d6494aa2bc7b196e74be3e13dd8f945a96253c0d15edc
+证据版本：2198ca97ab918ec1fa843ffacfa81f91a29b484c2c24293ef5386e0493daecab
 
 渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：methodology · 证据：abstract
 
-该研究对养老护理机构（SNF）临床风险预测模型开展公平性审计，基于Cherian & Candes统计公平框架在实时部署数据与留出测试集上检验性别、种族和区域剥夺指数（ADI）分组的平等机会（召回率），并主张按住院类型分层审计。结果显示无亚组被判定为不公平，召回差异接近零，并提供源代码。
+提出Fair-LoRA统一框架，通过LoRA低秩适配在医学视觉-语言模型微调中嵌入多种公平性目标（GroupDRO-LoRA、公平正则化FR-LoRA及混合HF-LoRA），并用可微的soft accuracy优化子组准确率差距。在青光眼检测（族裔分组）和心脏扩大检测（种族分组）上，仅更新不足0.5%参数即缩小子组准确率差距。
 
-判断：摘要明确给出具体临床任务（SNF患者恶化风险预测）、被评估的已训练模型、明确公平性问题（平等机会/召回）、受保护属性（性别、种族、ADI）以及在部署数据与留出测试集上实施的经验性审计，五项标准均有直接证据；属于针对具体任务的原创公平性审计（含阴性结果），可纳入。
+判断：摘要明确涉及医学诊断任务（青光眼、心脏扩大检测）、被评估的算法（LoRA微调的视觉-语言模型）、显式算法公平性问题（子组准确率差距）、定义的敏感属性分组（族裔、种族）以及实证实验结果，五项标准均有直接证据。属于面向医学任务的原创性预处理/训练阶段公平性缓解方法贡献。
 
-[初筛证据](https://www.medrxiv.org/content/10.64898/2026.12.11.26369455v1)
+[初筛证据](https://arxiv.org/abs/2612.29898)
 
 ## p-cb10426ca6657e724739
 
@@ -85,6 +85,22 @@
 
 [初筛证据](https://europepmc.org/article/MED/43165999)
 
+## p-046ab497e0abe7909708
+
+文章：[MedBiasBench: Medical Question Benchmark for LLM Bias Estimation](https://arxiv.org/abs/2612.32087)
+
+审核决定：待审核
+审核备注：
+证据版本：1dec986775ddd4d84dd7e611bd6eb811ba13f70b04ad6195d06ef983d6644bd1
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：methodology · 证据：abstract
+
+提出MedBiasBench基准，包含261条专家撰写的临床提示，覆盖性别、年龄、种族、残障等六类偏置；两名临床专家对4个LLM的5,220条回答进行有偏/无偏/不确定标注，并将偏置检测构建为三分类任务，采用留一LLM协议评估自动检测器，最佳宏F1为0.74，并在GPT-5与Gemini 2.5 Flash上生成偏置画像。
+
+判断：摘要明确给出临床任务、LLM算法评估、社会人口偏置问题、六类受保护/社会属性以及专家标注与基准实验，五项标准均满足，故建议纳入；属于基准与评估类方法学贡献。
+
+[初筛证据](https://arxiv.org/abs/2612.32087)
+
 ## p-15aec226f97e19f1c64d
 
 文章：[Beyond Leaderboard Utility: Auditing Copy Risk, Fairness and Validity in Synthetic Clinical Tabular Data with EHRGen](https://europepmc.org/article/PPR/PPR1388540)
@@ -117,6 +133,22 @@
 
 [初筛证据](https://europepmc.org/article/MED/43165304)
 
+## p-cad42c162485ecb5ebbf
+
+文章：[Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models](https://arxiv.org/abs/2612.41059)
+
+审核决定：待审核
+审核备注：
+证据版本：fcaa5f46c996efb2a4984a34cfdefad5f1e93d561f1020af6713f88bca33f63d
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：methodology · 证据：abstract
+
+提出一种区分“捷径”与“生物学代价”的检验：在年龄、性别匹配的患病/健康配对样本上再次擦除人口学特征，并减去随机重分配人口学特征的擦除代价。在视网膜照片和胸片上评估六个医学视觉基础模型，显示匹配后擦除的AUC代价不超过0.005。
+
+判断：摘要明确给出医学影像（眼底照片、胸片）基础模型上的算法公平干预（擦除年龄/性别特征），提出新的公平性测量/评估检验，定义年龄与性别分组并报告实证AUC结果，五项标准均有直接证据。
+
+[初筛证据](https://arxiv.org/abs/2612.41059)
+
 ## p-356d0a6231fa59601765
 
 文章：[Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals](https://arxiv.org/abs/2612.16769)
@@ -132,6 +164,22 @@
 判断：摘要明确给出急诊分诊这一临床任务、被审计的微调acuity模型、基于年龄的反事实公平性审计问题、按条件分组的18-40岁与+40岁配对组，以及实际完成的实测评估（四条件中两条件出现分诊不足并做消融），五项标准均有直接文本证据，属原创方法学/审计贡献。
 
 [初筛证据](https://arxiv.org/abs/2612.16769)
+
+## p-039a137941917a230f3d
+
+文章：[Bayesian generative models can flag performance loss and bias in medical imaging.](https://europepmc.org/article/MED/43241646)
+
+审核决定：待审核
+审核备注：
+证据版本：ada855fa2209b1edb1f202acb3ad77f43bd87933d197580a8c545b9ae558dde4
+
+渠道：CAS 1 区 · 类型：methodology · 证据：abstract
+
+提出 SLUG：一种面向 VAE 的认知不确定性评分，结合拉普拉斯近似与随机迹估计，可随图像维度扩展，用于标记分布偏移与代表性不足偏差。在皮肤科临床影像与皮肤病理数据集上验证其可检测种族偏差与中心偏差，并与 MC-dropout、深度集成等五种基线比较，存储需求低数个量级。
+
+判断：摘要明确给出医学任务（皮肤科临床影像与皮肤病理）、被评估算法（VAE 不确定性评分）、公平性问题（标记代表性不足偏差与种族偏差）、受保护属性（种族、中心来源）及实证比较评估，五项标准均有直接证据；属于面向医学影像公平性的原创测量方法与评估设计。
+
+[初筛证据](https://europepmc.org/article/MED/43241646)
 
 ## p-69b61ef485d01d15abf2
 
@@ -180,6 +228,22 @@
 判断：摘要明确给出医学任务（胸部X光COVID-19分类）、被评估的AI模型、显式公平性问题（人口统计学均差、敏感度差异、编码探针）、受保护属性（性别、种族、族裔）以及成病人分组交叉验证、自助置信区间与Holm校正检验的实测评估，并比较19种缓解配置，属原创性任务级公平性审计（含负结果），五项标准均有直接证据。
 
 [初筛证据](https://europepmc.org/article/MED/43171961)
+
+## p-0abdc4d1cad06ce3734f
+
+文章：[Stratified Fairness in Skilled Nursing Facility Risk Prediction](https://www.medrxiv.org/content/10.64898/2026.12.11.26369455v1)
+
+审核决定：待审核
+审核备注：
+证据版本：0cd8bc3448b4d2cd53426260e85b29e6352b13e23c372616ea789f06293bb524
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：evaluation · 证据：abstract
+
+该研究对美国熟练护理机构（SNF）中用于早期干预的临床风险预测模型开展公平性审计，基于Cherian & Candès统计公平框架，在性别、种族和地区剥夺指数（ADI）分层上认证机会均等（召回率），并同时在实时部署数据与训练后留出数据上检验；还提出审计应按住院类型分层，报告未发现任何亚组被判定为不公平，并公开源代码。
+
+判断：摘要明确给出临床风险预测（SNF恶化预测）任务、被审计的AI模型、显式公平性问题（跨性别/种族/ADI的召回率机会均等认证）、定义的受保护属性亚组，以及在部署与留出数据上实施的实证审计测量，五项标准均有原文证据；属于任务特异性公平性审计（阴性结果），符合纳入范围。
+
+[初筛证据](https://www.medrxiv.org/content/10.64898/2026.12.11.26369455v1)
 
 ## p-64689504d59ba916cd15
 
@@ -251,13 +315,13 @@
 
 审核决定：待审核
 审核备注：
-证据版本：6142399ebc9a41409157e7ca4dbee827d13ea5ab70ce85fc5caaa0d56b8e2210
+证据版本：b3a487311e4379fb97f23e2e3e0233ebef46f4ed466a6bee44c3e9ce93c07aae
 
 渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：evaluation · 证据：abstract
 
-在肺癌筛查资格评估中比较自报与电子健康记录(EHR)吸烟包年史的一致性，并按年龄、性别、种族亚组分析。997名成人中27.2%的资格分类不一致；黑人参与者一致性更低(kappa 0.28 vs 0.63)，不一致资格的调整OR为2.34。作者认为这是有别于资格标准差异的数据来源不一致性问题。
+该研究在997名50-80岁初级保健成人中比较自报与电子健康记录（EHR）吸烟包年数对肺癌筛查资格判定的一致性，并按年龄、性别和种族分层。结果显示总体一致性中等（κ=0.46），27.2%被不同数据源分类不一致；黑人参与者κ=0.28、白人0.63，黑人资格判定不一致的校正比值比为2.34。
 
-判断：具备明确临床任务(肺癌筛查资格)、可识别为基于EHR文档的规则式资格分类、显式的种族公平性/不一致性问题、定义的亚组(年龄、性别、种族)以及已实施的实证测量(kappa、Bland-Altman、logistic回归aOR)，揭示数据来源不一致这一偏倚机制；但算法属性需在全文中确认。
+判断：摘要明确评估肺癌筛查包年资格算法在不同数据源间的一致性，并按种族等亚组报告一致性和不一致资格风险，属于针对具体临床任务的算法公平性审计；五条标准均有摘要原文支持。
 
 [初筛证据](https://www.medrxiv.org/content/10.64898/2026.12.15.26370578v1)
 
@@ -276,6 +340,22 @@
 判断：摘要明确以TBI手术建议为临床任务，审计5个开源LLM在患者过错框架下的反事实稳定性，并比较去偏与指南提示；含21,600次输出和翻转分析，满足五项标准。
 
 [初筛证据](https://europepmc.org/article/PPR/PPR1383506)
+
+## p-a7e9effab022075a7647
+
+文章：[Skin Disease Prediction and Classification using Deep Learning: A Comparative Study of Four Convolutional Neural Networks and a Hybrid Image–Metadata Model on the HAM10000 Dataset](https://europepmc.org/article/PPR/PPR1402581)
+
+审核决定：待审核
+审核备注：
+证据版本：d584ae29b0bad246fca3ebde5bd5bbe09629e681c7e729556ca2c7704d784af0
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：evaluation · 证据：abstract
+
+该研究在HAM10000皮肤镜数据集上比较ResNet-18、ResNet-50、VGG16与InceptionV3，并构建结合年龄、性别和病灶部位的混合模型，同时用Grad-CAM解释预测；摘要还报告了按年龄分组的公平性检查，发现两个纯图像模型对70岁及以上患者准确率最低。
+
+判断：摘要明确报告了皮肤镜分类任务中对70岁及以上患者亚组的准确率差异，构成具体的算法公平性测量，五项标准均有直接证据；但公平性分析较简略，需全文确认。
+
+[初筛证据](https://europepmc.org/article/PPR/PPR1402581)
 
 ## p-3f85173155408b67cbb3
 
@@ -308,3 +388,35 @@
 判断：摘要明确给出OHCA检测任务、循环神经网络、按性别/时段的亚组性能分析及留一参与者交叉验证的实证评估，符合五项纳入标准；但仅为摘要筛查，阶段与标签需全文确认。
 
 [初筛证据](https://www.medrxiv.org/content/10.64898/2026.11.30.26369301v1)
+
+## p-072907431d51b9388a88
+
+文章：[The impact of induced emotions on AI-assisted decision making about mental health emergencies: a human-computer interactions experiment](https://europepmc.org/article/PPR/PPR1385781)
+
+审核决定：待审核
+审核备注：
+证据版本：4ca9b0ca14a9b3e1773452c7a5745a458b55b7f7909d3b6f16f9acb30713bf6b
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：evaluation · 证据：abstract
+
+随机对照实验（N=408）检验诱发愤怒、焦虑、厌恶或平静情绪后，受试者在8个心理健康紧急呼叫摘要中决定派遣警察还是医疗援助时，对带有种族偏置的AI建议的依赖。结果情绪未放大种族偏置，但偏置AI建议导致对黑人呈现者更倾向派警（OR=1.23）；对AI的信任与感知偏置影响依赖程度。
+
+判断：摘要明确给出医疗机构决策任务、被评估的偏置AI建议、种族公平问题、黑白两组及随机实验的量化结果（OR=1.23，CI），满足五项标准；属任务特定的公平性实证评估，非综述或泛泛提及。
+
+[初筛证据](https://europepmc.org/article/PPR/PPR1385781)
+
+## p-6c2d4e6ce2f485ff83ff
+
+文章：[Advancing Equitable and Trustworthy AI in Breast Cancer Detection Through Interpretable Deep Learning](https://europepmc.org/article/PPR/PPR1361567)
+
+审核决定：待审核
+审核备注：
+证据版本：ce0f534bb4a88574dd834591c964a781c9f02c43f7e5344b01d667328524bd79
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：review · 证据：abstract
+
+该PRISMA系统综述综合50项研究，聚焦乳腺X线摄影（mammography）深度学习检测中的公平性问题，强调黑人女性、老年及高乳腺密度人群代表性不足，提出“推理偏差”概念及基于IoU、熵和KS统计的热图偏差评估框架，并列出五项研究空白。
+
+判断：摘要以乳腺X线摄影乳腺癌检测为具体任务，评估CNN/ViT深度学习模型，明确提出跨种族、年龄和乳腺密度的公平性问题，并以PRISMA系统综述50项研究作为综合证据；其“推理偏差”概念和IoU/熵/KS热图指标框架构成针对该任务的实质性公平性分析，符合综述的纳入条件。
+
+[初筛证据](https://europepmc.org/article/PPR/PPR1361567)
