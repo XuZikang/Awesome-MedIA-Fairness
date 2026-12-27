@@ -49,7 +49,7 @@
 | [PVminerLLM: structured extraction of patient voice from patient-generated text using large language models.](https://europepmc.org/article/MED/42952888) | pending | 期刊或会议未在已核验的 CAS/CCF 注册表中精确匹配，保留待核验。 |
 | [Health Care Delays, Mental Health Care, and Discrimination among US Sexual and Gender Minority Adults: Intersectional Analysis of State-level Policies.](https://europepmc.org/article/MED/42913961) | eligible | 精确匹配到 CAS 1/2 区期刊或 CCF A/B 主会记录。 |
 | [Interdental Cleaning and Digital Support in Community Periodontal Prevention: A Narrative Review and Proposed Implementation Framework](https://europepmc.org/article/PPR/PPR1357934) | preprint | 预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 |
-| [Density Peak Clustering: A Systematic Survey of Methods, Applications, Challenges, and Future Research Directions](https://europepmc.org/article/PPR/PPR1352750) | preprint | 预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 |
+| [Density Peak Clustering: A Systematic Survey of Methods, Applications, Challenges, and Future Research Directions](https://europepmc.org/article/PPR/PPR1352750) | ineligible | 关联的正式版本不满足 CAS/CCF 场所门禁，预印本不能绕过该结果。 |
 | [Value-Based Care in Neurosurgery: Results from Maryland’s Global Budget Revenue Program](https://europepmc.org/article/PPR/PPR1344342) | preprint | 预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 |
 | [Assessment architecture, scoring, and evidence of quality in objective structured clinical examinations in dental education: a scoping review.](https://europepmc.org/article/MED/42928548) | ineligible | 精确匹配到 CAS 3/4 区或 CCF C 类记录。 |
 | [Oral health can be a driver of the UK health transformation agenda.](https://europepmc.org/article/MED/42919884) | ineligible | 精确匹配到 CAS 3/4 区或 CCF C 类记录。 |

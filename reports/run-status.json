@@ -1,26 +1,26 @@
 {
   "analysis": {
-    "available_reviews": 631,
+    "available_reviews": 725,
     "failures": 0,
     "mode": "model",
-    "pending": 180,
+    "pending": 85,
     "reviewed": 100
   },
-  "candidates": 811,
-  "changed_today": 228,
+  "candidates": 810,
+  "changed_today": 302,
   "date": "2026-12-26",
   "human_review": {
     "approved_waiting": 8,
     "automatic_inclusion": false,
     "catalog_total": 173,
-    "pending": 32
+    "pending": 34
   },
   "publication_tracking": {
-    "checked": 17,
-    "failures": 3,
-    "formal_links": 11,
+    "checked": 20,
+    "failures": 0,
+    "formal_links": 17,
     "identity_conflicts": 0,
-    "pending_checks": 1306
+    "pending_checks": 1289
   },
   "recall_regression": {
     "cases": 8,
@@ -262,8 +262,8 @@
   ],
   "venue_policy": {
     "eligible": 210,
-    "ineligible": 308,
+    "ineligible": 309,
     "pending": 282,
-    "preprint": 319
+    "preprint": 318
   }
 }

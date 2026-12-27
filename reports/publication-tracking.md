@@ -3,7 +3,7 @@
 身份关系与出版渠道检查不自动更改README、题名、日期或收录决定。
 仅凭同名或相同作者不会自动合并；有冲突的现存记录保留并送人工核实。
 
-本轮完成 17 次检查；失败 3 次；发现／确认正式身份 11 条；身份冲突 0 条。
+本轮完成 20 次检查；失败 0 次；发现／确认正式身份 17 条；身份冲突 0 条。
 
 ## p-0006ed13350f5dbf2d3e
 
@@ -732,6 +732,108 @@ Somatic dysfunction characterization following acute cerebrovascular disease: th
 Knowledge, attitudes, and practices toward artificial intelligence in pharmacy education and practice among pharmacy students and faculty in Bangladesh: a cross-sectional study.
 
 - [正式记录](https://doi.org/10.1016/j.dialog.2026.100365)：Knowledge, attitudes, and practices toward artificial intelligence in pharmacy education and practice among pharmacy students and faculty in Bangladesh: a cross-sectional study；Dialogues in Health；own_registered_doi
+
+## p-21c05110656354a438ee
+
+Density Peak Clustering: A Systematic Survey of Methods, Applications, Challenges, and Future Research Directions
+
+- [正式记录](https://doi.org/10.3390/a19121026)：Density Peak Clustering: A Systematic Survey of Methods, Applications, Challenges, and Future Research Directions；Algorithms；registered_is_preprint_of
+
+## p-21d7c3a938e20a6b8d8d
+
+Finance and fertility forty years after Warnock.
+
+- [正式记录](https://doi.org/10.1080/14647273.2025.2593381)：Finance and fertility forty years after Warnock；Human Fertility；own_registered_doi
+
+## p-21e427cb86622249579c
+
+Addressing fairness issues in deep learning-based medical image analysis: a systematic review
+
+- [正式记录](https://doi.org/10.1038/s41746-024-01276-5)：Addressing fairness issues in deep learning-based medical image analysis: a systematic review；npj Digital Medicine；own_registered_doi
+
+## p-21fa0a3e2912f9c1b2d4
+
+Artificial intelligence for dementia care in Nigeria: evidence, equity challenges, and pragmatic pathways to scale.
+
+- [正式记录](https://doi.org/10.1007/s10072-026-09589-x)：Artificial intelligence for dementia care in Nigeria: evidence, equity challenges, and pragmatic pathways to scale；Neurological Sciences；own_registered_doi
+
+## p-220173ecbe71aeffc6a2
+
+Artificial Intelligence in Coronary Artery Disease: From Detection to Precision Management.
+
+- [正式记录](https://doi.org/10.14797/mdcvj.1917)：Artificial Intelligence in Coronary Artery Disease: From Detection to Precision Management；Methodist DeBakey Cardiovascular Journal；own_registered_doi
+
+## p-220234c949e46cfa70a4
+
+Computational Nutrition 2.0: From Static Models to Closed-Loop Agentic Systems for Personalized Nutrition.
+
+- [正式记录](https://doi.org/10.1016/j.tjnut.2026.101852)：Computational Nutrition 2.0: From Static Models to Closed-Loop Agentic Systems for Personalized Nutrition；The Journal of Nutrition；own_registered_doi
+
+## p-22943fdfb12dc75e68da
+
+Artificial intelligence in upper-limb, language and cognitive neurorehabilitation after stroke.
+
+- [正式记录](https://doi.org/10.1097/wco.0000000000001530)：Artificial intelligence in upper-limb, language and cognitive neurorehabilitation after stroke；Current Opinion in Neurology；own_registered_doi
+
+## p-22bcd847649bcc7af3a7
+
+Toward a national framework for AI literacy in healthcare: multi-stakeholder insights, maturity-model gaps, and a proposed readiness survey.
+
+- [正式记录](https://doi.org/10.1093/jamia/ocag199)：Toward a national framework for AI literacy in healthcare: multi-stakeholder insights, maturity-model gaps, and a proposed readiness survey；Journal of the American Medical Informatics Association；own_registered_doi
+
+## p-22e9847b41e01fab4fd2
+
+Applications and Performance of Artificial Intelligence Across the Retinoblastoma Care Pathway: A Systematic Review.
+
+- [正式记录](https://doi.org/10.1080/02713683.2026.2765589)：Applications and Performance of Artificial Intelligence Across the Retinoblastoma Care Pathway: A Systematic Review；Current Eye Research；own_registered_doi
+
+## p-22eb0b7b819883505133
+
+Vaginal microbiome composition and medically assisted reproduction outcomes: a systematic review and network meta-analysis of 2289 women across three WHO regions.
+
+- [正式记录](https://doi.org/10.1093/humupd/dmag033)：Vaginal microbiome composition and medically assisted reproduction outcomes: a systematic review and network meta-analysis of 2289 women across three WHO regions；Human Reproduction Update；own_registered_doi
+
+## p-2308c78840b3881bc14d
+
+Smoking and dementia risk: an updated systematic review and meta-analysis of 61 prospective cohort studies and implications for tobacco control.
+
+- [正式记录](https://doi.org/10.1016/j.eclinm.2026.104310)：Smoking and dementia risk: an updated systematic review and meta-analysis of 61 prospective cohort studies and implications for tobacco control；eClinicalMedicine；own_registered_doi
+
+## p-2337c513c6e542ca4dca
+
+Application of machine learning algorithms to predict the achievement of clinically significant outcomes after orthopaedic surgery: A scoping review.
+
+- [正式记录](https://doi.org/10.1016/j.ijotn.2026.101346)：Application of machine learning algorithms to predict the achievement of clinically significant outcomes after orthopaedic surgery: A scoping review；International Journal of Orthopaedic and Trauma Nursing；own_registered_doi
+
+## p-2429e0da4d9aa038f542
+
+Patient and provider experiences with PEN-Plus in rural Mozambique: cohort characteristics at baseline.
+
+- [正式记录](https://doi.org/10.1080/16549716.2026.2623347)：Patient and provider experiences with PEN-Plus in rural Mozambique: cohort characteristics at baseline；Global Health Action；own_registered_doi
+
+## p-24a233758c86fe5e5282
+
+"SP" (aka Standardized/Simulated Patient/Participant/Person).
+
+- [正式记录](https://doi.org/10.1097/sih.0000000000000929)：“SP” (aka Standardized/Simulated Patient/Participant/Person)；Simulation in Healthcare: The Journal of the Society for Simulation in Healthcare；own_registered_doi
+
+## p-24c2d691539ee58fb485
+
+Artificial Intelligence for Predicting and Mitigating Adolescent Risky Behaviors: A Scoping Review.
+
+- [正式记录](https://doi.org/10.1155/da/9519299)：Artificial Intelligence for Predicting and Mitigating Adolescent Risky Behaviors: A Scoping Review；Depression and Anxiety；own_registered_doi
+
+## p-24efc858047523c81a93
+
+From Field Experience to Causal Machine Learning: Modeling Neurorehabilitation Outcomes in Patients with Brain and Spinal Cord Injury.
+
+- [正式记录](https://doi.org/10.3390/healthcare14234239)：From Field Experience to Causal Machine Learning: Modeling Neurorehabilitation Outcomes in Patients with Brain and Spinal Cord Injury；Healthcare；own_registered_doi
+
+## p-2511def0b4e92255227b
+
+Exploring Racial Bias in Rating Facial Attractiveness Among Artificial Intelligence Platforms.
+
+- [正式记录](https://doi.org/10.1055/a-2945-2437)：Exploring Racial Bias in Rating Facial Attractiveness Among Artificial Intelligence Platforms；Facial Plastic Surgery；own_registered_doi
 
 ## p-28764d10539b6fe0cf0c
 

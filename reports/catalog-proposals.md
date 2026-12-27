@@ -436,6 +436,34 @@
 
 [初筛证据](https://europepmc.org/article/PPR/PPR1365867)
 
+## Measurement of performance bias in an AI based Type II Diabetes co-morbidity decision support tool
+
+摘要明确描述了临床任务（2型糖尿病共病决策支持）、被评估的AI模型、针对社会经济剥夺群体的算法公平性问题、明确分组方式以及对假阳性/假阴性率的实证测量，并发现插补会放大偏倚，五项标准均有原文证据支持。
+
+证据层级：abstract
+
+- algorithm：Two different versions of the AI model were created
+- evaluation：measure the false positive (FP) and false negative (FN) rates across both patient groups
+- fairness：exhibited bias for patients with different socio-economic backgrounds
+- groups：Test sets were divided across two groups of the most deprived and more affluent patients
+- medical：AI-based Type II diabetes (T2D) co-morbidity decision support tool
+
+[初筛证据](https://www.medrxiv.org/content/10.64898/2026.12.04.26369667v1)
+
+## Reproducing Bias? A Systematic Review and Meta-Analysis of Race and Ethnicity Reporting and Representation in AI-Based Prediction of Maternal Mortality.
+
+属综述，但明确聚焦孕产妇死亡预测这一具体医学任务，并对该领域给出实质性公平性分析：报告率统计、按种族/族裔分层的性能指标、与CDC对比的代表性荟萃分析及CARE-CPM偏倚评估框架，满足五项证据要求。
+
+证据层级：abstract
+
+- algorithm：AI/ML algorithm intended to assist healthcare providers in diagnosing or predicting maternal mortality outcomes
+- evaluation：11 (38%) stratified algorithm performance metrics by race, and 7 (24%) by ethnicity
+- fairness：race and ethnicity reporting and representation in AI/ML models related to maternal mortality
+- groups：White and Black/African American women were over-represented by 8.5%
+- medical：prediction of conditions associated with maternal mortality
+
+[初筛证据](https://europepmc.org/article/MED/43154283)
+
 ## Predicting PANSS symptoms in schizophrenia spectrum disorders using speech only: an international, multi-centre, computational secondary analysis across multiple languages.
 
 基于多中心语音数据评估精神分裂症症状预测模型，并明确对年龄、性别、教育程度和症状严重度开展偏倚检查，符合医学算法公平性评估类研究的纳入条件。

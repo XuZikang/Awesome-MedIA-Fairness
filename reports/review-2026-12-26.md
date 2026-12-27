@@ -1,6 +1,6 @@
 # 文献人工审核单 · 2026-12-26
 
-共 32 篇。
+共 34 篇。
 初筛推荐且渠道符合条件的候选，方法学优先。预印本单独标注。
 可按编号回复通过／排除／暂缓，也可填写审核决定与备注并保留编号、证据版本。通过后进入全文精读。
 [排除抽查](screening-exclusions.md) · [证据、渠道与已通过的待办](screening-pending.md)
@@ -501,6 +501,22 @@
 
 [初筛证据](https://pubmed.ncbi.nlm.nih.gov/42991136/)
 
+## p-10dcece28aef3a91e53a
+
+文章：[Measurement of performance bias in an AI based Type II Diabetes co-morbidity decision support tool](https://www.medrxiv.org/content/10.64898/2026.12.04.26369667v1)
+
+审核决定：待审核
+审核备注：
+证据版本：e9e36c0c8ad9da0f283c32e1c3a0db5a8295590eefc8bd27c46b5ef9c12d8361
+
+渠道：预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。 · 类型：evaluation · 证据：abstract
+
+评估一个基于AI的2型糖尿病共病决策支持工具在不同社会经济剥夺程度患者间的性能偏倚。按多重剥夺指数（IMD）将测试集分为最贫困与较富裕两组，构建含插补与仅完整记录的两个模型版本，比较假阳性率和假阴性率。结果显示最贫困患者FP与FN更高，且插补模型偏倚更明显。
+
+判断：摘要明确描述了临床任务（2型糖尿病共病决策支持）、被评估的AI模型、针对社会经济剥夺群体的算法公平性问题、明确分组方式以及对假阳性/假阴性率的实证测量，并发现插补会放大偏倚，五项标准均有原文证据支持。
+
+[初筛证据](https://www.medrxiv.org/content/10.64898/2026.12.04.26369667v1)
+
 ## p-6c2d4e6ce2f485ff83ff
 
 文章：[Advancing Equitable and Trustworthy AI in Breast Cancer Detection Through Interpretable Deep Learning](https://europepmc.org/article/PPR/PPR1361567)
@@ -516,3 +532,19 @@
 判断：摘要以乳腺X线摄影乳腺癌检测为具体任务，评估CNN/ViT深度学习模型，明确提出跨种族、年龄和乳腺密度的公平性问题，并以PRISMA系统综述50项研究作为综合证据；其“推理偏差”概念和IoU/熵/KS热图指标框架构成针对该任务的实质性公平性分析，符合综述的纳入条件。
 
 [初筛证据](https://europepmc.org/article/PPR/PPR1361567)
+
+## p-a88ac5fd96e48693ef1d
+
+文章：[Reproducing Bias? A Systematic Review and Meta-Analysis of Race and Ethnicity Reporting and Representation in AI-Based Prediction of Maternal Mortality.](https://europepmc.org/article/MED/43154283)
+
+审核决定：待审核
+审核备注：
+证据版本：e3991cd5ca61c1285d35a3b8c6df8d0a1b7b3734382cc51b7ffe6c754b6b209b
+
+渠道：CAS 2 区 · 类型：review · 证据：abstract
+
+该系统综述与荟萃分析纳入29项美国AI/ML孕产妇死亡预测研究，量化种族/族裔报告与代表性，发现仅38%研究报告按种族分层的模型性能，并与CDC出生统计对比，显示白人、黑人女性过代表、西班牙裔女性欠代表，呼吁公平性评估与透明度。
+
+判断：属综述，但明确聚焦孕产妇死亡预测这一具体医学任务，并对该领域给出实质性公平性分析：报告率统计、按种族/族裔分层的性能指标、与CDC对比的代表性荟萃分析及CARE-CPM偏倚评估框架，满足五项证据要求。
+
+[初筛证据](https://europepmc.org/article/MED/43154283)
