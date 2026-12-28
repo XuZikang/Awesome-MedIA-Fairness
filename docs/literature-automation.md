@@ -20,17 +20,20 @@ Queries, overlap, per-query caps and the default 100-analysis budget are in `con
 
 ## Production deployment
 
-The independent IAI-61 systemd timer runs **Sunday 10:07 Asia/Shanghai** (02:07 UTC), with catch-up after downtime. Source checkout: `~/.local/share/medical-fairness-literature/repo`. Model environment: `~/.config/medical-fairness-literature.env`, mode 600. The existing Magpie user service exposes `http://127.0.0.1:3425/v1/chat/completions`, model `qoder-cn/dfmodel`, provider namespace `qoder-cn-medical-fairness`. Existing Qoder and GitHub credentials remain on the server.
+The macOS user LaunchAgent `org.mediafairness.weekly` runs every Sunday at 10:07 local time. Keep the Mac signed in and the local Magpie gateway available at `127.0.0.1:3425` with `qoder-cn/dfmodel`. The production checkout, SQLite cache, local Git outbox and weekly log live under `~/.local/share/medical-fairness-literature/`. The desktop checkout is separate. The Linux timer is retired.
 
-The wrapper locks concurrent invocations, runs tests and catalog validation, and creates a temporary worktree from current `origin/main`. It searches/reviews against the persistent private SQLite database and writes public candidate state and Chinese review reports in that worktree. The wrapper verifies that README, catalog and badges have not changed and stages only candidate state and reports. It validates the completed output, creates a commit and pushes normally to `main`. It uses no force push. A concurrent remote change rejects the push and preserves the unpublished worktree for inspection; the next run starts from updated main. Successfully published worktrees are removed. Fatal runs without a fresh status marker cannot publish stale results.
+The worker fetches GitHub before execution, uses an isolated Git worktree, and saves results to the local outbox before attempting a normal GitHub push. Unpublished commits survive authentication failures. A divergent branch requires reconciliation. Automatic runs never import approval decisions. Use the production checkout for the following commands.
 
 ```bash
-systemctl --user status fairness-weekly.timer
-systemctl --user start fairness-weekly.service
-journalctl --user -u fairness-weekly.service -n 80 --no-pager
+cd ~/.local/share/medical-fairness-literature/repo
+launchctl print "gui/$(id -u)/org.mediafairness.weekly"
+tail -80 ../weekly.log
+python3 deploy/macos.py check
+# Retry synchronization after local GitHub CLI sign-in
+python3 deploy/macos.py sync
+# Only after the maintainer submits a reviewed packet
+python3 deploy/macos.py approve /path/to/reviewed.md
 ```
-
-The GitHub workflow supports manual dispatch with an externally reachable model endpoint. Production uses the server's existing local sign-in. No extra weekly Codex automation or hosted schedule is required.
 
 ## Local operation
 
@@ -46,7 +49,7 @@ python3 -m scripts.literature_pipeline.cli --require-model
 # Explicit application after the maintainer submits approvals
 python3 -m scripts.publish_catalog --approval-file /path/to/reviewed.md
 
-# On the Linux deployment checkout, with its existing model environment loaded:
+# Alternative standalone checkout with an explicitly configured model environment:
 # Validate, commit and push reviewed changes from an isolated worktree.
 bash scripts/run_approved_literature.sh /path/to/reviewed.md
 

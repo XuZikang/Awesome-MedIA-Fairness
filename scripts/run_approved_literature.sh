@@ -11,7 +11,7 @@ cd "$REPO_ROOT"
 mkdir -p .local
 export LITERATURE_PDF_DIR="${LITERATURE_PDF_DIR:-$REPO_ROOT/.local/pdfs}"
 exec 9>.local/weekly.lock
-flock -n 9 || { echo "Another literature update is running" >&2; exit 1; }
+python3 -c 'import fcntl; fcntl.flock(9, fcntl.LOCK_EX | fcntl.LOCK_NB)' || { echo "Another literature update is running" >&2; exit 1; }
 test -z "$(git status --porcelain --untracked-files=no)"
 git fetch origin refs/heads/main:refs/remotes/origin/main
 git merge --ff-only origin/main

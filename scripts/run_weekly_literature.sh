@@ -5,7 +5,7 @@ REPO_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_ROOT"
 mkdir -p .local
 exec 9>.local/weekly.lock
-flock -n 9 || { echo "Another literature update is running"; exit 1; }
+python3 -c 'import fcntl; fcntl.flock(9, fcntl.LOCK_EX | fcntl.LOCK_NB)' || { echo "Another literature update is running"; exit 1; }
 test -z "$(git status --porcelain --untracked-files=no)"
 python3 -m unittest discover -s tests -q
 python3 scripts/validate_catalog.py
