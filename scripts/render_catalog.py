@@ -38,7 +38,7 @@ def entry(p):
     if p.get('kind')=='survey':
         label=p['publication_type'] if p.get('publication_type') in {'Commentary','Perspective'} else 'Survey'
         controls.append(badge(label,label))
-    labels={'Paper':'Paper','Code':'Code','Weights':'Weights','Project':'Project','Data':'Data'}
+    labels={'Paper':'Paper','Preprint':'Preprint','Code':'Code','Weights':'Weights','Project':'Project','Data':'Data'}
     links=' '.join(f'[{labels[k]}]({v})' for k,v in p['links'].items() if k in labels)
     lines=[f"- (*{venue}'{p['year'][-2:]}*) **{md(p['title'])}**", '', '  '+' · '.join(controls[:3])+'<br>'+' · '.join(controls[3:]), '', '  '+links, '',
            '  **TLDR:** '+' '.join(md(sentence) for sentence in p['tldr_en']), '',

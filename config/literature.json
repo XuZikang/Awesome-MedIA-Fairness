@@ -1,6 +1,6 @@
 {
   "initial_days": 30,
-  "overlap_days": 7,
+  "overlap_days": 14,
   "max_records_per_query": 500,
   "max_analyses_per_run": 100,
   "discovery": {
@@ -36,8 +36,43 @@
           "url": "https://neurips.cc/Downloads/2026",
           "conference_status": "accepted",
           "detail_limit": 100
+        },
+        {
+          "provider": "pmlr",
+          "conference": "MIDL",
+          "event_date": "2026-07-08",
+          "url": "https://proceedings.mlr.press/v315/",
+          "conference_status": "published",
+          "event_window_days": 240,
+          "medical": true,
+          "detail_limit": 100
+        },
+        {
+          "provider": "pmlr",
+          "conference": "CHIL",
+          "event_date": "2026-06-29",
+          "url": "https://proceedings.mlr.press/v333/",
+          "conference_status": "published",
+          "event_window_days": 240,
+          "medical": true,
+          "detail_limit": 100
+        },
+        {
+          "provider": "acl_anthology",
+          "conference": "ACL",
+          "event_date": "2026-07-02",
+          "url": "https://aclanthology.org/volumes/2026.acl-long/",
+          "conference_status": "published",
+          "event_window_days": 240,
+          "medical": false,
+          "detail_limit": 100
         }
       ]
+    },
+    "biorxiv": {
+      "initial_days": 14,
+      "max_records": 6000,
+      "timeout": 25
     }
   },
   "sources": {
@@ -77,9 +112,15 @@
   "recall_config": "recall.json",
   "publication_tracking": {
     "enabled": true,
-    "max_records_per_run": 20,
+    "max_records_per_run": 60,
     "recheck_days": 7,
     "timeout_seconds": 25,
     "title_search": true
-  }
+  },
+  "arxiv_updates": [
+    "(ti:fairness OR ti:bias OR ti:debiasing OR ti:disparities) AND (all:medical OR all:clinical OR all:healthcare OR all:patient)",
+    "(abs:fairness OR abs:\"demographic bias\" OR abs:\"subgroup disparities\") AND (all:medical OR all:clinical OR all:healthcare)",
+    "(all:fairness OR all:debiasing OR all:\"subgroup disparity\") AND (all:radiology OR all:dermatology OR all:ophthalmology OR all:MRI OR all:ECG OR all:EHR)",
+    "(ti:equity OR ti:equitable OR ti:unfairness OR abs:\"equalized odds\" OR abs:\"counterfactual fairness\") AND (all:medical OR all:clinical OR all:hospital OR all:patient)"
+  ]
 }

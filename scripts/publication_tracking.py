@@ -115,19 +115,46 @@ def confirmed_aliases(paper):
     return list(dict.fromkeys(result))
 
 
-def track(db, day, config, fetch=crossref_record, arxiv_fetch=None, search=None):
+def prioritize(due, maximum, decisions, catalog, recommended):
+    from scripts.screening_policy import current_human_decision
+    from scripts.publish_catalog import same_record
+
+    def rank(paper):
+        if current_human_decision(paper, decisions).get('decision') == 'approve':
+            return 0
+        if paper.get('published_doi') and not paper.get('formal_publications'):
+            return 1
+        if paper['id'] in recommended:
+            return 1
+        if (paper.get('arxiv_id') or paper.get('publication_kind') == 'preprint') and any(
+                same_record(paper, record) for record in catalog):
+            return 2
+        return 3
+
+    # Reserve a fifth of each sizable run for the oldest checks, even under high load.
+    def oldest(p):
+        info = p.get('publication_tracking', {})
+        return max(info.get('checked_on', ''), info.get('last_attempt', '')), p['id']
+    ordered = sorted(due, key=oldest)
+    reserve = maximum // 5
+    selected = sorted(ordered, key=rank)[:maximum-reserve]
+    chosen = {p['id'] for p in selected}
+    return selected + [p for p in ordered if p['id'] not in chosen][:reserve]
+
+
+def track(db, day, config, fetch=crossref_record, arxiv_fetch=None, search=None,
+          decisions=None, catalog=None):
     """Bounded durable checks; a failure never means no formal publication exists."""
     maximum=config.get('max_records_per_run',20);age=config.get('recheck_days',7)
     rows=[json.loads(row[0]) for row in db.execute('SELECT payload FROM papers')]
     cutoff=(date.fromisoformat(day)-timedelta(days=age)).isoformat()
     due=[p for p in rows if (p.get('doi') or p.get('arxiv_id')) and p.get('publication_tracking',{}).get('checked_on','')<=cutoff]
-    due.sort(key=lambda p: (not bool(p.get('published_doi') and not p.get('publication_tracking', {}).get('last_attempt')
-                                    and not p.get('formal_publications')),
-                           max(p.get('publication_tracking', {}).get('checked_on', ''),
-                               p.get('publication_tracking', {}).get('last_attempt', '')),
-                           not bool(p.get('arxiv_id')), p['id']))
-    due_count=len(due)
-    due=due[:maximum];fresh={};arxiv_error=None
+    due_count = len(due)
+    recommended = {pid for pid, payload in db.execute('SELECT paper_id,payload FROM analyses')
+                   if json.loads(payload).get('decision') == 'suggest_include'}
+    due = prioritize(due, maximum, decisions or {}, catalog or [], recommended)
+    fresh = {}
+    arxiv_error = None
     arxiv_ids=[p['arxiv_id'] for p in due if p.get('arxiv_id')]
     if arxiv_ids and arxiv_fetch:
         try:fresh={p['arxiv_id']:p for p in arxiv_fetch(arxiv_ids)}

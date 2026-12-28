@@ -505,6 +505,45 @@ def _fetch_arxiv(query: str, since: str, until: str, max_records: int, timeout: 
     return {"records": records, "complete": complete, "total": total, "query": final_query}
 
 
+def fetch_arxiv_updates(query, since, until, max_records=500, timeout=30):
+    """Walk a descending update feed until the lower bound, including old submissions."""
+    _date_bounds(since, until)
+    records, seen = [], set()
+    offset, total, previous = 0, None, None
+    complete = False
+    while offset < max_records:
+        size = min(_PAGE_SIZE, max_records - offset)
+        url = _url("https://export.arxiv.org/api/query", {
+            "search_query": query, "start": offset, "max_results": size,
+            "sortBy": "lastUpdatedDate", "sortOrder": "descending"})
+        try:
+            page, count = _parse_arxiv(_request(url, 'arxiv', timeout))
+        except SourceError:
+            if not offset:
+                raise
+            break
+        if total is not None and count != total:
+            break
+        total = count
+        if not page:
+            complete = offset == total
+            break
+        for paper in page:
+            stamp = paper['updated'][:10]
+            if (not re.fullmatch(r'\d{4}-\d{2}-\d{2}', stamp)
+                    or (previous and stamp > previous) or paper['arxiv_id'] in seen):
+                return dict(records=records, total=total, scanned=offset, complete=False)
+            previous = stamp
+            seen.add(paper['arxiv_id'])
+            offset += 1
+            if since <= stamp <= until:
+                records.append(paper)
+        if previous < since or offset >= total:
+            complete = offset <= total
+            break
+    return dict(records=records, total=total, scanned=offset, complete=complete)
+
+
 def _fetch_europepmc(query: str, since: str, until: str, max_records: int, timeout: int) -> dict[str, Any]:
     final_query = _bounded_query("europepmc", query, since, until)
     records: list[dict[str, Any]] = []

@@ -78,11 +78,16 @@ def _full_text_routes(paper):
         yield "pdf", f"https://arxiv.org/pdf/{identifier}"
     doi = paper.get("doi", "")
     version = paper.get("version", "")
+    server = 'biorxiv' if 'biorxiv' in paper.get('sources', []) or paper.get('source') == 'biorxiv' else 'medrxiv'
     if (re.fullmatch(r"10\.(?:1101|64898)/[A-Za-z0-9.]+", doi) and version.isdigit()
-            and ("medrxiv" in paper.get("sources", []) or paper.get("source") == "medrxiv")):
-        yield "medrxiv_html", f"https://www.medrxiv.org/content/{doi}v{version}.full"
-        yield "pdf", f"https://www.medrxiv.org/content/{doi}v{version}.full.pdf"
+            and (server in paper.get("sources", []) or paper.get("source") == server)):
+        yield "medrxiv_html", f"https://www.{server}.org/content/{doi}v{version}.full"
+        yield "pdf", f"https://www.{server}.org/content/{doi}v{version}.full.pdf"
     pdf = paper.get("full_text_pdf", "")
+    if paper.get("source") == "conference" and pdf.startswith("https://raw.githubusercontent.com/mlresearch/"):
+        from .open_access import allowed_pdf
+        if allowed_pdf(pdf):
+            yield "pdf", pdf
     target = urlsplit(pdf)
     if (target.scheme == "https" and target.netloc in {"openaccess.thecvf.com", "proceedings.mlr.press", "papers.miccai.org", "aclanthology.org",
                                                         "papers.neurips.cc", "proceedings.neurips.cc"}
@@ -94,14 +99,33 @@ def _full_text_routes(paper):
             yield "pdf", f"https://openreview.net/pdf?{forum.query}"
 
 
-def fetch_evidence(paper, timeout=30):
+def fetch_evidence(paper, timeout=30, *, extended=False):
     """Retrieve a primary article body via known open-access providers."""
+    from .open_access import local_pdf, locations, PublicRedirect, pdf_text, allowed_pdf
+    from itertools import chain
     abstract = normalize(paper.get("abstract", ""))
     result = {"text": abstract, "level": "abstract", "url": paper.get("url", ""), "warning": ""}
-    for kind, url in _full_text_routes(paper):
+    errors = []
+    seen = set()
+    local = local_pdf(paper) if extended else None
+    if local:
+        try:
+            with local.open('rb') as stream:
+                text = normalize(pdf_text(stream.read(20_000_001), paper['title'], timeout))
+            if len(text) >= 1500:
+                return dict(text=text, level='full_text', url=paper['url'], warning='', origin='local_pdf')
+        except (OSError, ValueError, subprocess.SubprocessError):
+            errors.append('local_pdf')
+    fallback = locations(paper, timeout, errors) if extended else ()
+    for kind, url in chain(_full_text_routes(paper), fallback):
+        if url in seen:
+            continue
+        seen.add(url)
         try:
             request = urllib.request.Request(url, headers={"User-Agent": "HealthcareLiteraturePipeline/0.1"})
-            with urllib.request.urlopen(request, timeout=timeout) as response:
+            opener = (urllib.request.build_opener(PublicRedirect).open
+                      if kind == 'pdf' and allowed_pdf(url) else urllib.request.urlopen)
+            with opener(request, timeout=timeout) as response:
                 limit = 20_000_000 if kind == "pdf" else 6_000_000
                 body = response.read(limit + 1)
             if len(body) > limit:
@@ -120,6 +144,8 @@ def fetch_evidence(paper, timeout=30):
                     if element.tail:
                         parts.append(element.tail)
                 text = " ".join(parts)
+            elif kind == 'pdf' and extended:
+                text = pdf_text(body, paper['title'], timeout)
             elif kind == "pdf":
                 if not body.startswith(b"%PDF-"):
                     raise ValueError("article PDF unavailable")
@@ -139,7 +165,16 @@ def fetch_evidence(paper, timeout=30):
                 raise ValueError("full text too short")
             return {"text": text, "level": "full_text", "url": url, "warning": ""}
         except (OSError, ValueError, subprocess.SubprocessError, ET.ParseError) as exc:
+            reason = type(exc).__name__
+            if isinstance(exc, urllib.error.HTTPError):
+                reason = 'http_' + str(exc.code)
+            elif isinstance(exc, ValueError):
+                reason = {'Invalid PDF': 'not_pdf', 'PDF title mismatch': 'title_mismatch',
+                          'Unverified PDF redirect': 'redirect', 'full text too short': 'too_short',
+                          'full article HTML unavailable': 'not_full_html'}.get(str(exc), reason)
+            errors.append(kind + '_' + reason)
             result["warning"] = f"Full-text access failed ({type(exc).__name__}); abstract retained."
+    result.update(errors=errors, routes=len(seen))
     return result
 
 

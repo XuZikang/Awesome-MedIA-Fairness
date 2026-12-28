@@ -179,7 +179,7 @@ def _record(raw: dict[str, Any], source: str, spec: dict[str, Any], index: int) 
     updated = _iso(_scalar(raw.get("updated") or raw.get("modified") or raw.get("last_updated")))
     doi = _doi(_scalar(raw.get("doi") or raw.get("DOI") or raw.get("doi_url") or raw.get("preprint_doi")))
     formal = raw.get("published_doi") or raw.get("rel_doi") or raw.get("related_doi") or raw.get("journal_doi")
-    if source == "medrxiv":
+    if source in {"medrxiv", "biorxiv"}:
         formal = formal or raw.get("published")
         updated = updated or published
     published_doi = _doi(_scalar(formal))
@@ -189,15 +189,15 @@ def _record(raw: dict[str, Any], source: str, spec: dict[str, Any], index: int) 
     if not url and full_text_pdf:
         url = full_text_pdf
     if not url and doi:
-        host = "www.medrxiv.org" if source == "medrxiv" else "doi.org"
-        url = f"https://{host}/content/{doi}" if source == "medrxiv" else f"https://doi.org/{doi}"
-    if source == "medrxiv" and doi and version and "/content/" in url and not re.search(r"v\d+$", url):
+        host = f"www.{source}.org" if source in {"medrxiv", "biorxiv"} else "doi.org"
+        url = f"https://{host}/content/{doi}" if source in {"medrxiv", "biorxiv"} else f"https://doi.org/{doi}"
+    if source in {"medrxiv", "biorxiv"} and doi and version and "/content/" in url and not re.search(r"v\d+$", url):
         url += f"v{version}"
     if not title or not url:
         raise DiscoveryError(f"{source} record {index} has no title or URL")
     source_id = str(_scalar(raw.get("id") or raw.get("paper_id") or raw.get("forum") or doi or hashlib.sha256(title.encode()).hexdigest()[:20]))
     event = str(_scalar(raw.get("conference") or raw.get("venue") or spec.get("conference") or spec.get("name") or "")).strip()
-    if source == "medrxiv":
+    if source in {"medrxiv", "biorxiv"}:
         publication_kind = "preprint"
         conference_status = ""
     else:
@@ -414,14 +414,17 @@ def _parse_conference(payload: bytes, fmt: str, spec: dict[str, Any]) -> list[di
 
 
 def fetch_medrxiv(since: str, until: str, config: dict[str, Any] | None = None) -> tuple[list[dict[str, Any]], bool, int]:
-    """Fetch date-bounded medRxiv records using the official details API.
+    """Fetch date-bounded medRxiv or bioRxiv records using the official details API.
 
     The API uses a cursor offset rather than a page token.  ``complete`` is
     false when ``max_records`` truncates a reported result set.
     """
     start, end = _bounds(since, until)
     cfg = dict(config or {})
-    base = str(cfg.get("base_url", "https://api.medrxiv.org/details/medrxiv")).rstrip("/")
+    source = cfg.get('server', 'medrxiv')
+    if source not in {'medrxiv', 'biorxiv'}:
+        raise ValueError('Unknown preprint server')
+    base = str(cfg.get("base_url", f"https://api.{source}.org/details/{source}")).rstrip("/")
     timeout = int(cfg.get("timeout", 30))
     maximum = int(cfg.get("max_records", 500))
     page_size = int(cfg.get("page_size", 100))
@@ -433,50 +436,45 @@ def fetch_medrxiv(since: str, until: str, config: dict[str, Any] | None = None) 
     if page_size <= 0:
         raise ValueError("page_size must be positive")
     records: list[dict[str, Any]] = []
-    total = 0
-    cursor = 0
-    exhausted = False
-    seen_cursors: set[int] = set()
+    expected = None
+    seen = set()
     while len(records) < maximum:
-        if cursor in seen_cursors:
-            raise DiscoveryError("medRxiv pagination repeated a cursor")
-        seen_cursors.add(cursor)
+        cursor = len(records)
         url = f"{base}/{start.isoformat()}/{end.isoformat()}/{cursor}/json"
-        data = _json(_request(url, timeout), "medrxiv")
-        batch = _items(data)
-        if not batch:
-            exhausted = True
-            break
-        messages = data.get("messages") if isinstance(data, dict) else None
-        if isinstance(messages, list):
-            for message in messages:
-                if isinstance(message, dict):
-                    for key in ("total", "total_count", "count"):
-                        value = _scalar(message.get(key, ""))
-                        if isinstance(value, (int, float)) or str(value).isdigit():
-                            total = max(total, int(value))
-        for index, raw in enumerate(batch):
-            record = _record(raw, "medrxiv", cfg, cursor + index)
-            records.append(record)
-            if len(records) >= maximum:
-                break
-        cursor += len(batch)
-        if total > 0:
-            # The API's ``total`` is authoritative; its page ``count`` may
-            # be smaller than the caller's configured page_size (currently
-            # the service commonly returns 30 rows per request).
-            if cursor >= total:
-                exhausted = True
-                break
-        elif len(batch) < page_size:
-            exhausted = True
-            break
-    if total == 0:
-        total = len(records)
-    complete = exhausted and (total <= len(records) or len(records) < maximum)
-    if total > 0 and len(records) >= total:
-        complete = True
-    return records, complete, total
+        try:
+            data = _json(_request(url, timeout), source)
+            if not isinstance(data, dict) or not isinstance(data.get('collection'), list):
+                raise DiscoveryError('Missing medRxiv collection')
+            batch = data['collection']
+            for message in data.get('messages', []):
+                if message.get('status', 'ok') != 'ok':
+                    raise DiscoveryError('medRxiv source error')
+                # count describes this page, never the complete interval.
+                value = message.get('total', message.get('total_count'))
+                if value is not None:
+                    if not str(value).isdigit() or (expected is not None and int(value) != expected):
+                        return records, False, expected or cursor
+                    expected = int(value)
+            if not batch:
+                return records, expected == cursor, expected or cursor
+            for index, raw in enumerate(batch):
+                if len(records) >= maximum:
+                    return records, False, expected or len(records)
+                record = _record(raw, source, cfg, cursor + index)
+                key = (record.get('doi') or record['url'], record.get('version'))
+                if key in seen:
+                    return records, False, expected or len(records)
+                seen.add(key)
+                records.append(record)
+        except (DiscoveryError, OSError, ValueError, KeyError, TypeError, AttributeError):
+            if not cursor:
+                raise
+            return records[:cursor], False, expected or cursor
+        if expected is not None and len(records) >= expected:
+            return records, len(records) == expected, expected
+        if expected is None and len(batch) < page_size:
+            return records, True, len(records)
+    return records, False, expected or len(records)
 
 
 def fetch_conference(since: str, until: str, config: dict[str, Any] | None = None) -> tuple[list[dict[str, Any]], bool, int]:

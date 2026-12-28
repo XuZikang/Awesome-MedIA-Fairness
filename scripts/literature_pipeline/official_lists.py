@@ -8,7 +8,7 @@ from urllib.parse import urljoin, urlsplit
 
 from scripts.literature_pipeline.sources import _request
 
-HOSTS = {'miccai': 'papers.miccai.org', 'acl_anthology': 'aclanthology.org', 'neurips': 'neurips.cc'}
+HOSTS = {'pmlr': 'proceedings.mlr.press', 'miccai': 'papers.miccai.org', 'acl_anthology': 'aclanthology.org', 'neurips': 'neurips.cc'}
 
 
 def plain(value):
@@ -26,6 +26,16 @@ def _list_entries(document, provider, year):
             pdf = re.search(r'href="(https://papers\.miccai\.org/[^"]+_paper\.pdf)"', links)
             authors = [plain(name) for name in re.findall(r'<a href="[^"]*/tags#[^"]+">(.*?)</a>', links)]
             yield dict(title=plain(title), path=url, full_text_pdf=pdf[1] if pdf else '', authors=authors)
+    elif provider == 'pmlr':
+        for block in document.split('<p class="title">')[1:]:
+            path = re.search(r'href="https://proceedings.mlr.press(/v\d+/[\w.-]+\.html)"', block)
+            if not path:
+                raise ValueError('PMLR paper link missing')
+            pdf = re.search(r'href="(https://raw\.githubusercontent\.com/mlresearch/[^"]+\.pdf)"', block)
+            authors = re.search(r'<span class="authors">(.*?)</span>', block, re.S)
+            yield dict(title=plain(block.split('</p>')[0]), path=path[1],
+                       authors=plain(authors[1]).split(', ') if authors else [],
+                       full_text_pdf=pdf[1] if pdf else '')
     elif provider == 'acl_anthology':
         # The volume includes the abstracts and links of its regular proceedings entries.
         article = re.compile(r'<strong><a class=align-middle href=(/\d{4}\.[\w-]+\.\d+/)>(.*?)</a></strong>', re.S)
@@ -36,7 +46,7 @@ def _list_entries(document, provider, year):
                 continue
             end = matches[index+1].start() if index+1 < len(matches) else len(document)
             tail = document[match.end():end]
-            abstract = re.search(r'<div class="card-body p-3 small">(.*?)</div>', tail, re.S)
+            abstract = re.search(r'<div class="card-body p-3 small(?: [^"]*)?">(.*?)</div>', tail, re.S)
             authors = re.findall(r'<a href=/people/[^>]+>(.*?)</a>', tail.split('abstract-collapse')[0], re.S)
             yield dict(title=plain(title), path=path, full_text_pdf=f'https://aclanthology.org{path[:-1]}.pdf',
                        authors=[plain(name) for name in authors],
@@ -59,6 +69,9 @@ def _details(document, provider):
             description = re.search(r'<meta name="description" content="Abstract ([^"]+)"', document)
             abstract_text = plain(description[1]) if description else ''
         return {'abstract': abstract_text, 'doi': unescape(doi[1]) if doi else ''}
+    if provider == 'pmlr':
+        match = re.search(r'<div id="abstract"[^>]*>(.*?)</div>', document, re.S)
+        return {'abstract': plain(match[1]) if match else ''}
     abstract = re.search(r'<div class="abstract-text-inner">\s*(.*?)</div>', document, re.S)
     return {'abstract': plain(abstract[1]) if abstract else ''}
 
@@ -87,6 +100,8 @@ def fetch_official_list(since, until, spec, matches, *, request=_request):
         if not entry['title'] or not matches(entry):
             continue
         paper_url = urljoin(url, entry['path'])
+        if provider == 'acl_anthology' and not entry.get('abstract'):
+            complete = False
         if not entry.get('abstract') and provider != 'acl_anthology':
             if detail_budget <= 0:
                 complete = False
@@ -109,3 +124,29 @@ def fetch_official_list(since, until, spec, matches, *, request=_request):
             record['published'] = year
         records.append(record)
     return records, complete, len(entries)
+
+
+def calendar_report(events, until, statuses):
+    """Never report a dormant edition as a completed conference scan."""
+    lines = ['# 会议检索覆盖 · ' + until.isoformat(), '']
+    active = {(s.get('conference'), s.get('edition')): s for s in statuses if s['source'] == 'conference'}
+    for event in events:
+        name = event['conference']
+        status = active.get((name, event['event_date']), {})
+        if not status.get('attempted'):
+            label = '未执行'
+        elif not status.get('complete'):
+            label = '未完成，需补查'
+        elif not status.get('total'):
+            label = '窗口外，未扫描'
+        else:
+            label = f"扫描 {status['total']} 条，匹配 {status['records']} 条"
+        lines.append(f"- [{name} {event['event_date'][:4]}]({event['url']}) · {label}")
+    year = until.year + (until.month >= 11)
+    targets = 'MICCAI MIDL ISBI IPMI CVPR ICCV ECCV NeurIPS ICML ICLR FAccT AIES CHIL MLHC AMIA ACL EMNLP NAACL FAIMI'.split()
+    configured = {e['conference'] for e in events if e['event_date'].startswith(str(year))}
+    missing = [name for name in targets if name not in configured]
+    if missing:
+        lines += ['', f'## {year} 年来源待核清单', '', '、'.join(missing), '',
+                  '逐项核对当年是否举办及官方论文集是否发布。未配置的来源不计入覆盖，研讨会仅作线索。']
+    return '\n'.join(lines)+'\n'

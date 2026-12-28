@@ -114,6 +114,7 @@ class PipelineTests(unittest.TestCase):
         import types
         mock_sources = types.ModuleType("scripts.literature_pipeline.sources")
         mock_sources.fetch_source = lambda *a, **k: {"records": [record()], "complete": False, "total": 1000}
+        mock_sources.fetch_arxiv_updates = lambda *a: dict(records=[], complete=False, total=1000, scanned=0)
         arguments = ["--sources", "arxiv", "--metadata-only", "--no-publication-tracking", "--db", str(self.root / "cli.sqlite3"),
                      "--state", str(self.root / "state.json"), "--output", str(self.root / "reports"), "--until", "2026-11-04"]
         with patch.dict("sys.modules", {"scripts.literature_pipeline.sources": mock_sources}):
@@ -131,6 +132,7 @@ class PipelineTests(unittest.TestCase):
             observed.append((since, until))
             return {"records": [], "complete": False, "total": 1000}
         mock_sources.fetch_source = fetch
+        mock_sources.fetch_arxiv_updates = lambda *a: dict(records=[], complete=False, total=1000, scanned=0)
         arguments = ["--sources", "arxiv", "--metadata-only", "--no-publication-tracking", "--db", str(self.root / "cli.sqlite3"),
                      "--state", str(self.root / "state.json"), "--output", str(self.root / "reports")]
         with patch.dict("sys.modules", {"scripts.literature_pipeline.sources": mock_sources}):

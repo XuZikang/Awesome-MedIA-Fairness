@@ -26,6 +26,7 @@ function card(p) {
   const details = el('details','summary'); details.open = true;
   const summary = el('summary',null,'Three-sentence summary'); details.append(summary, el('p',null,p.tldr_en.join(' '))); article.append(details);
   const links = el('div','paper-links'); links.append(link('Read paper ↗',p.links.Paper,'paper-link'));
+  if(p.links.Preprint) links.append(link('Preprint ↗',p.links.Preprint,'paper-link'));
   if(p.links.Code) links.append(link('Code ↗',p.links.Code,'code-link'));
   article.append(links); return article;
 }

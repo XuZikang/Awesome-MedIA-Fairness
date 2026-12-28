@@ -14,6 +14,9 @@ from scripts.screening_policy import paper_version, content_version
 
 
 def same_record(left, right):
+    previous = right.get('preprint_record')
+    if previous and same_record(left, previous):
+        return True
     return norm(left['title']) == norm(right['title']) or any(
         left.get(key) and right.get(key) and str(left[key]).lower() == str(right[key]).lower()
         for key in ('doi', 'arxiv_id', 'pmid'))
@@ -41,6 +44,10 @@ def sync_catalog(db, root, approval_file=None):
         if any(same_record(paper, existing) for existing in records): continue
         approval=approvals.get(paper['id'],{})
         if approval.get('decision')!='approve':continue
+        if paper.get('publication_tracking', {}).get('status') == 'needs_identity_review':
+            failures += 1
+            notes += ['## '+paper['title'], '', '人工已通过，版本身份存在冲突，待核实。', '']
+            continue
         venue=assess_venue(paper,venue_policy)
         if paper.get('conference_status') in {'accepted', 'accepted-main'}:
             failures += 1
@@ -71,7 +78,7 @@ def sync_catalog(db, root, approval_file=None):
             notes += ['## '+paper['title'],'','人工审核后模型或证据版本已更新，需核对后再收录。','']
             continue
         try:
-            evidence = fetch_evidence(paper)
+            evidence = fetch_evidence(paper, extended=True)
             if evidence['level'] != 'full_text' or not evidence['text'].strip():
                 failures += 1
                 notes += ['## '+paper['title'], '', '人工已通过，等待可获取的原文全文。', '']
@@ -105,7 +112,7 @@ def sync_catalog(db, root, approval_file=None):
             metadata['Stage'] = ['Evaluation' if annotation['method']=='Fairness Evaluation' else 'Not verified' if annotation['method']=='Stage pending' else annotation['method']]
             record = {key:paper[key] for key in ('title','doi','arxiv_id','pmid','authors','journal_title','journal_issns','conference','publication_kind','formal_publications','source') if paper.get(key)}
             record.update(year=publication_date[:4], publication_date=publication_date,
-                          venue='arXiv' if paper.get('arxiv_id') else (paper.get('journal_title') or paper.get('conference') or ('medRxiv' if paper.get('source')=='medrxiv' else 'Paper')), kind='survey' if final.get('article_type') in {'review','commentary'} else 'main',
+                          venue='arXiv' if paper.get('arxiv_id') else (paper.get('journal_title') or paper.get('conference') or {'medrxiv':'medRxiv', 'biorxiv':'bioRxiv'}.get(paper.get('source'), 'Paper')), kind='survey' if final.get('article_type') in {'review','commentary'} else 'main',
                           links=links, metadata=metadata, method=annotation['method'],
                           tldr_en=annotation['tldr_en'], verified=True,
                           sources=[{'url':evidence['url'], 'section':'Human-approved full-text review'}],
@@ -132,8 +139,12 @@ def sync_catalog(db, root, approval_file=None):
         report = root/'reports/catalog-screening.md'
         previous = report.read_text() if report.exists() else '# 主目录人工审核与收录证据\n\n仅将明确通过且证据版本匹配的文章加入 README。\n\n'
         new_notes = '\n'.join(notes).rstrip() + '\n'
-        if new_notes not in previous:
-            report.write_text(previous + new_notes)
+        header, *sections = previous.split('\n## ')
+        latest = {part.splitlines()[0]: part.strip() for part in sections}
+        for part in ('\n' + new_notes).split('\n## ')[1:]:
+            latest[part.splitlines()[0]] = part.strip()
+        report.write_text(header.rstrip() + '\n\n' +
+                          '\n\n'.join('## ' + part for part in latest.values()) + '\n')
     return {'added':added, 'failures':failures}
 
 
@@ -154,6 +165,19 @@ def apply_review(root, approval_file, state_file=None):
             from datetime import date
             day = json.loads(run_status.read_text()).get('date', date.today().isoformat()) if run_status.exists() else date.today().isoformat()
             write_review_packet(db, root / 'reports', day, root / 'README.md', archive=False)
+            from scripts.approved_queue import refresh
+            from scripts.review_workflow import read_decisions
+            from scripts.literature_pipeline.cli import write_atomic, stable_json
+            if state_file.resolve() == (root / 'data/literature-state.json').resolve():
+                queue = refresh(root, date.today().isoformat())
+                if run_status.exists():
+                    status = json.loads(run_status.read_text())
+                    packet = read_decisions(root / 'reports/review-latest.md')
+                    status['human_review'] = dict(
+                        pending=sum(v['decision'] == 'pending' for v in packet.values()),
+                        approved_waiting=len(queue), automatic_inclusion=False,
+                        catalog_total=len(json.loads((root / 'data/catalog.json').read_text())))
+                    write_atomic(run_status, stable_json(status))
             return result
         finally:
             db.close()

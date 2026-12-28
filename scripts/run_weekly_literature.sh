@@ -16,6 +16,20 @@ git fetch origin refs/heads/main:refs/remotes/origin/main
 test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
 PUBLICATION_TREE="$(mktemp -d "$REPO_ROOT/.local/publication.XXXXXX")"
 rmdir "$PUBLICATION_TREE"
+# Retry an already validated weekly commit before advancing another interval.
+if [[ -f .local/unpublished-weekly ]]; then
+  read -r previous < .local/unpublished-weekly
+  [[ "$previous" =~ ^[0-9a-f]{40}$ ]]
+  if ! git merge-base --is-ancestor "$previous" origin/main; then
+    git merge-base --is-ancestor origin/main "$previous" || {
+      echo "Unpublished weekly update diverged. Reconcile $previous before continuing." >&2
+      exit 1
+    }
+    git -c 'credential.helper=!gh auth git-credential' push origin "$previous":refs/heads/main
+    git merge --ff-only "$previous"
+  fi
+  rm -f .local/unpublished-weekly
+fi
 git worktree prune --expire now
 git worktree add --detach "$PUBLICATION_TREE" origin/main
 rm -f "$PUBLICATION_TREE/reports/run-status.json"
@@ -28,6 +42,12 @@ PIPELINE_STATUS=$?
 set -e
 # No stale marker can authorize publication after a fatal error.
 test -f "$PUBLICATION_TREE/reports/run-status.json"
+if [[ "$PIPELINE_STATUS" != 0 && "$PIPELINE_STATUS" != 2 ]]; then
+  exit "$PIPELINE_STATUS"
+fi
+export LITERATURE_PDF_DIR="${LITERATURE_PDF_DIR:-$REPO_ROOT/.local/pdfs}"
+python3 -m scripts.approved_queue --root "$PUBLICATION_TREE"
+python3 -m scripts.promotions --root "$PUBLICATION_TREE"
 python3 - "$PUBLICATION_TREE" <<'PY'
 import json,sys
 from pathlib import Path
@@ -37,16 +57,21 @@ errors=CatalogValidator(text).validate()+IssueFormValidator(text,(root/'.github/
 if errors:raise SystemExit('\n'.join(errors))
 status=json.loads((root/'reports/run-status.json').read_text())
 if not (root/'reports/review-latest.md').exists():raise SystemExit('Review packet missing')
+queue = json.loads((root/'data/approved-pending.json').read_text())
+if len(queue) != status['human_review']['approved_waiting']:
+    raise SystemExit('Approved count mismatch')
 PY
 git -C "$PUBLICATION_TREE" config user.name "Medical Fairness Literature Bot"
 git -C "$PUBLICATION_TREE" config user.email "medical-fairness-literature@users.noreply.github.com"
 test -z "$(git -C "$PUBLICATION_TREE" diff -- README.md data/catalog.json assets/badges)"
-git -C "$PUBLICATION_TREE" add data/literature-state.json reports
+git -C "$PUBLICATION_TREE" add data/literature-state.json data/approved-pending.json reports
 if ! git -C "$PUBLICATION_TREE" diff --cached --quiet; then
   git -C "$PUBLICATION_TREE" diff --cached --check
   git -C "$PUBLICATION_TREE" commit -m "docs: update literature candidates for human review"
 fi
+git -C "$PUBLICATION_TREE" rev-parse HEAD > .local/unpublished-weekly
 git -C "$PUBLICATION_TREE" -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main
+rm -f .local/unpublished-weekly
 # Remove only this clean, successfully published transient worktree.
 git worktree remove "$PUBLICATION_TREE"
 exit "$PIPELINE_STATUS"

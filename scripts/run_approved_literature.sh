@@ -9,10 +9,12 @@ APPROVAL_FILE="$(cd -- "$(dirname -- "$1")" && pwd)/$(basename -- "$1")"
 REPO_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_ROOT"
 mkdir -p .local
+export LITERATURE_PDF_DIR="${LITERATURE_PDF_DIR:-$REPO_ROOT/.local/pdfs}"
 exec 9>.local/weekly.lock
 flock -n 9 || { echo "Another literature update is running" >&2; exit 1; }
 test -z "$(git status --porcelain --untracked-files=no)"
 git fetch origin refs/heads/main:refs/remotes/origin/main
+git merge --ff-only origin/main
 test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
 PUBLICATION_TREE="$(mktemp -d "$REPO_ROOT/.local/editorial.XXXXXX")"
 rmdir "$PUBLICATION_TREE"
@@ -32,7 +34,8 @@ fi
 (
   cd "$PUBLICATION_TREE"
   python3 scripts/validate_catalog.py
-  git add README.md assets/badges data/catalog.json data/curation-decisions.json reports
+  python3 -m unittest discover -s tests -q
+  git add data/approved-pending.json README.md assets/badges data/catalog.json data/curation-decisions.json reports
   git diff --cached --check
   if ! git diff --cached --quiet; then
     git -c user.name="Medical Fairness Literature Bot" \

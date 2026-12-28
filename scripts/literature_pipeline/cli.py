@@ -134,6 +134,18 @@ def ingest(db, incoming, day, seeded=False):
     old = json.loads(row[0]) if row else {}
     if old:
         merged = dict(old)
+        if (paper.get('arxiv_id') and paper['arxiv_id'] == old.get('arxiv_id')
+                and str(paper.get('version', '')).isdigit()
+                and int(paper['version']) > int(old.get('version') or 0)
+                and not old.get('seeded') and old.get('source') == 'arxiv'):
+            merged['title'] = paper['title']
+            if paper.get('authors'):
+                merged['authors'] = paper['authors']
+        if (paper.get('source') in {'medrxiv', 'biorxiv'} and old.get('source') == paper['source']
+                and paper.get('doi') and paper['doi'] == old.get('doi')
+                and str(paper.get('version', '')).isdigit()
+                and int(paper['version']) > int(old.get('version') or 0) and not old.get('seeded')):
+            merged.update(title=paper['title'], url=paper['url'])
         if old.get("discovery_lanes") or paper.get("discovery_lanes"):
             merged["discovery_lanes"] = sorted(set(old.get("discovery_lanes",[])) | set(paper.get("discovery_lanes",[])))
         for field, value in paper.items():
@@ -144,7 +156,7 @@ def ingest(db, incoming, day, seeded=False):
                         "published", "published-main"} and paper.get("conference_status") in {"accepted", "accepted-main"}:
                     continue
                 merged[field] = value
-        priority = {"arxiv": 3, "medrxiv": 3, "europepmc": 2, "pubmed": 1, "conference": 1}
+        priority = {"arxiv": 3, "medrxiv": 3, "biorxiv": 3, "europepmc": 2, "pubmed": 1, "conference": 1}
         owner = old.get("abstract_source", "")
         source = incoming.get("source", "")
         newer = str(incoming.get("updated", "")) >= old.get("abstract_updated", "")
@@ -406,7 +418,7 @@ def main(argv=None):
     parser.add_argument("--approval-file", type=Path, help="Markdown review packet with explicit human approvals and matching evidence versions")
     parser.add_argument("--since", type=date.fromisoformat)
     parser.add_argument("--until", type=date.fromisoformat, default=datetime.now(timezone.utc).date()-timedelta(days=1))
-    parser.add_argument("--sources", nargs="+", choices=["arxiv", "europepmc", "pubmed", "medrxiv", "conference"])
+    parser.add_argument("--sources", nargs="+", choices=["arxiv", "europepmc", "pubmed", "medrxiv", "biorxiv", "conference"])
     parser.add_argument("--max-records", type=int)
     parser.add_argument("--review-limit", type=int)
     parser.add_argument("--no-full-text", action="store_true", help=argparse.SUPPRESS)
@@ -461,9 +473,13 @@ def main(argv=None):
             if recall_config:
                 for source,queries in recall_queries(recall_config).items():
                     source_queries.setdefault(source,[]).extend((q,'recall') for q in queries)
+            if config.get('arxiv_updates') and 'arxiv' in source_queries:
+                arxiv = source_queries.get('arxiv', [])
+                arxiv.extend((q, 'revision') for q in config['arxiv_updates'])
             discovery = config.get('discovery', {})
-            if discovery.get('medrxiv'):
-                source_queries['medrxiv'] = [(json.dumps(discovery['medrxiv'], sort_keys=True), 'medrxiv')]
+            for server in ('medrxiv', 'biorxiv'):
+                if discovery.get(server):
+                    source_queries[server] = [(json.dumps(discovery[server], sort_keys=True), server)]
             if discovery.get('conference'):
                 settings = discovery['conference']
                 source_queries['conference'] = [
@@ -473,12 +489,17 @@ def main(argv=None):
                 if args.sources and source not in args.sources:
                     continue
                 source_unavailable=False
+                previous_lane = None
                 for query,lane in queries:
-                    query_id = hashlib.sha256(query.encode()).hexdigest()[:12]
+                    if lane == 'revision' and previous_lane != lane:
+                        source_unavailable = False
+                    previous_lane = lane
+                    identity = 'lastUpdatedDate:' + query if lane == 'revision' else query
+                    query_id = hashlib.sha256(identity.encode()).hexdigest()[:12]
                     checkpoint_key = source + ":" + query_id
                     previous = db.execute("SELECT value FROM checkpoints WHERE key=?", (checkpoint_key,)).fetchone()
                     initial_days = config["initial_days"]
-                    if source in {'medrxiv', 'conference'}:
+                    if source in {'medrxiv', 'biorxiv', 'conference'}:
                         initial_days = json.loads(query).get('initial_days', initial_days)
                     since = args.since or (date.fromisoformat(previous[0]) - timedelta(days=config["overlap_days"]) if previous and previous[0] <= day else args.until - timedelta(days=initial_days))
                     pending_key = "pending-start:" + checkpoint_key
@@ -500,15 +521,19 @@ def main(argv=None):
                             statuses.append(status)
                             continue
                         status['attempted']=True
-                        if source in {'medrxiv', 'conference'}:
+                        if source in {'medrxiv', 'biorxiv', 'conference'}:
                             settings = json.loads(query)
-                            if source == 'medrxiv':
+                            if source in {'medrxiv', 'biorxiv'}:
                                 from scripts.literature_pipeline.discovery import fetch_medrxiv
+                                settings["server"] = source
                                 items, complete, total = fetch_medrxiv(since.isoformat(), day, settings)
+                                status['scanned'] = len(items)
                                 items = [paper for paper in items if supplement_matches(paper, recall_config or {})]
                             else:
                                 from scripts.literature_pipeline.official_lists import fetch_official_list
                                 event = settings['events'][0]
+                                status['conference'] = event.get('conference', '')
+                                status['edition'] = event.get('event_date', '')
                                 def matches(paper):
                                     return supplement_matches(paper, recall_config or {},
                                                               medical_venue=event.get('medical', False))
@@ -520,6 +545,10 @@ def main(argv=None):
                                     items = [paper for paper in items if matches(paper)
                                              and paper.get('conference_status') in {'accepted-main', 'published-main'}]
                             result = {"records": items, "complete": complete, "total": total}
+                        elif lane == 'revision':
+                            from scripts.literature_pipeline.sources import fetch_arxiv_updates
+                            result = fetch_arxiv_updates(query, since.isoformat(), day, maximum)
+                            status['scanned'] = result['scanned']
                         else:
                             result = fetch_source(source, query, since.isoformat(), day, max_records=maximum, email=os.environ.get("NCBI_EMAIL", ""))
                         for record in result["records"]:
@@ -538,22 +567,22 @@ def main(argv=None):
                         source_unavailable=source != 'conference' and source_transport_unavailable(exc)
                     statuses.append(status)
                     print(f"  {status.get('records', 0)} records; complete={status['complete']}" + (f"; {status['error']}" if status.get("error") else ""), flush=True)
+        ledger_file=args.catalog.parent/'data/curation-decisions.json'
+        decisions=json.loads(ledger_file.read_text()) if ledger_file.exists() else {}
+        catalog_data=args.catalog.parent/'data/catalog.json'
+        records=json.loads(catalog_data.read_text()) if catalog_data.exists() else []
         tracking_status={'checked':0,'failures':0,'formal_links':0,'identity_conflicts':0,'pending_checks':0}
         tracking_config=config.get('publication_tracking',{})
         if tracking_config.get('enabled') and not args.fixture and not args.no_publication_tracking:
             from scripts.publication_tracking import track,crossref_candidates
             from scripts.literature_pipeline.sources import fetch_arxiv_identities
-            tracking_status=track(db,day,tracking_config,arxiv_fetch=lambda ids:fetch_arxiv_identities(ids,tracking_config.get('timeout_seconds',25)),search=crossref_candidates if tracking_config.get('title_search',True) else None)
+            tracking_status=track(db,day,tracking_config,decisions=decisions,catalog=records,arxiv_fetch=lambda ids:fetch_arxiv_identities(ids,tracking_config.get('timeout_seconds',25)),search=crossref_candidates if tracking_config.get('title_search',True) else None)
         from scripts.venue_policy import load_policy,assess_venue
         venue_policy=load_policy()
         for pid,payload in db.execute('SELECT id,payload FROM papers').fetchall():
             paper=json.loads(payload);paper['venue_assessment']=assess_venue(paper,venue_policy)
             db.execute('UPDATE papers SET payload=? WHERE id=?',(stable_json(paper),pid))
         db.commit()
-        ledger_file=args.catalog.parent/'data/curation-decisions.json'
-        decisions=json.loads(ledger_file.read_text()) if ledger_file.exists() else {}
-        catalog_data=args.catalog.parent/'data/catalog.json'
-        records=json.loads(catalog_data.read_text()) if catalog_data.exists() else []
         review_status = {"mode": "metadata_only", "reviewed": 0, "failures": 0} if args.metadata_only else review_pending(db, day, limit, False, decisions, records)
         export_state(db, args.state)
         candidates, changed = render(db, args.output, day, statuses, review_status, decisions, records)
@@ -565,6 +594,10 @@ def main(argv=None):
             from scripts.recall import report as recall_report
             recall_report(args.output,recall_result)
         enrich_run_status(db,args.output,decisions,records,tracking_status,recall_result)
+        events = config.get('discovery', {}).get('conference', {}).get('events', [])
+        if events and not args.fixture:
+            from scripts.literature_pipeline.official_lists import calendar_report
+            write_atomic(args.output/'conference-coverage.md', calendar_report(events, args.until, statuses))
         print(f"Literature run: {candidates} candidates; {changed} changed/reviewed today; mode={review_status['mode']}.")
         print(f"Reports: {args.output.resolve()}")
         return 2 if any(not status["complete"] for status in statuses) or review_status["failures"] or tracking_status['failures'] else 0

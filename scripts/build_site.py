@@ -14,7 +14,7 @@ def project(records):
         item = {key: paper[key] for key in FIELDS if key in paper}
         item['metadata'] = {key: paper['metadata'][key] for key in ('Domain', 'Focus', 'Stage', 'Attributes')}
         item['links'] = {key: value for key, value in paper['links'].items()
-                         if key in ('Paper', 'Code') and isinstance(value, str) and value.startswith('https://')}
+                         if key in ('Paper', 'Preprint', 'Code') and isinstance(value, str) and value.startswith('https://')}
         result.append(item)
     return result
 
