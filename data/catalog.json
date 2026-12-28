@@ -10888,5 +10888,726 @@
       "note": "",
       "overrides_machine_screening": false
     }
+  },
+  {
+    "title": "MedBiasBench: Medical Question Benchmark for LLM Bias Estimation",
+    "arxiv_id": "2612.32087",
+    "authors": [
+      "Maria-Ruxandra Gontescu",
+      "Alexandra-Valentina Anghel",
+      "Florinel-Alin Croitoru",
+      "Gabriel Preda",
+      "Andreea Iuliana Ionescu",
+      "Radu Tudor Ionescu",
+      "Mubarak Shah"
+    ],
+    "publication_kind": "preprint",
+    "source": "arxiv",
+    "year": "2026",
+    "publication_date": "2026-12-19",
+    "venue": "arXiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.32087",
+      "Code": "https://github.com/raduionescu/MedBiasBench"
+    },
+    "metadata": {
+      "Domain": [
+        "Clinical NLP and foundation models"
+      ],
+      "Focus": [
+        "Benchmark",
+        "Dataset",
+        "Evaluation",
+        "Bias mechanisms"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Age",
+        "Disability",
+        "Race and ethnicity",
+        "Sex and gender",
+        "Other"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Code"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "MedBiasBench targets automated response-level estimation of demographic and social bias in large language models answering clinical prompts, where existing evaluations are model-specific or single-axis.",
+      "The study introduces 261 expert-written clinical prompts across six bias categories, labels 5,220 responses from four LLMs as biased, unbiased, or inconclusive, and benchmarks six detector families under leave-one-LLM-out validation.",
+      "The stacking meta-classifier achieved the best average macro-F1 of 0.7411 and was applied to GPT-5 and Gemini 2.5 Flash to produce exploratory, unvalidated bias profiles without new manual annotation."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2612.32087v1",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "verified",
+      "url": "https://github.com/raduionescu/MedBiasBench",
+      "evidence": "Article availability statement"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "1dec986775ddd4d84dd7e611bd6eb811ba13f70b04ad6195d06ef983d6644bd1",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity",
+    "arxiv_id": "2612.34436",
+    "authors": [
+      "Mahfuz Rahman",
+      "Devindi Madubhashini Dissanayake Adikaramge",
+      "Vajisha Wanniarachchi",
+      "Joanna Hikaka",
+      "Ngaire Kerse",
+      "Jim Warren"
+    ],
+    "publication_kind": "preprint",
+    "source": "arxiv",
+    "year": "2026",
+    "publication_date": "2026-12-21",
+    "venue": "arXiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.34436"
+    },
+    "metadata": {
+      "Domain": [
+        "Clinical NLP and foundation models"
+      ],
+      "Focus": [
+        "Evaluation"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Race and ethnicity"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "This study addresses automated clinical summary generation from structured interRAI aged-care assessments, where complex scores can be difficult for non-specialists and large language models to interpret.",
+      "Using a large language model, the authors generated 560 summaries across Home Care and Long-Term Care Facility settings, three data preparation approaches, and two audiences, then evaluated quality, safety, and ethnic equity with automated metrics and expert review.",
+      "Codebook-based enrichment improved mean quality scores by about 9% and reduced major hallucinations by 35–39%, while retrieval-augmented generation gave no consistent added benefit and no systematic ethnic bias was detected between Māori and European patients."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2612.34436v1",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "64b6564782da3c7efd039f289077d54a8331ae343373de28e74a3e9b7319e959",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Classification of Parkinson's Disease Status From Sustained-Vowel Acoustic Features: A Participant-Level Machine Learning Benchmark",
+    "doi": "10.64898/2026.07.22.26358742",
+    "authors": [
+      "Howlader, D.",
+      "AHMED, T.",
+      "Rahman, M. M.",
+      "Rahaman, M. A.",
+      "Islam, M. M."
+    ],
+    "publication_kind": "preprint",
+    "source": "medrxiv",
+    "year": "2026",
+    "publication_date": "2026-11-30",
+    "venue": "medRxiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358742v2"
+    },
+    "metadata": {
+      "Domain": [
+        "Physiological signals"
+      ],
+      "Focus": [
+        "Evaluation",
+        "Bias mechanisms",
+        "Benchmark"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "Voice-based Parkinson's disease classification studies often evaluate recordings rather than people, which leaks the same participant across train and test splits and inflates reported performance.",
+      "The authors built a participant-disjoint benchmark on the public PD Speech Features sustained-vowel dataset (756 recordings from 252 participants, 752 acoustic features), comparing five classifiers with bootstrap and exact confidence intervals, paired bootstrap comparisons, sex-stratified and sex-adjusted analyses, and cross-fold SHAP attribution stability checks.",
+      "On the 51-participant holdout, models reached high sensitivity (84.2-97.4%) but low specificity (15.4-61.5%) and most model differences lay within sampling uncertainty, while sex was a plausible unresolved confounder, so the internal benchmark results do not support early detection, screening, or clinical use."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358742v2.full.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": "10.64898/2026.07.22.26358742"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "3ede412a93499fe26b01e09fe844badb40b224177b291e57a2850acf2c2608bf",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "CLARA-CF: Clinically Localised, Attention-Guided, and Representation Anchored Counterfactuals for Medical Imaging",
+    "arxiv_id": "2612.08418",
+    "authors": [
+      "Eduardo Silvestre",
+      "Catarina Barata",
+      "Marcos Escudero-Viñolo"
+    ],
+    "publication_kind": "preprint",
+    "source": "arxiv",
+    "year": "2026",
+    "publication_date": "2026-12-04",
+    "venue": "arXiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.08418"
+    },
+    "metadata": {
+      "Domain": [
+        "X-ray",
+        "Dermoscopy"
+      ],
+      "Focus": [
+        "Evaluation",
+        "Bias mechanisms"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Sex and gender",
+        "Age"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "The task is to generate clinically aligned visual counterfactuals for medical imaging models so that prediction changes reflect the requested pathology or attribute rather than unrelated evidence.",
+      "The authors introduce CLARA-CF, which combines patch-level multiple-instance prediction, spatial guidance of the target gradient, and anchoring to a real target-class example in the frozen encoder representation, and they evaluate it on chest radiography with CheXpert and Rad-DINO and on dermoscopy with ISIC2019 and PanDerm.",
+      "The reported experiments show that patch-level evidence improved spatial correspondence with annotated pathology or lesion regions, spatial guidance further concentrated changes, and anchoring improved target attainment, while paired demographic and artifact interventions exposed subgroup sensitivities that may not be apparent from subgroup metrics alone."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2612.08418v1",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "62cbe35b35a8afc890994901a56f5e15b3e785eb80517444d22bb5f172498a84",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
+    "arxiv_id": "2612.16769",
+    "authors": [
+      "Ariel Guerra-Adames",
+      "Marta Avalos",
+      "Océane Doremus",
+      "Cedric Gil-Jardine",
+      "Emmanuel Lagarde",
+      "Jean-Michel Loubès"
+    ],
+    "publication_kind": "preprint",
+    "source": "arxiv",
+    "year": "2026",
+    "publication_date": "2026-12-10",
+    "venue": "arXiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.16769",
+      "Code": "https://github.com/Arielogg/AgeCounterfactual-EX"
+    },
+    "metadata": {
+      "Domain": [
+        "Clinical NLP and foundation models"
+      ],
+      "Focus": [
+        "Evaluation",
+        "Bias mechanisms"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Age"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Code"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "This study audits condition-specific reliance on age in emergency department triage by testing whether a fine-tuned acuity model changes its urgency prediction when only apparent age and age-correlated fields are shifted.",
+      "It adapts a paired-comparison counterfactual design that generates older counterparts with a Transformer-VAE, masks unrecorded vitals, and deterministically assembles notes so that only age-shifted fields differ.",
+      "The audit finds less urgent predictions for older counterparts in suicidal ideation/self-harm and psychosis/agitation with no net directional effect in AMI and stroke/TIA, although all four groups lose some highest-urgency ESI-1 assignments."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2612.16769v1",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "verified",
+      "url": "https://github.com/Arielogg/AgeCounterfactual-EX",
+      "evidence": "Repository paper citation"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "d2e37101ad5db2a3f65b88ba424c26438da21164b2cbcc80260663a5558c0a72",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning",
+    "arxiv_id": "2612.29898",
+    "authors": [
+      "Zijian Gu",
+      "Yuxi Liu",
+      "Zhenhao Zhang",
+      "Peng Wang",
+      "Qianhong Zhao",
+      "Song Wang",
+      "Jiang Bian"
+    ],
+    "publication_kind": "preprint",
+    "source": "arxiv",
+    "year": "2026",
+    "publication_date": "2026-12-18",
+    "venue": "arXiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.29898"
+    },
+    "metadata": {
+      "Domain": [
+        "Scanning laser ophthalmoscopy",
+        "X-ray"
+      ],
+      "Focus": [
+        "Mitigation",
+        "Evaluation",
+        "Bias mechanisms"
+      ],
+      "Stage": [
+        "In-processing"
+      ],
+      "Attributes": [
+        "Race and ethnicity"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "In-processing",
+    "tldr_en": [
+      "Medical vision-language model fine-tuning on demographically imbalanced clinical data can amplify accuracy disparities across patient subgroups.",
+      "Fair-LoRA freezes the backbone and trains low-rank adapters with group reweighting, a differentiable subgroup-gap regularizer, or a hybrid objective for glaucoma and cardiomegaly detection.",
+      "Reported experiments show fairness-aware variants reduce subgroup accuracy gaps while updating less than 0.5% of parameters, although the best variant is dataset-dependent and the authors note limited generalization across two datasets and one base model."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2612.29898v1",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "2198ca97ab918ec1fa843ffacfa81f91a29b484c2c24293ef5386e0493daecab",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Concordance Between Self-Reported and Electronic Health Record-Documented Smoking History for Lung Cancer Screening Eligibility",
+    "doi": "10.64898/2026.12.15.26370578",
+    "authors": [
+      "Satish, K.",
+      "Rammaha, T.",
+      "Salyer, P.",
+      "Hashmi, A.",
+      "Jung, C.",
+      "Lateef, A.",
+      "Aton, A.",
+      "Smock, N.",
+      "Hoemann, B. L.",
+      "Silver, M. I.",
+      "Chen, L.-S.",
+      "Ramsey, A. T."
+    ],
+    "publication_kind": "preprint",
+    "source": "medrxiv",
+    "year": "2026",
+    "publication_date": "2026-12-17",
+    "venue": "medRxiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370578v1"
+    },
+    "metadata": {
+      "Domain": [
+        "EHR and clinical prediction"
+      ],
+      "Focus": [
+        "Evaluation",
+        "Bias mechanisms"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Race and ethnicity",
+        "Age",
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "This study examines whether self-reported and electronic health record-documented smoking pack-years agree for determining lung cancer screening eligibility.",
+      "It is a cross-sectional concordance analysis of 753 adults aged 50 to 80 screened in a primary care pragmatic clinical trial, using Spearman correlation, Bland-Altman analysis, Cohen's kappa, McNemar's test, and race-stratified logistic regression.",
+      "Agreement was moderate and 27.2% of participants were reclassified across the 20 pack-year threshold, with Black participants having higher adjusted odds of discordant eligibility than White participants."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370578v1.full.pdf",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": "10.64898/2026.12.15.26370578"
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "b3a487311e4379fb97f23e2e3e0233ebef46f4ed466a6bee44c3e9ce93c07aae",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Fairness of Deep Learning Models Across Breast Density Groups in Mammography",
+    "arxiv_id": "2612.26175",
+    "authors": [
+      "Yalda Zafari",
+      "Shahd Soliman",
+      "Essam A. Rashed",
+      "Ahmed Bani-Mustafa",
+      "Mohamed Mabrok"
+    ],
+    "publication_kind": "preprint",
+    "source": "arxiv",
+    "year": "2026",
+    "publication_date": "2026-12-16",
+    "venue": "arXiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.26175"
+    },
+    "metadata": {
+      "Domain": [
+        "Mammography"
+      ],
+      "Focus": [
+        "Evaluation",
+        "Benchmark"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Other"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "This study evaluates whether deep learning mammography classifiers perform equitably across BI-RADS breast density categories.",
+      "Five backbone architectures were benchmarked in a shared four-view fusion framework on CBIS-DDSM and TOMPEI-CMMD using overall classification metrics and max-min subgroup disparity.",
+      "Across all backbones and both datasets, performance declined consistently with increasing breast density, with the largest degradation in extremely dense tissue and DenseNet121 showing the narrowest density-related disparity in specificity."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2612.26175v1",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "b4299b1c312ddfe4d7ee62bc1d2833eb925cf16a70a70ca5c18da7e109f5f1ec",
+      "note": "",
+      "overrides_machine_screening": false
+    }
+  },
+  {
+    "title": "Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models",
+    "arxiv_id": "2612.41059",
+    "authors": [
+      "Ritvij Sharma"
+    ],
+    "publication_kind": "preprint",
+    "source": "arxiv",
+    "year": "2026",
+    "publication_date": "2026-12-24",
+    "venue": "arXiv",
+    "kind": "main",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.41059"
+    },
+    "metadata": {
+      "Domain": [
+        "Fundus photography",
+        "X-ray"
+      ],
+      "Focus": [
+        "Bias mechanisms",
+        "Evaluation",
+        "Theory and measurement"
+      ],
+      "Stage": [
+        "Evaluation"
+      ],
+      "Attributes": [
+        "Age",
+        "Sex and gender"
+      ],
+      "Evidence": [
+        "Primary full text"
+      ],
+      "Assets": [
+        "Paper only"
+      ]
+    },
+    "method": "Fairness Evaluation",
+    "tldr_en": [
+      "Erasure of age and sex from medical vision foundation model features can lower disease AUC, but this cost is usually read as a fairness-accuracy trade-off without distinguishing demographic shortcuts from disease-age biology.",
+      "The paper introduces a matched erasure test that pairs same-sex patients of similar age, compares erasure cost with a shuffled-demographic null, and applies it to frozen retinal and chest radiograph foundation models with known-answer checks.",
+      "Across six foundation models and 12 settings, erasure costs up to 0.09 AUC disappear after age and sex matching within the test’s 0.005 AUC resolution, indicating the measured costs are consistent with demographic shortcuts."
+    ],
+    "verified": true,
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/2612.41059v1",
+        "section": "Human-approved full-text review"
+      }
+    ],
+    "code_verification": {
+      "status": "not_verified"
+    },
+    "venue_assessment": {
+      "status": "preprint",
+      "reason_zh": "预印本不继承 CAS/CCF 等级，仅作为人工审核候选；未提供正式版本关联。",
+      "evidence": [
+        {
+          "source": "paper",
+          "kind": "preprint",
+          "doi": ""
+        }
+      ],
+      "eligible_for_human_review": true,
+      "automatic_inclusion": false,
+      "formal_assessments": []
+    },
+    "human_review": {
+      "decision": "approve",
+      "review_fingerprint": "fcaa5f46c996efb2a4984a34cfdefad5f1e93d561f1020af6713f88bca33f63d",
+      "note": "",
+      "overrides_machine_screening": false
+    }
   }
 ]

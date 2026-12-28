@@ -10,10 +10,10 @@
   "changed_today": 302,
   "date": "2026-12-26",
   "human_review": {
-    "approved_waiting": 8,
+    "approved_waiting": 23,
     "automatic_inclusion": false,
-    "catalog_total": 173,
-    "pending": 34
+    "catalog_total": 182,
+    "pending": 10
   },
   "publication_tracking": {
     "checked": 20,

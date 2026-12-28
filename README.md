@@ -4,7 +4,7 @@ A collection of research on **medical algorithm fairness**, covering medical ima
 
 [![Catalog validation](https://github.com/XuZikang/Awesome-MedIA-Fairness/actions/workflows/validate-catalog.yml/badge.svg)](https://github.com/XuZikang/Awesome-MedIA-Fairness/actions/workflows/validate-catalog.yml) [![Link health](https://github.com/XuZikang/Awesome-MedIA-Fairness/actions/workflows/check-links.yml/badge.svg)](https://github.com/XuZikang/Awesome-MedIA-Fairness/actions/workflows/check-links.yml)
 
-**173 papers** · Evaluation & mitigation · Human-reviewed additions
+**182 papers** · Evaluation & mitigation · Human-reviewed additions
 
 **[Explore the searchable research library →](https://xuzikang.github.io/Awesome-MedIA-Fairness/)** — filter by year, methodology, modality, research focus and protected attribute.
 
@@ -52,9 +52,9 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 
 | Methodology | Papers | Latest records |
 |---|---:|---|
-| [Fairness Evaluation](#fairness-evaluation) | 111 | 2026-12-02 |
+| [Fairness Evaluation](#fairness-evaluation) | 119 | 2026-12-24 |
 | [Pre-processing](#unfairness-mitigation-pre-processing) | 20 | 2026-11-11 |
-| [In-processing](#unfairness-mitigation-in-processing) | 35 | 2026-12-03 |
+| [In-processing](#unfairness-mitigation-in-processing) | 36 | 2026-12-18 |
 | [Post-processing](#unfairness-mitigation-post-processing) | 7 | 2026-11-17 |
 
 ### Fairness Evaluation
@@ -62,6 +62,76 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 #### 2026
 
 ##### 2026-12
+
+- (*arXiv'26*) **Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models**
+
+  ![Fundus photography](assets/badges/domain-fundus-photography.svg) ![X-ray](assets/badges/domain-x-ray.svg) · ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Theory and measurement](assets/badges/focus-theory-and-measurement.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://arxiv.org/abs/2612.41059)
+
+  **TLDR:** Erasure of age and sex from medical vision foundation model features can lower disease AUC, but this cost is usually read as a fairness-accuracy trade-off without distinguishing demographic shortcuts from disease-age biology. The paper introduces a matched erasure test that pairs same-sex patients of similar age, compares erasure cost with a shuffled-demographic null, and applies it to frozen retinal and chest radiograph foundation models with known-answer checks. Across six foundation models and 12 settings, erasure costs up to 0.09 AUC disappear after age and sex matching within the test’s 0.005 AUC resolution, indicating the measured costs are consistent with demographic shortcuts.
+
+  **Date:** 2026-12-24
+
+- (*arXiv'26*) **Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity**
+
+  ![Clinical NLP and foundation models](assets/badges/domain-clinical-nlp-and-foundation-models.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg)
+
+  [Paper](https://arxiv.org/abs/2612.34436)
+
+  **TLDR:** This study addresses automated clinical summary generation from structured interRAI aged-care assessments, where complex scores can be difficult for non-specialists and large language models to interpret. Using a large language model, the authors generated 560 summaries across Home Care and Long-Term Care Facility settings, three data preparation approaches, and two audiences, then evaluated quality, safety, and ethnic equity with automated metrics and expert review. Codebook-based enrichment improved mean quality scores by about 9% and reduced major hallucinations by 35–39%, while retrieval-augmented generation gave no consistent added benefit and no systematic ethnic bias was detected between Māori and European patients.
+
+  **Date:** 2026-12-21
+
+- (*arXiv'26*) **MedBiasBench: Medical Question Benchmark for LLM Bias Estimation**
+
+  ![Clinical NLP and foundation models](assets/badges/domain-clinical-nlp-and-foundation-models.svg) · ![Benchmark](assets/badges/focus-benchmark.svg) ![Dataset](assets/badges/focus-dataset.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Age](assets/badges/attributes-age.svg) ![Disability](assets/badges/attributes-disability.svg) ![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Other](assets/badges/attributes-other.svg)
+
+  [Paper](https://arxiv.org/abs/2612.32087) [Code](https://github.com/raduionescu/MedBiasBench)
+
+  **TLDR:** MedBiasBench targets automated response-level estimation of demographic and social bias in large language models answering clinical prompts, where existing evaluations are model-specific or single-axis. The study introduces 261 expert-written clinical prompts across six bias categories, labels 5,220 responses from four LLMs as biased, unbiased, or inconclusive, and benchmarks six detector families under leave-one-LLM-out validation. The stacking meta-classifier achieved the best average macro-F1 of 0.7411 and was applied to GPT-5 and Gemini 2.5 Flash to produce exploratory, unvalidated bias profiles without new manual annotation.
+
+  **Date:** 2026-12-19
+
+- (*medRxiv'26*) **Concordance Between Self-Reported and Electronic Health Record-Documented Smoking History for Lung Cancer Screening Eligibility**
+
+  ![EHR and clinical prediction](assets/badges/domain-ehr-and-clinical-prediction.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg) ![Age](assets/badges/attributes-age.svg) ![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://www.medrxiv.org/content/10.64898/2026.12.15.26370578v1)
+
+  **TLDR:** This study examines whether self-reported and electronic health record-documented smoking pack-years agree for determining lung cancer screening eligibility. It is a cross-sectional concordance analysis of 753 adults aged 50 to 80 screened in a primary care pragmatic clinical trial, using Spearman correlation, Bland-Altman analysis, Cohen's kappa, McNemar's test, and race-stratified logistic regression. Agreement was moderate and 27.2% of participants were reclassified across the 20 pack-year threshold, with Black participants having higher adjusted odds of discordant eligibility than White participants.
+
+  **Date:** 2026-12-17
+
+- (*arXiv'26*) **Fairness of Deep Learning Models Across Breast Density Groups in Mammography**
+
+  ![Mammography](assets/badges/domain-mammography.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Benchmark](assets/badges/focus-benchmark.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Other](assets/badges/attributes-other.svg)
+
+  [Paper](https://arxiv.org/abs/2612.26175)
+
+  **TLDR:** This study evaluates whether deep learning mammography classifiers perform equitably across BI-RADS breast density categories. Five backbone architectures were benchmarked in a shared four-view fusion framework on CBIS-DDSM and TOMPEI-CMMD using overall classification metrics and max-min subgroup disparity. Across all backbones and both datasets, performance declined consistently with increasing breast density, with the largest degradation in extremely dense tissue and DenseNet121 showing the narrowest density-related disparity in specificity.
+
+  **Date:** 2026-12-16
+
+- (*arXiv'26*) **Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals**
+
+  ![Clinical NLP and foundation models](assets/badges/domain-clinical-nlp-and-foundation-models.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Age](assets/badges/attributes-age.svg)
+
+  [Paper](https://arxiv.org/abs/2612.16769) [Code](https://github.com/Arielogg/AgeCounterfactual-EX)
+
+  **TLDR:** This study audits condition-specific reliance on age in emergency department triage by testing whether a fine-tuned acuity model changes its urgency prediction when only apparent age and age-correlated fields are shifted. It adapts a paired-comparison counterfactual design that generates older counterparts with a Transformer-VAE, masks unrecorded vitals, and deterministically assembles notes so that only age-shifted fields differ. The audit finds less urgent predictions for older counterparts in suicidal ideation/self-harm and psychosis/agitation with no net directional effect in AMI and stroke/TIA, although all four groups lose some highest-urgency ESI-1 assignments.
+
+  **Date:** 2026-12-10
+
+- (*arXiv'26*) **CLARA-CF: Clinically Localised, Attention-Guided, and Representation Anchored Counterfactuals for Medical Imaging**
+
+  ![X-ray](assets/badges/domain-x-ray.svg) ![Dermoscopy](assets/badges/domain-dermoscopy.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg) ![Age](assets/badges/attributes-age.svg)
+
+  [Paper](https://arxiv.org/abs/2612.08418)
+
+  **TLDR:** The task is to generate clinically aligned visual counterfactuals for medical imaging models so that prediction changes reflect the requested pathology or attribute rather than unrelated evidence. The authors introduce CLARA-CF, which combines patch-level multiple-instance prediction, spatial guidance of the target gradient, and anchoring to a real target-class example in the frozen encoder representation, and they evaluate it on chest radiography with CheXpert and Rad-DINO and on dermoscopy with ISIC2019 and PanDerm. The reported experiments show that patch-level evidence improved spatial correspondence with annotated pathology or lesion regions, spatial guidance further concentrated changes, and anchoring improved target attainment, while paired demographic and artifact interventions exposed subgroup sensitivities that may not be apparent from subgroup metrics alone.
+
+  **Date:** 2026-12-04
 
 - (*medRxiv preprint'26*) **Benchmarking electrocardiogram foundation and task-specific models for occlusive myocardial infarction detection and culprit vessel localisation**
 
@@ -74,6 +144,16 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
   **Date:** 2026-12-02
 
 ##### 2026-11
+
+- (*medRxiv'26*) **Classification of Parkinson's Disease Status From Sustained-Vowel Acoustic Features: A Participant-Level Machine Learning Benchmark**
+
+  ![Physiological signals](assets/badges/domain-physiological-signals.svg) · ![Evaluation](assets/badges/focus-evaluation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) ![Benchmark](assets/badges/focus-benchmark.svg) · ![Evaluation](assets/badges/stage-evaluation.svg)<br>![Sex and gender](assets/badges/attributes-sex-and-gender.svg)
+
+  [Paper](https://www.medrxiv.org/content/10.64898/2026.07.22.26358742v2)
+
+  **TLDR:** Voice-based Parkinson's disease classification studies often evaluate recordings rather than people, which leaks the same participant across train and test splits and inflates reported performance. The authors built a participant-disjoint benchmark on the public PD Speech Features sustained-vowel dataset (756 recordings from 252 participants, 752 acoustic features), comparing five classifiers with bootstrap and exact confidence intervals, paired bootstrap comparisons, sex-stratified and sex-adjusted analyses, and cross-fold SHAP attribution stability checks. On the 51-participant holdout, models reached high sensitivity (84.2-97.4%) but low specificity (15.4-61.5%) and most model differences lay within sampling uncertainty, while sex was a plausible unresolved confounder, so the internal benchmark results do not support early detection, screening, or clinical use.
+
+  **Date:** 2026-11-30
 
 - (*medRxiv preprint'26*) **Population-based multi-horizon machine-learning prognostication for prostate adenocarcinoma: 10-year competing-risk and race-stratified validation**
 
@@ -1510,6 +1590,16 @@ Browse by methodology below. The latest year is expanded and grouped by month; e
 #### 2026
 
 ##### 2026-12
+
+- (*arXiv'26*) **Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning**
+
+  ![Scanning laser ophthalmoscopy](assets/badges/domain-scanning-laser-ophthalmoscopy.svg) ![X-ray](assets/badges/domain-x-ray.svg) · ![Mitigation](assets/badges/focus-mitigation.svg) ![Evaluation](assets/badges/focus-evaluation.svg) ![Bias mechanisms](assets/badges/focus-bias-mechanisms.svg) · ![In-processing](assets/badges/in-processing-in-processing.svg)<br>![Race and ethnicity](assets/badges/attributes-race-and-ethnicity.svg)
+
+  [Paper](https://arxiv.org/abs/2612.29898)
+
+  **TLDR:** Medical vision-language model fine-tuning on demographically imbalanced clinical data can amplify accuracy disparities across patient subgroups. Fair-LoRA freezes the backbone and trains low-rank adapters with group reweighting, a differentiable subgroup-gap regularizer, or a hybrid objective for glaucoma and cardiomegaly detection. Reported experiments show fairness-aware variants reduce subgroup accuracy gaps while updating less than 0.5% of parameters, although the best variant is dataset-dependent and the authors note limited generalization across two datasets and one base model.
+
+  **Date:** 2026-12-18
 
 - (*arXiv'26*) **Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models**
 
